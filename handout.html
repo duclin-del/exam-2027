@@ -1,0 +1,2388 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#162231" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="工地主任講義" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon-180.png" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <title>營造業工地主任評定考試｜通勤必勝・深度實戰大全版（2027/01/10 破 80 分紙本寶典）</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 10mm 11mm 12mm 11mm;
+      @bottom-center {
+        content: "營造業工地主任 2027/01/10 通勤必勝・深度實戰大全 — 第 " counter(page) " 頁 / 共 " counter(pages) " 頁";
+        font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+        font-size: 8.3pt;
+        color: #64748b;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+      font-size: 9.35pt;
+      line-height: 1.49;
+      color: #111827;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @media screen {
+      body { background: #e5e7eb; padding: 18px 0 40px; }
+      .sheet-wrap {
+        width: 210mm;
+        margin: 0 auto;
+        background: #fff;
+        padding: 12mm 13mm;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+      }
+      .print-toolbar {
+        width: 210mm;
+        margin: 0 auto 14px;
+        background: #0f5c55;
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 13px;
+      }
+      .print-toolbar button {
+        background: #fff;
+        color: #0f5c55;
+        border: none;
+        padding: 6px 14px;
+        border-radius: 6px;
+        font-weight: 800;
+        cursor: pointer;
+        font-family: inherit;
+      }
+    }
+    @media print {
+      .print-toolbar { display: none !important; }
+      .sheet-wrap { width: 100%; padding: 0; box-shadow: none; }
+    }
+
+    .cover-banner {
+      border: 2.2px solid #0f5c55;
+      border-radius: 8px;
+      padding: 11px 14px;
+      margin-bottom: 10px;
+      background: #f0fdfa;
+    }
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1.5px solid #0f5c55;
+      padding-bottom: 6px;
+      margin-bottom: 6px;
+    }
+    .cover-title {
+      font-size: 13.2pt;
+      font-weight: 900;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .cover-badge {
+      font-size: 8.2pt;
+      font-weight: 800;
+      background: #0f5c55;
+      color: #fff;
+      padding: 2.5px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .cover-sub { font-size: 8.8pt; color: #334155; line-height: 1.5; }
+
+    .part-divider {
+      background: #f1f5f9;
+      border-left: 5px solid #0f5c55;
+      padding: 5px 10px;
+      font-size: 10.5pt;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 8px 0 7px;
+      border-radius: 0 5px 5px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .part-divider.s2 { border-left-color: #1e3a5f; }
+    .part-divider.final { border-left-color: #991b1b; background: #fef2f2; color: #7f1d1d; }
+
+    .module { margin-bottom: 10px; }
+    .page-break { page-break-before: always; break-before: page; }
+
+    .mod-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f5c55;
+      color: #ffffff;
+      padding: 5.5px 10px;
+      border-radius: 5px;
+      margin-bottom: 6px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .mod-head.s2 { background: #1e3a5f; }
+    .mod-head.final { background: #991b1b; }
+    .mod-title { font-size: 10.8pt; font-weight: 900; }
+    .mod-checks { font-size: 8pt; font-weight: 700; color: #e2e8f0; white-space: nowrap; }
+
+    .block {
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 7px 9px;
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .block.flow {
+      break-inside: auto;
+      page-break-inside: auto;
+    }
+    .block-title {
+      font-size: 9.8pt;
+      font-weight: 800;
+      color: #0f172a;
+      border-left: 3.5px solid #0f5c55;
+      padding-left: 6px;
+      margin-bottom: 5px;
+    }
+    .block-title.s2 { border-left-color: #1e3a5f; }
+    .block-title.red { border-left-color: #b91c1c; }
+
+    ul.pts { padding-left: 16px; margin: 2px 0 4px; }
+    ul.pts li { margin-bottom: 3px; }
+
+    .num { font-weight: 900; color: #b91c1c; }
+    .key { font-weight: 800; color: #0f5c55; }
+    .u { text-decoration: underline; text-underline-offset: 2px; font-weight: 700; }
+
+    .tip-box {
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      border-left: 3.5px solid #b45309;
+      border-radius: 4px;
+      padding: 5px 8px;
+      margin-top: 5px;
+      font-size: 8.7pt;
+      color: #78350f;
+    }
+    .tip-box b { color: #92400e; }
+
+    .trap-box {
+      background: #fef2f2;
+      border: 1px solid #fca5a5;
+      border-left: 3.5px solid #b91c1c;
+      border-radius: 4px;
+      padding: 5px 8px;
+      margin-top: 5px;
+      font-size: 8.7pt;
+      color: #7f1d1d;
+    }
+    .trap-box b { color: #991b1b; }
+
+    .formula-bar {
+      background: #eff6ff;
+      border: 1px solid #93c5fd;
+      border-radius: 5px;
+      padding: 6px 9px;
+      margin: 4px 0 5px;
+      font-size: 8.9pt;
+      color: #1e3a8a;
+      font-weight: 700;
+    }
+
+    .worked-box {
+      background: #f0fdf4;
+      border: 1px solid #86efac;
+      border-left: 3.5px solid #15803d;
+      border-radius: 4px;
+      padding: 5px 9px;
+      margin-top: 5px;
+      font-size: 8.7pt;
+      color: #14532d;
+    }
+
+    table.tbl {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 4px 0 5px;
+      font-size: 8.55pt;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    table.tbl.breakable {
+      break-inside: auto;
+      page-break-inside: auto;
+    }
+    table.tbl.breakable thead { display: table-header-group; }
+    table.tbl.breakable tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    table.tbl th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 800;
+      text-align: left;
+      padding: 4.5px 6px;
+      border: 1px solid #94a3b8;
+    }
+    table.tbl td {
+      padding: 4px 6px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    table.tbl tr:nth-child(even) td { background: #fafaf9; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .quiz-tbl td:last-child {
+      background: #f8fafc;
+      border-left: 2px dashed #94a3b8;
+    }
+
+    /* ==================== MOBILE & PWA READER ENHANCEMENTS ==================== */
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+    button, a, select, input, .check-pill, .quiz-reveal-box {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(15, 118, 110, 0.14);
+    }
+
+    /* Sticky Top Reader Navigation Bar (Screen Only) */
+    .reader-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 60;
+      background: #162231;
+      color: #f8fafc;
+      padding: calc(8px + env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left));
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .reader-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .rb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      font-family: inherit;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .rb-btn:active { background: rgba(255, 255, 255, 0.26); }
+    .rb-btn.primary {
+      background: #0f766e;
+      border-color: rgba(94, 234, 212, 0.35);
+    }
+    .rb-select {
+      flex: 1;
+      min-width: 0;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 14px;
+      font-weight: 700;
+      font-family: inherit;
+    }
+    .rb-select option {
+      background: #162231;
+      color: #ffffff;
+    }
+    .reader-search-row {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .reader-search-row.open { display: flex; }
+    .rb-search-input {
+      flex: 1;
+      min-width: 0;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      background: rgba(255, 255, 255, 0.95);
+      color: #0f172a;
+      font-size: 16px;
+      font-family: inherit;
+    }
+    .rb-search-stat {
+      font-size: 12px;
+      color: #5eead4;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Interactive check pills on unit header */
+    .check-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 7px;
+      margin-left: 4px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #f1f5f9;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+    .check-pill.done {
+      background: #10b981;
+      border-color: #6ee7b7;
+      color: #052e16;
+    }
+
+    /* Interactive TOC clickable cells */
+    .toc-jump-cell {
+      cursor: pointer;
+      color: #0f5c55;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Quiz mask & reveal bar */
+    .quiz-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 9px;
+      padding: 8px 11px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+    .quiz-tools-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .quiz-tool-btn {
+      background: #0f5c55;
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .quiz-tool-btn.secondary {
+      background: #fff;
+      color: #0f5c55;
+      border: 1px solid #0f5c55;
+    }
+    .quiz-tbl td.quiz-ans-cell {
+      cursor: pointer;
+      position: relative;
+      transition: background 0.15s ease;
+    }
+    .quiz-tbl td.quiz-ans-cell.masked .quiz-ans-inner {
+      filter: blur(6px);
+      opacity: 0.14;
+      user-select: none;
+      pointer-events: none;
+    }
+    .quiz-mask-label {
+      display: none;
+    }
+    .quiz-tbl td.quiz-ans-cell.masked .quiz-mask-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      inset: 4px;
+      background: rgba(15, 118, 110, 0.1);
+      border: 1.5px dashed #0f766e;
+      border-radius: 6px;
+      color: #0f5c55;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    /* Table scroll wrapper */
+    .tbl-scroll {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 4px 0 6px;
+    }
+    .tbl-scroll-hint {
+      display: none;
+      font-size: 11.5px;
+      color: #64748b;
+      text-align: right;
+      margin: 0 0 3px;
+    }
+
+    /* Search highlight */
+    .search-hit {
+      outline: 2.5px solid #f59e0b !important;
+      background-color: #fef3c7 !important;
+      scroll-margin-top: 110px;
+    }
+
+    /* Floating Back-to-Top button */
+    .fab-top {
+      position: fixed;
+      right: max(14px, env(safe-area-inset-right));
+      bottom: calc(18px + env(safe-area-inset-bottom));
+      z-index: 55;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(94, 234, 212, 0.4);
+      background: #162231;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 900;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.28);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      transform: translateY(8px);
+    }
+    .fab-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    @media screen {
+      body {
+        padding-top: calc(64px + env(safe-area-inset-top));
+      }
+      .print-toolbar {
+        display: none;
+      }
+      section.module, .part-divider {
+        scroll-margin-top: calc(64px + env(safe-area-inset-top));
+      }
+    }
+
+    @media screen and (max-width: 900px) {
+      body {
+        background: #f6f4ef;
+        font-size: var(--reader-fs, 15px);
+        line-height: 1.66;
+        padding: calc(58px + env(safe-area-inset-top)) 0 calc(74px + env(safe-area-inset-bottom));
+      }
+      .rb-select { font-size: 16px; }
+      .rb-print-btn { display: none; }
+      .sheet-wrap {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px 10px 24px;
+        background: #f6f4ef;
+        box-shadow: none;
+      }
+      .cover-banner {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      }
+      .cover-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding-bottom: 8px;
+        margin-bottom: 8px;
+      }
+      .cover-title {
+        white-space: normal;
+        font-size: 1.22em;
+        line-height: 1.35;
+      }
+      .cover-badge {
+        font-size: 0.78em;
+        white-space: normal;
+      }
+      .cover-sub {
+        font-size: 0.92em !important;
+        line-height: 1.62 !important;
+      }
+      .part-divider {
+        font-size: 1.02em;
+        padding: 10px 12px;
+        margin: 18px 0 10px;
+        line-height: 1.45;
+        border-radius: 0 8px 8px 0;
+      }
+      .module { margin-bottom: 16px; }
+      .mod-head {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 11px 13px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+      .mod-title {
+        font-size: 1.06em;
+        line-height: 1.4;
+      }
+      .mod-checks {
+        white-space: normal;
+        font-size: 0.82em;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .check-pill { margin-left: 0; padding: 3px 9px; font-size: 12px; }
+      .block {
+        background: #ffffff;
+        border: 1px solid #e5e1d8;
+        border-radius: 12px;
+        padding: 12px 13px !important;
+        margin-bottom: 11px !important;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      }
+      .block-title {
+        font-size: 1.02em !important;
+        line-height: 1.45;
+        padding-left: 8px;
+        margin-bottom: 8px !important;
+      }
+      ul.pts { padding-left: 18px; margin: 4px 0 6px; }
+      ul.pts li { margin-bottom: 6px; }
+      .tip-box, .trap-box, .formula-bar, .worked-box {
+        font-size: 0.92em !important;
+        line-height: 1.62 !important;
+        padding: 9px 11px !important;
+        margin-top: 8px !important;
+        border-radius: 8px;
+      }
+      .two-col {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      table.tbl {
+        font-size: 0.88em !important;
+        line-height: 1.52 !important;
+      }
+      table.tbl th, table.tbl td {
+        padding: 7px 8px !important;
+      }
+      table.tbl.wide-tbl {
+        min-width: 560px;
+      }
+      .tbl-scroll.is-wide + .tbl-scroll-hint,
+      .tbl-scroll-hint.show {
+        display: block;
+      }
+
+      /* Mobile Card Layout for Unit 19 (42 Confusable Pairs) - Zero Horizontal Scroll! */
+      table.trap-cards,
+      table.trap-cards tbody,
+      table.trap-cards tr,
+      table.trap-cards td {
+        display: block;
+        width: 100% !important;
+      }
+      table.trap-cards {
+        min-width: 0 !important;
+        border: none;
+      }
+      table.trap-cards thead { display: none; }
+      table.trap-cards tr {
+        background: #ffffff !important;
+        border: 1px solid #e2e8f0;
+        border-left: 4px solid #b91c1c;
+        border-radius: 10px;
+        padding: 10px 11px;
+        margin-bottom: 10px;
+        box-shadow: 0 1px 5px rgba(15, 23, 42, 0.05);
+      }
+      table.trap-cards td {
+        border: none !important;
+        background: transparent !important;
+        padding: 3px 0 !important;
+      }
+      table.trap-cards td:nth-child(1) {
+        display: inline-block;
+        width: auto !important;
+        background: #991b1b !important;
+        color: #ffffff;
+        font-size: 12px;
+        padding: 1px 7px !important;
+        border-radius: 99px;
+        margin-right: 6px;
+        margin-bottom: 4px;
+      }
+      table.trap-cards td:nth-child(2) {
+        display: inline;
+        font-weight: 900;
+        color: #0f172a;
+        font-size: 1.02em;
+      }
+      table.trap-cards td:nth-child(3) {
+        margin-top: 7px;
+        background: #fef2f2 !important;
+        border-radius: 7px;
+        padding: 6px 9px !important;
+        color: #7f1d1d;
+      }
+      table.trap-cards td:nth-child(3)::before {
+        content: "❌ 誤區：";
+        font-weight: 800;
+        color: #b91c1c;
+      }
+      table.trap-cards td:nth-child(4) {
+        margin-top: 6px;
+        background: #f0fdf4 !important;
+        border-radius: 7px;
+        padding: 6px 9px !important;
+        color: #14532d;
+      }
+      table.trap-cards td:nth-child(4)::before {
+        content: "✅ 正解：";
+        font-weight: 800;
+        color: #15803d;
+      }
+
+      /* Mobile Flashcard Layout for Unit 20 (36 Self-Test Quiz) - Zero Horizontal Scroll! */
+      table.quiz-tbl,
+      table.quiz-tbl tbody,
+      table.quiz-tbl tr,
+      table.quiz-tbl td {
+        display: block;
+        width: 100% !important;
+      }
+      table.quiz-tbl {
+        min-width: 0 !important;
+        border: none;
+      }
+      table.quiz-tbl thead { display: none; }
+      table.quiz-tbl tr {
+        background: #ffffff !important;
+        border: 1px solid #d1d5db;
+        border-left: 4px solid #0f766e;
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+        box-shadow: 0 1px 6px rgba(15, 23, 42, 0.05);
+      }
+      table.quiz-tbl td {
+        border: none !important;
+        background: transparent !important;
+        padding: 3px 0 !important;
+      }
+      table.quiz-tbl td:nth-child(1) {
+        display: inline-block;
+        width: auto !important;
+        background: #0f766e !important;
+        color: #ffffff;
+        font-size: 12px;
+        padding: 1px 8px !important;
+        border-radius: 99px;
+        margin-bottom: 5px;
+      }
+      table.quiz-tbl td:nth-child(2) {
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 8px;
+      }
+      table.quiz-tbl td:nth-child(3) {
+        background: #f0fdfa !important;
+        border: 1px solid #99f6e4 !important;
+        border-radius: 8px;
+        padding: 9px 10px !important;
+        min-height: 44px;
+      }
+      .quiz-tbl td.quiz-ans-cell.masked .quiz-mask-label {
+        inset: 0;
+        border-radius: 8px;
+      }
+    }
+
+    @media print {
+      .reader-bar, .fab-top, .quiz-tools, .tbl-scroll-hint { display: none !important; }
+      .tbl-scroll { overflow: visible !important; margin: 0 !important; }
+      .quiz-tbl td.quiz-ans-cell.masked .quiz-ans-inner {
+        filter: none !important;
+        opacity: 1 !important;
+      }
+      .quiz-mask-label { display: none !important; }
+      body { padding: 0 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="reader-bar" id="readerBar">
+    <div class="reader-bar-row">
+      <a class="rb-btn primary" href="./index.html" title="回到互動刷題系統">← 系統</a>
+      <select class="rb-select" id="unitJumpSelect" aria-label="快速跳轉單元">
+        <option value="__top">🗺️ 封面、配分攻略與 20 單元目錄</option>
+      </select>
+      <button class="rb-btn" id="searchToggleBtn" type="button" title="關鍵字搜尋">🔍</button>
+      <button class="rb-btn" id="fontDecBtn" type="button" title="縮小字體">A-</button>
+      <button class="rb-btn" id="fontIncBtn" type="button" title="放大字體">A+</button>
+      <button class="rb-btn rb-print-btn" type="button" onclick="window.print()" title="列印或另存 PDF">🖨️ 列印</button>
+    </div>
+    <div class="reader-search-row" id="readerSearchRow">
+      <input class="rb-search-input" id="readerSearchInput" type="search" placeholder="搜尋講義關鍵字（如 施工架、E7016、150萬）" />
+      <span class="rb-search-stat" id="readerSearchStat"></span>
+      <button class="rb-btn" id="searchPrevBtn" type="button" title="上一筆">▲</button>
+      <button class="rb-btn" id="searchNextBtn" type="button" title="下一筆">▼</button>
+    </div>
+  </header>
+  <div class="print-toolbar">
+    <span>🖨️ <strong>深度實戰大全版 A4 通勤重點講義（20 單元＋4 圖解＋14 公式＆8 大手算＋42 組防混表＋36 題隨手考）</strong>｜建議雙面列印或每張2頁折成 A5 冊</span>
+    <button onclick="window.print()">立即列印 / 另存 PDF</button>
+  </div>
+
+  <div class="sheet-wrap">
+    <!-- ==================== PAGE 1: COVER, TOC & EXAM MAP ==================== -->
+    <div class="cover-banner">
+      <div class="cover-top">
+        <div class="cover-title">營造業工地主任評定考試｜通勤必勝・深度實戰大全</div>
+        <div class="cover-badge">2027/01/10 專用・50分突破80+深度版</div>
+      </div>
+      <div class="cover-sub">
+        <strong>編製依據：</strong>完整剖析 108-2～115-3 共 22 次歷屆考試（數位解析 21 次／2,100 題）＋《題目解析.docx》（48 題）＋ 2026/2027 現行台灣最新法規。<br/>
+        <strong>專為「目前考 50 分、容易混淆題型」設計：</strong>把所有高頻＋中頻必考考點完整展開，搭配<strong>【易混淆地雷】【搶分訣竅】【秒殺口訣】【圖解與手算範例】</strong>，通勤翻讀就能穩穩多抓 20～30 分！<br/>
+        <strong>列印建議：</strong>本手冊為高對比黑白／彩色兩用 A4 排版，建議<strong>雙面列印</strong>裝訂，或印表機設定<strong>「每張 2 頁」折成 A5 口袋冊</strong>隨身攜帶。
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-title">🗺️ 兩科 50 題官方出題結構地圖 ＆ 50 分突破 75 分配分攻略</div>
+      <table class="tbl">
+        <thead>
+          <tr><th style="width:16%;">考科（各60分及格）</th><th style="width:44%;">歷屆試卷題號分佈規律（每題 2 分，答對 30 題即過關！）</th><th style="width:40%;">🎯 50分→75分 必拿搶分區</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>第一類科</strong><br/>施工實務與管理<br/>（90分鐘／50題）</td>
+            <td>#1~#3 測量放樣誤差｜#4~#5 假設施工架｜#6~#15 施工計畫、物料、界面、日誌、S曲線｜#16~#18 施工機具｜#19~#23 土木道路橋梁隧道｜#24~#28 大地基樁連續壁監測｜#29~#31 職災原因與勞基補償｜#32~#50 情境題組（倫理/EVM/CPM趕工/連續壁/帷幕/山坡地）。</td>
+            <td><strong>必抓 38 題（76分）：</strong>物料/倫理/日誌/管理（12題）＋假設施工架機具（6題）＋CPM/EVM/光線法計算（6題）＋職災三層（4題）＋大地土木基本題（10題）。</td>
+          </tr>
+          <tr>
+            <td><strong>第二類科</strong><br/>法規、圖說、材料、機電與契約<br/>（90分鐘／50題）</td>
+            <td>#1 營造業法｜#2~#4 政府採購法｜#5~#6 環保法規｜#7~#9 職安衛法規｜#10~#11 建築法＆技術規則｜#12~#13 工程圖說＆單線圖｜#14~#18 材料試驗｜#19~#23 建築結構RC/鋼構｜#24~#28 機電給排水空調消防｜#29~#31 民法承攬/仲裁/應變｜#32~#50 法規/電銲/通風/契約情境題組。</td>
+            <td><strong>必抓 38 題（76分）：</strong>五大法規基本盤＋情境（18題）＋圖說單線圖品管（4題）＋材料與電銲 E7016（8題）＋機電消防空調（8題）。</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="tip-box"><b>🎯 考場防失分四鐵則：</b>①看到「<span class="u">非、錯誤、有誤、不包含、不正確</span>」必先畫大圈；②遇到舊法金額／施工架／刑責，牢記現行新制（採購公告 <span class="num">150萬</span>、施工架/模板簽章 <span class="num">7m且330m²</span>、<strong>⚠️115/7/1 職安法新刑責致死 5年/150萬、3人罹災 3年/100萬</strong>）；③計算題（CPM/EVM/光線法/誤差傳播/三相/沉砂池）公式固定，務必拿滿分；④二選一卡關時，回想單元 19「42組地雷表」！</div>
+    </div>
+
+    <div class="block" style="padding:6px 8px;margin-bottom:5px;">
+      <div class="block-title s2" style="margin-bottom:3px;">📋 20 大單元總目錄與通勤三遍打勾表（★為本次深度擴充專章）</div>
+      <table class="tbl" style="font-size:8.1pt;margin:2px 0;">
+        <thead>
+          <tr><th style="width:10%;padding:3px 5px;">單元</th><th style="width:40%;padding:3px 5px;">重點主題（法規／進度成本／測量機具：01–10）</th><th style="width:10%;padding:3px 5px;">單元</th><th style="width:40%;padding:3px 5px;">重點主題（大地土木／材料機電／必殺：11–20）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>單元 01</b></td><td>營造業法、升等淨值、工地主任與專任職責 ☐☐☐</td><td><b>單元 11</b></td><td>★大地工程、土壤三相計算、基樁連續壁監測 ☐☐☐</td></tr>
+          <tr><td><b>單元 02</b></td><td>政府採購法：金額、招決標、轉分包、驗收救濟 ☐☐☐</td><td><b>單元 12</b></td><td>★土木道路、瀝青拌合試驗、鋼床版橋梁隧道 ☐☐☐</td></tr>
+          <tr><td><b>單元 03</b></td><td>中央法規、建築法執照、開工完工與勘驗使照 ☐☐☐</td><td><b>單元 13</b></td><td>★混凝土材料特性、CNS 1176 坍度與防水裝修 ☐☐☐</td></tr>
+          <tr><td><b>單元 04</b></td><td>建築技術規則：高度一條龍、防火騎樓綠建築 ☐☐☐</td><td><b>單元 14</b></td><td>鋼結構材料、梁柱接合、E7016 電銲與 NDT（圖） ☐☐☐</td></tr>
+          <tr><td><b>單元 05</b></td><td>環保法規：空污、水污、廢清、土石方、環評噪音 ☐☐☐</td><td><b>單元 15</b></td><td>★機電圖說、單線圖、配電避雷電信接地與電梯 ☐☐☐</td></tr>
+          <tr><td><b>單元 06</b></td><td>職安衛法規、施工架（圖）、刑責與四大修法 ☐☐☐</td><td><b>單元 16</b></td><td>★給排水污水計算、消防警報排煙與空調 HVAC ☐☐☐</td></tr>
+          <tr><td><b>單元 07</b></td><td>施工計畫、物料六分類、倫理、日誌與三級品管 ☐☐☐</td><td><b>單元 17</b></td><td>民法承攬、契約優先順序、仲裁保險理賠應變 ☐☐☐</td></tr>
+          <tr><td><b>單元 08</b></td><td>★CPM 雙要徑趕工（圖）與成本計算全攻略（圖） ☐☐☐</td><td><b>單元 18</b></td><td>★🧮 14 大計算公式總表 ＆ 8 大實戰手算拆解 ☐☐☐</td></tr>
+          <tr><td><b>單元 09</b></td><td>★工程測量、中誤差傳播 ＆ 7 大測量計算真題 ☐☐☐</td><td><b>單元 19</b></td><td>★⚡ 42 組超易混淆地雷終極對照總表 ☐☐☐</td></tr>
+          <tr><td><b>單元 10</b></td><td>★施工機具設備全攻略 ＆ 擋土支撐拆撐實務 ☐☐☐</td><td><b>單元 20</b></td><td>★🎯 36 題通勤隨手考「遮右答左」快篩測驗 ☐☐☐</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ==================== PART I: 第二類科法規篇 ==================== -->
+    <div class="part-divider s2 page-break">第一篇｜第二類科核心法規全攻略（投資報酬率最高，先背熟穩拿 36 分基本盤！）</div>
+
+    <!-- MODULE 01 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 01｜營造業法、升等淨值、工地主任與專任工程人員職責</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">1-1 營造業分類、負責人定義與各等級資本額／承攬限額／規模對照大表</div>
+        <ul class="pts">
+          <li><strong>三大分類（第6、8條）</strong>：綜合營造業（甲、乙、丙等）、專業營造業（第 8 條列舉 11 項＋第 12 款增訂公告項：鋼構、擋土支撐及土方、基礎、施工塔架吊裝及模板、預拌混凝土、營建鑽探、地下管線、帷幕牆、庭園景觀、環境保護、防水）、土木包工業——<strong>不含「室內裝修業」</strong>！</li>
+          <li><strong>負責人定義（第3條）</strong>：無限／兩合公司→代表公司股東；有限／股份有限公司→代表公司董事；<strong>獨資組織→出資人或其法定代理人</strong>（陷阱常改成「非法人組織」！）；合夥→執行業務合夥人；經理人於執行職務範圍內亦為負責人。</li>
+          <li><strong>禁止兼任（第28條）</strong>：營造業負責人<strong>不得</strong>為其他營造業之負責人、專任工程人員或工地主任（例：土木包工業負責人不可兼任他廠工地主任！）。</li>
+        </ul>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:16%;">等級／門檻</th><th style="width:13%;">最低資本額</th><th style="width:18%;">單一工程承攬限額</th><th style="width:53%;">工程規模限制 ＆ 易混淆重點</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>土木包工業</strong></td><td><span class="num">100 萬</span></td><td><span class="num">720 萬</span></td><td>限登記縣市及毗鄰縣市營業；越區營業處警告或 <span class="num">3 月～1 年</span>停業（第56條）。</td></tr>
+            <tr><td><strong>丙等綜合營造</strong></td><td><span class="num">360 萬</span></td><td><span class="num">2,700 萬</span></td><td>建物高 ≤ <span class="num">21m</span>、地下室開挖 ≤ <span class="num">6m</span>、橋樑柱跨距 ≤ <span class="num">15m</span>。</td></tr>
+            <tr><td><strong>乙等綜合營造</strong></td><td><span class="num">1,200 萬</span></td><td><span class="num">9,000 萬</span></td><td>建物高 ≤ <span class="num">36m</span>、地下室開挖 ≤ <span class="num">9m</span>、橋樑柱跨距 ≤ <span class="num">25m</span>。</td></tr>
+            <tr><td><strong>甲等綜合營造</strong></td><td><span class="num">2,250 萬</span></td><td><span class="num">資本額 × 10 倍</span></td><td>不受工程規模限制。</td></tr>
+            <tr><td><strong>置工地主任門檻</strong></td><td colspan="2">金額 ≥ <span class="num">5,000 萬</span>（細則第18條）</td><td>建物高 ≥ <span class="num">36m</span>、地下室開挖 ≥ <span class="num">10m</span>、橋樑柱跨距 ≥ <span class="num">25m</span>（任一達標即須置專職工地主任）。</td></tr>
+            <tr><td><strong>離島逐案委託技師門檻</strong></td><td colspan="2">未達 <span class="num">1 億元</span>（離島辦法第5條）</td><td>未達 1 億且未達高 36m、開挖 10m、跨距 25m 者，得逐案委託建築師或技師代為執行並簽章負責（非完全免技師）。</td></tr>
+          </tbody>
+        </table>
+        <div class="trap-box"><b>💣 50 分常錯陷阱：</b>①乙等開挖上限是 <span class="num">9m</span>，工地主任＆離島門檻是 <span class="num">10m</span>！②丙等承攬限額現行 <span class="num">2,700 萬</span>（勿選舊 2,250 萬）。③現金資本額須檢附「<strong>最近 1 個月</strong>」金融機構存款證明文件（施行細則第8條第4款，非存摺影本或3/6個月！）。</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">1-2 綜合營造業升等條件、淨值承攬總額、複查換證與第 62 條懲處</div>
+        <ul class="pts">
+          <li><strong>丙升乙（第7條）</strong>：須有丙等 <span class="num">3 年</span>以上業績＋最近 5 年內工程竣工累計達 <span class="num">2 億元</span>以上＋評鑑 <span class="num">2 年</span>列為第一級＋資本額達 1,200 萬。</li>
+          <li><strong>乙升甲（第7條）</strong>：須有乙等 <span class="num">3 年</span>以上業績＋最近 5 年內工程竣工累計達 <span class="num">3 億元</span>以上＋評鑑 <span class="num">3 年</span>列為第一級＋資本額達 2,250 萬。</li>
+          <li><strong>一定期間承攬總額（第23條）</strong>：綜合營造業於一定期間承攬總額，不得超過其「<strong>淨值之 <span class="num">20 倍</span></strong>」（112-2、114-2 連考！）。</li>
+          <li><strong>兩大年限＆規費</strong>：工地主任執業證每逾 <span class="num">4 年</span>須回訓（32 小時）換證，核／補／換證照費 <span class="num">500 元</span>；營造業登記證書每滿 <span class="num">5 年</span>申請複查（<strong>期限屆滿前三個月起六十日內</strong>，第17條）。</li>
+          <li><strong>第 62 條工地主任懲處</strong>（如勘驗／查驗／驗收未到場說明）：予以「警告」或「<span class="num">3 個月以上 1 年以下</span>」<strong>停止執行營造業工地主任業務</strong>；受警告 <span class="num">3 次</span>者予 3 月～1 年停業；停業期間累計滿 <span class="num">3 年</span>者<strong>廢止執業證</strong>！<strong>絕無併科罰金、亦無申誡！</strong></li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">1-3 工地主任（第 32 條）vs 專任工程人員（第 35 條）職責防混淆對照表</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:50%;">工地主任職責（第 32 條：偏「現場執行與行政管理」）</th><th style="width:50%;">專任工程人員職責（第 35 條：偏「審核簽章與技術指導」）</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>①依施工計畫書執行按圖施工。<br/>②<strong>按日填報施工日誌</strong>。<br/>③工地之<strong>人員、機具及材料管理</strong>。<br/>④工地勞工安全衛生督導、公共環境維護及工地行政。<br/>⑤工地遇緊急異常狀況之<strong>通報</strong>。</td>
+              <td>①<strong>查核施工計畫書</strong>，認可後簽名或蓋章。<br/>②於<strong>開工、竣工報告及工程查報表</strong>簽名或蓋章。<br/>③督察按圖施工、<strong>解決施工技術問題</strong>。<br/>④依工地主任通報，<strong>處理</strong>工地緊急異常狀況。<br/>⑤查驗及必須勘驗部分赴現場履勘、到場說明並簽章。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="tip-box"><b>🧠 秒殺口訣：</b>「資本 100/360/1200/2250、限額 720/2700/9000/10倍；淨值 20 倍；主任 4 年 500 元、營造複查 5 年；主任通報寫日誌、技師簽章解技術；第 62 條三個三無罰金！」</div>
+      </div>
+    </section>
+
+    <!-- MODULE 02 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 02｜政府採購法：新制金額、招決標、轉分包、驗收與爭議救濟</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">2-1 採購適用範圍與四大金額門檻（⚠️ 112/1/1 最新修法必背！）</div>
+        <ul class="pts">
+          <li><strong>適用範圍（第2條，歷年考 3 次！）</strong>：僅管機關「<strong>花錢買進</strong>」之行為——工程之定作、財物之買受／定製／承租、勞務之委任或僱傭。「<strong>變賣財物、標售資源回收物、土地出租、選定補助對象</strong>」皆<span class="u">不適用</span>政府採購法！</li>
+        </ul>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:16%;">金額級距</th><th style="width:28%;">現行最新金額（112/1/1 起）</th><th style="width:56%;">常考法定義務 ＆ 舊法陷阱提醒</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>小額採購</strong></td><td><span class="num">15 萬元以下</span>（舊法 10 萬）</td><td>公告金額 1/10 以下；得不經公告，逕洽廠商採購免提供報價或企劃書（不可化整為零，中央機關未達公告金額採購招標辦法第5條）。</td></tr>
+            <tr><td><strong>公告金額</strong></td><td><span class="num">150 萬元</span>（舊法 100 萬）</td><td>達 150 萬原則公開招標；招審決標異議不服可提申訴；老考古題選項 100 萬係舊法！</td></tr>
+            <tr><td><strong>查核金額</strong></td><td>工程/財物 <span class="num">5,000 萬</span>｜勞務 <span class="num">1,000 萬</span></td><td>開標、比價、議價、決標、驗收應報上級監辦（<strong>不含「投標」</strong>！）；監造現場人員 ≥ <span class="num">1 人</span>專職。</td></tr>
+            <tr><td><strong>巨額採購</strong></td><td>工程 <span class="num">2 億</span>｜財物 1 億｜勞務 2,000 萬</td><td>得訂投標廠商「<strong>特定資格</strong>」（經驗實績、人力、財力、設備、國際/國家品管驗證文件）；監造／品管 ≥ <span class="num">2 人</span>。</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">2-2 招標方式、決標原則、共同投標、押標金與採購評選</div>
+        <ul class="pts">
+          <li><strong>三大招標方式</strong>：①公開招標；②選擇性招標；③<strong>限制性招標（第22條）</strong>：第 1 項第 6 款「因未能預見情形必須追加契約以外工程」（限增原契約外項目、增數量或改規格，<strong>不適用「原契約項目之刪減」</strong>！）；第 9 款評選專業／技術／資訊服務廠商，最少 <span class="num">1 家</span>投標即可開標！</li>
+          <li><strong>代辦＆分段開標</strong>：代辦（第40條）僅得洽「其他具有專業能力之<strong>機關</strong>」（不可洽私營顧問公司）；公開／選擇性招標得就「<strong>資格、規格、價格</strong>」分段開標（第42條）。</li>
+          <li><strong>決標原則（第52條）</strong>：最低標、最有利標、複數決標（得就不同採購項目與數量<strong>分別訂定底價</strong>）；公告金額以上之「專業服務、技術服務或資訊服務」得採<strong>不訂底價之最有利標</strong>。</li>
+          <li><strong>基本資格 vs 特定資格</strong>：納稅證明、公會會員證、廠商登記證明＝<strong>基本資格</strong>；符合國際或國家品質管理驗證文件＝<strong>特定資格</strong>（認定標準第5條）。</li>
+          <li><strong>共同投標（第25條）</strong>：機關允許共同投標時「仍應允許廠商單獨投標」；共同投標協議書須經公證或認證，於「<strong>投標時</strong>」檢附即可（<strong>免投標前報審</strong>）；具專利或特殊工法者得為不同共同投標廠商之成員。</li>
+          <li><strong>採購評選委員會</strong>：會議須委員總額 ≥ 1/2 出席，出席委員中<strong>外聘專家、學者</strong>「<span class="num">至少 2 人且不得少於出席人數之 1/3</span>」。</li>
+          <li><strong>押標金（第31條）</strong>：原則不得超過預算／預估採購總額之 <span class="num">5%</span>；法院見解其性質為維持投標秩序、不締約違約罰則、轉履約保證（<strong>非損害賠償</strong>）；冒名、偽造文件、得標拒簽約不發還，但「<strong>機關因政策變更終止或解除契約</strong>」絕非押標金不發還事由！</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">2-3 轉包 vs 分包、第 101 條黑名單、契約變更、驗收付款與異議申訴</div>
+        <ul class="pts">
+          <li><strong>轉包（違法）vs 分包（合法）</strong>：得標廠商應自行履行，不得將「全部或其主要部分」交他商代履行＝<span class="key">轉包</span>（第65條）；將非主要之單一專業工項（如鋼筋）交由專業小包＝合法<span class="key">分包</span>（第67條）。</li>
+          <li><strong>第 101 條刊登政府採購公報（不良廠商停權）</strong>：共 15 款（借牌、擅自減省工料情節重大、偽造變造文件、得標拒簽約、違法轉包、<strong>破產程序中之廠商</strong>等）；機關通知後廠商未提異議即刊登公報。<strong>陷阱：「重整程序中之廠商」不是第 101 條事由！</strong></li>
+          <li><strong>契約變更＆驗收＆付款</strong>：
+            <br/>• 變更設計新增原有工項單價原則依「<strong>原契約單價</strong>」。第 70 條中央及地方政府成立「<strong>工程施工查核小組</strong>」。
+            <br/>• 迴避（第71條第3項）：「<strong>該採購案件最基層之承辦採購人員</strong>」不得為所辦採購之主驗人或樣品材料檢驗人（主管／總務／需求單位可）。
+            <br/>• 驗收期限（細則92–94條）：無初驗者接獲備驗通知後 <span class="num">30 日內</span>辦理驗收；有初驗者 <span class="num">30 日內</span>初驗 → 初驗合格後 <span class="num">20 日內</span>正式驗收。
+            <br/>• 驗收缺失限期改善（第72條＆細則97條，歷年考 5 次！）：契約未規定者由「<strong>主驗人</strong>」決定！
+            <br/>• 定期估驗付款（第73-1條）：機關應於 <span class="num">15 個實際工作日內</span>完成審核程序，並於接到廠商請款單據後 <span class="num">15 個實際工作日內</span>付款（需請領補助款為 30 日）。</li>
+          <li><strong>爭議救濟與刑責</strong>：
+            <br/>• <strong>異議（第75條）</strong>：須以「<strong>書面</strong>」向「<strong>招標機關</strong>」提出——對招標文件：公告次日起「<strong>等標期之 1/4（不足1日以1日計，不得少於 10 日）</strong>」；對採購過程／結果：通知或公告次日起 <span class="num">10 日內</span>（至遲不逾決標次日起 15 日）。招標機關收受次日起 <span class="num">15 日內</span>處理。
+            <br/>• <strong>申訴（第76、83條）</strong>：對異議處理不服或機關逾期不處理，於 <span class="num">15 日內</span>向「<strong>該管採購申訴審議委員會</strong>」提申訴；審議判斷視同「<strong>訴願決定</strong>」。
+            <br/>• <strong>第 88 條刑責</strong>：受託設計監造/PCM/代辦人員意圖不法利益違法限制審查獲利 → 處 <span class="num">1 年以上 7 年以下</span>有期徒刑，得併科新臺幣 <span class="num">300 萬元以下</span>罰金。</li>
+        </ul>
+        <div class="tip-box"><b>🧠 秒殺口訣：</b>「15小、150公、5000查、2億巨；賣東西不適用、投標免監辦；破產刊報重整不刊；評選外聘2人1/3；基層承辦不主驗、限改找主驗；無初驗30、估驗15+15、異議書面10/15、申訴視同訴願！」</div>
+      </div>
+    </section>
+
+    <!-- MODULE 03 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 03｜中央法規標準法 ＆ 建築法（執照、開工完工、勘驗使照、圍籬挖土）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">3-1 法規位階與名稱（中央法規標準法第 2、3、16 條，高頻必考！）</div>
+        <ul class="pts">
+          <li><strong>法律 4 名</strong>：法、律、條例、<strong>通則</strong>（口訣：法律條通）。</li>
+          <li><strong>法規命令 7 名</strong>：規程、規則、細則、辦法、綱要、標準、準則（口訣：規規細辦綱標準）。</li>
+          <li><strong>位階與效力</strong>：憲法 ＞ 法律 ＞ 命令；上級命令 ＞ 下級命令；「<strong>特別法優於普通法</strong>」（第16條，陷阱常寫「普通法優於特別法」）。</li>
+        </ul>
+        <div class="trap-box"><b>💣 常考反例：</b>「<strong>通則</strong>」屬於法律、「<strong>要點</strong>」（如品質管理作業要點）屬於行政規則，兩者皆<span class="u">不屬於</span>法規命令！</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">3-2 建築執照、建造行為、開工完工展期與「誰該會同」完整整理</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:22%;">法條項目</th><th style="width:45%;">核心規定（必背）</th><th style="width:33%;">💣 50 分卡關地雷</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>建築執照 4 類</strong>（第28條）</td><td>建造執照、雜項執照、使用執照、拆除執照（口訣：建雜使拆）。</td><td>沒有「<strong>新建執照</strong>」！新建申請的是建造執照。</td></tr>
+            <tr><td><strong>建造行為 4 類</strong>（第9條）</td><td>①新建（全新或全部拆除重建）；②增建（增面積或高度）；③改建（拆一部於原基地改造不增高/面積）；④<strong>修建</strong>（基礎、樑柱、承重牆、樓地板、屋架、屋頂任一種<strong>過半修理或變更</strong>）。</td><td>「於原建築物以<strong>過廊</strong>連接者」，法律上視為「<strong>新建</strong>」，不是增建也不是修建！</td></tr>
+            <tr><td><strong>設計人＆監造人</strong>（第13條）</td><td>限依法登記開業之「<strong>建築師</strong>」；結構及設備專業工程（除 5 層以下非供公眾使用建物外）由建築師交開業專業技師辦理，建築師負連帶責任。</td><td>住宅建照設計監造人不是土木技師、結構技師或工地主任！</td></tr>
+            <tr><td><strong>開工期限＆展期</strong>（第54條）</td><td>領照日起 <span class="num">6 個月</span>內開工；因故不能開工得申請展期「<span class="num">1 次、3 個月</span>」。開工前起造人會同承造人及監造人報開工日期與施工計畫書備查。</td><td>未依規定展期或逾展期未開工 → 建照<strong>自動失效</strong>！</td></tr>
+            <tr><td><strong>完工期限＆展期</strong>（第53條）</td><td>建築期限以「<strong>開工之日起算</strong>」；承造人因故未能完工得申請展期「<span class="num">1 年、以 1 次為限</span>」。</td><td>逾展期仍未完工 → 執照失效（<strong>不可重新申請展期</strong>！）。</td></tr>
+            <tr><td><strong>領照後備案事項</strong>（第55條）</td><td>四項應即報備案：變更起造人、變更承造人、變更監造人、工程中止或廢止。</td><td><strong>不包含「變更設計人」</strong>！</td></tr>
+            <tr><td><strong>必須勘驗＆變更設計</strong>（第39、56條）</td><td>①必須勘驗部分：由「<strong>承造人會同監造人</strong>」按時申報後方得繼續施工。<br/>②不變更主要構造位置、不增高度面積、不變更主要設備者，得於竣工後備竣工平立面圖一次報驗。</td><td>①勘驗沒有起造人、也沒有設計人！<br/>②變更基地內雨水排水設備可竣工一次報驗；變更主要構造／高度面積／主要設備須事前辦理變更設計。</td></tr>
+            <tr><td><strong>使用執照＆例外接水電</strong>（第70、73條）</td><td>①由「<strong>起造人會同承造人及監造人</strong>」申請使照；主管機關接獲申請「<span class="num">10 日內</span>」派員查驗完竣（供公眾使用得展延為「<span class="num">20 日</span>」）。<br/>②無使照原則不准接水電，但書 4 例外：偏遠非都計、公設拆遷整建、天然災害修復、迫切民生需要。</td><td>①看清「<strong>勘驗＝承＋監</strong>」vs「<strong>使照＝起＋承＋監</strong>」！<br/>②「<strong>變更使用類組</strong>」不是無使照接水電例外！</td></tr>
+            <tr><td><strong>施工圍籬＆鄰房挖土</strong>（第66、69條）</td><td>①第66條：<strong>2 層以上</strong>施工部分距道路／基地境界線不足 <span class="num">2.5 公尺</span>，或<strong><span class="num">5 層以上</span></strong>施工，應設防墜適當圍籬。<br/>②第69條：鄰接建物挖土深度 <span class="num">1.5 公尺以上</span>，防護設計圖樣須併建照／雜照送審。</td><td>第 66 條是 <strong>2.5m / 5 層以上</strong>（勿記成 3 層或 4 層）；第 69 條鄰房挖土 <strong>1.5m</strong>！</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MODULE 04 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 04｜建築技術規則：高度一條龍、防火避難、騎樓通風、綠建築與隔音</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">4-1 建築物高度數字「由矮到高一條龍」（排成一排絕不再混淆！）</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:16%;">高度門檻</th><th style="width:46%;">適用法規與核心標準</th><th style="width:38%;">補充數字 ＆ 易混陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="num">1.5 m</span></td><td>①女兒牆高度 ≤ 1.5m 不計入建築物高度（故 1.4m 正確）。<br/>②挖土深度 ≥ 1.5m 應設適當擋土設備（設計施工編第154條／建築法第69條）。</td><td>陷阱常把開挖擋土 1.5m 改寫成 <strong>1.8m</strong>！</td></tr>
+            <tr><td><span class="num">2.5m / 5層</span></td><td>2 層以上距境界線不足 2.5m，或 5 層以上設防墜圍籬（建築法第66條）。</td><td>搭配空污圍籬高度（2.4m / 1.8m）分開記憶！</td></tr>
+            <tr><td><span class="num">20 m</span></td><td>建築物高度 <strong>20m 以上</strong>（或危險物品倉庫 3m 以上）須設<strong>避雷設備</strong>（設備編第20條）。</td><td>保護角（設備編第21條）：一般建物 ≤ <span class="num">60°</span>、危險物品倉庫 ≤ <span class="num">45°</span>！</td></tr>
+            <tr><td><span class="num">50m / 16層</span></td><td>高度 50m 或樓層 16 層以上稱「<strong>高層建築物</strong>」（設計施工編第227條）。</td><td>勿誤選 40m 或 12 層！</td></tr>
+            <tr><td><span class="num">60m / 90m</span></td><td><strong>航空障礙燈</strong>（民航法第32條授權設置標準）：舊制 60m 以上未滿 90m「不閃光低光度」；90m 以上「附閃光高光度」。</td><td>註：現行標準已改低/中/高亮度及 60/105/150m 分級（致 114-3 #28 考 85m 送分）；若考 64m 考古原題仍選「<strong>不閃光低光度</strong>」！</td></tr>
+            <tr><td><span class="num">25層 / 90m</span></td><td><strong>防火避難綜合檢討報告書及評定書</strong>（總則編第3-4條）：達 25 層或 90m 以上高層建築物（僅供 H-2 住宅除外）。</td><td>同條另含：<strong>B-2 組（商場百貨）總樓地板面積 ≥ <span class="num">30,000 m²</span></strong> 或連接地下運輸之地下街（115-3 真題！）。</td></tr>
+            <tr><td><span class="num">120 m</span></td><td>高樓建築高度 <strong>120m 以上</strong>應實施<strong>環境影響評估</strong>（認定標準第26條）。</td><td>山坡地社區興建達 <span class="num">1 公頃</span>以上亦須環評！</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">4-2 防火區劃、騎樓、停車／地下通風、綠建築水資源、綠建材與分戶牆隔音</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>防火區劃（設計施工編第79條，115-3 真題！）</strong>：防火構造建物總樓地板面積 ≥ 1,500 m²，應按每「<span class="num">1,500 m²</span>」以具 <strong>1 小時以上防火時效及阻熱性</strong>之牆壁、防火門窗區劃（設有效<strong>自動滅火設備</strong>如自動撒水者得折減一半面積計算，即擴大至 3,000 m²）；區劃牆應突出外牆 50cm 以上（外牆交接處長 ≥ 90cm 具同等時效得免突出）。</li>
+              <li><strong>騎樓構造（第57條，113-1 真題！）</strong>：自道路境界線至地面層外牆面 ≥ <span class="num">3.5 m</span>（非 3m！）、騎樓淨高 ≥ <span class="num">3.0 m</span>、騎樓淨寬 ≥ <span class="num">2.5 m</span>、柱正面自道路境界線退後 ≥ <span class="num">15 cm</span>、向道路境界線洩水坡度 <span class="num">1/40</span>。</li>
+              <li><strong>停車空間 ＆ 地下建築物通風（第62、219條，113-1＆115-3 真題！）</strong>：
+                <br/>• 停車空間自然通風有效開口面積 ≥ 該層樓地板面積 <span class="num">5%</span>，不足須設機械通風（第62條）。
+                <br/>• 地下建築物樓地板面積 ≥ <span class="num">1,000 m²</span> 之樓層：強制設「<strong>機械進氣＋機械排氣</strong>」；未達 1,000 m²（第219條原文作「1,000 m² 以下」，例 30m×25m=750m²）：機進機排／機進自排／自進機排「<strong>三擇一皆可</strong>」！</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>緊急電源＆緊急用昇降機</strong>：防災避難設備（緊急廣播、出口標示燈、地下室污排水抽水幫浦、消防排煙）須接緊急電源——「<strong>自來水揚水泵</strong>」<span class="u">不必接</span>！緊急用昇降機機間裝修材料須採不燃材料（非「1小時防火時效」裝修）。</li>
+              <li><strong>綠建築水資源與露明管路顏色（第316–318條，115-3 真題！）</strong>：
+                <br/>• 雨水貯留利用率 &gt; <span class="num">4%</span> → 露明供水管「<span class="key">淺綠色</span>」（每 5m 標記「雨水」）。
+                <br/>• 生活雜排水回收再利用率 &gt; <span class="num">30%</span> → 露明供水管「<span class="key">深綠色</span>」（每 4m 標記）。
+                <br/>• 下水道污水管渠管材：「橘紅色」。回收水僅供沖廁／澆灌／洗車／冷卻／消防等「<strong>不與人體直接接觸</strong>」用水（<strong>禁洗手、沐浴！</strong>）。</li>
+              <li><strong>四大綠建材（第299條第12款＆內政部建研所綠建材標章）</strong>：生態、健康、再生、高性能（<strong>無「節能綠建材」</strong>）；另<strong>第 321 條</strong>係規範綠建材使用率（室內裝修、樓地板面及窗 ≥ <span class="num">60%</span>、戶外地面 ≥ <span class="num">20%</span>）。</li>
+              <li><strong>分戶牆空氣音隔音（第46-4條）</strong>：RC／密度 ≥ 2,300 kg/m³ 無筋混凝土含粉刷 ≥ <span class="num">15 cm</span>；紅磚實心磚含粉刷 ≥ <span class="num">22 cm</span>；輕隔間（總面密度 55 kg/m²、填棉厚 7.5cm）總厚 ≥ <span class="num">12 cm</span>；或 Rw ≥ <span class="num">50 dB</span>。</li>
+              <li><strong>永久性空地高度限制</strong>：不超過道路寬＋空地深度合計之 <span class="num">1.5 倍</span>，且以最寬道路寬「<span class="num">2 倍加 6 公尺</span>」為限。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 05 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 05｜環保法規大全（空污、水污、廢清、土石方、環評、噪音）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">5-1 六大環保法規精準數字與常考陷阱全表</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:17%;">環保領域</th><th style="width:49%;">現行法定標準與門檻數字</th><th style="width:34%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>營建空污圍籬</strong><br/>（管理辦法第2、4、6、8條）</td><td>①第一級（建築 ≥ 4,600 m²·月，第4條附表一）全阻隔圍籬高 ≥ <span class="num">2.4 m</span>（並設防溢座）。<br/>②第二級：一、二級防制區 ≥ <span class="num">1.8 m</span>（111/11/1 起三級防制區亦提高至 ≥ <span class="num">2.4 m</span>）。<br/>③道路轉角／轉彎 <span class="num">10 m</span> 以內得設<strong>半阻隔式圍籬</strong>（離地 <span class="num">80 cm</span> 以下非鏤空、以上網狀鏤空）。<br/>④<strong>簡易圍籬</strong>：金屬/混凝土/塑膠製作，下半部（離地 80cm 內）屬密閉式拒馬或紐澤西護欄。<br/>⑤<strong>車行路徑</strong>須鋪鋼板、混凝土、瀝青混凝土或粗級配。</td><td>①一級圍籬誤寫 2.2m 或 1.8m。<br/>②半阻隔離地高度誤寫 70/90/100cm。<br/>③車行路徑寫「<strong>鋪設防塵網</strong>」→ 錯！防塵網是用於裸露地表／堆置區，不能給車輾！</td></tr>
+            <tr><td><strong>營建空污費</strong><br/>（收費辦法第6條）</td><td>①依法免開工/使照/驗收或費額 ≤ <span class="num">1 萬元</span>：開工前全額繳納。<br/>②超過 1 萬未滿 <span class="num">500 萬元</span>：全繳，或申請開工前先繳 1/2、申請使照／驗收前繳餘額。<br/>③費額 ≥ <span class="num">500 萬元</span>：全繳，或工程期間分期平均繳納。</td><td>陷阱編造「<strong>1,000 萬以上分期平均繳納二分之一</strong>」→ 錯！沒有 1,000 萬門檻！</td></tr>
+            <tr><td><strong>水污染防治</strong><br/>（管理辦法第9、10條；水污法第41條）</td><td>①列管營建工地須於「<strong>施工前</strong>」檢具「逕流廢水污染削減計畫」報請主管機關核准（第10條）；變更時須於變更前報核。<br/>②<strong>沉砂池總設計容量</strong> ≥ 工地或作業場所總面積 × <span class="num">0.025 公尺</span>（25mm 降雨深度，第9條第3項第1款）。<br/>③工地辦公室及工寮違反生活污水放流水標準：依水污法第 41 條處 <span class="num">3 千～30 萬元</span>罰鍰。</td><td>①誤寫「取得建照時」核准或「竣工後一次申報變更」。<br/>②沉砂池係數誤記 0.02 / 0.03 / 0.04m。</td></tr>
+            <tr><td><strong>廢棄物清理法</strong></td><td>①營造業建築工程面積 ≥ <span class="num">500 m²</span> 或合約經費 ≥ <span class="num">500 萬元</span> → 檢具事業廢棄物清理計畫書並網路申報。<br/>②<strong>有害事業廢棄物</strong>貯存、清除、處理操作及檢測紀錄須妥善保存「<span class="num">3 年以上</span>」。<br/>③事業廢棄物污泥清除前須脫水乾燥至含水率 ≤ <span class="num">85%</span>（否則以槽車載運）。<br/>④<strong>法定執行機關（第5條）</strong>：直轄市／縣市環保局、鄉（鎮、市）公所。</td><td>①有害廢棄物紀錄保存陷阱常改「<strong>1 年以上</strong>」→ 錯，應 <strong>3 年</strong>！<br/>②「<strong>里辦公室</strong>」不是法定執行機關！</td></tr>
+            <tr><td><strong>剩餘土石方</strong></td><td>①承造人向地方政府申報施工計畫須含剩餘土石方處理計畫；出土期間每月底前上網申報統計月報表，次月 <span class="num">5 日</span>前核對，<strong>定期</strong>送主辦機關備查。<br/>②土石方如有運至公共工程工地處理者，應副知「<strong>工程主辦（管）單位</strong>」。</td><td>陷阱常寫副知「<strong>監造單位</strong>」或由承包商「<strong>視需求</strong>」送主辦機關備查！</td></tr>
+            <tr><td><strong>環境影響評估 ＆ 噪音管制</strong></td><td>①<strong>應辦環評門檻</strong>：高樓建築高度 ≥ <span class="num">120 m</span>；社區興建位於「<strong>山坡地</strong>」申請開發面積 ≥ <span class="num">1 公頃</span>（非都市一般土地 ≥ 10 公頃；特定農業區或保護區 ≥ 1 公頃）。<br/>②<strong>營建噪音處罰（噪音管制法第24條）</strong>：違反管制標準經限期改善，改善期限不得超過「<span class="num">4 日</span>」，未符規定得按次或按日連續處罰（可罰實際行為人或營建工程負責人）。</td><td>①山坡地社區 3 公頃須環評（≥1公頃），保護區 0.5 公頃未達 1 公頃免。<br/>②噪音限改陷阱常改成「<strong>8 日</strong>」→ 錯，應 <strong>4 日</strong>！</td></tr>
+          </tbody>
+        </table>
+        <div class="tip-box"><b>🧠 秒殺口訣：</b>「圍籬2.4/1.8/半80、車行禁防塵網；空污費1萬500萬；沉砂0.025、工寮3千~30萬；廢清雙500、有害存3年、污泥85%、無里辦；噪音限改4日；土石方副知主辦；高樓120山坡1公頃！」</div>
+      </div>
+    </section>
+
+    <!-- MODULE 06 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 06｜職業安全衛生法 ＆ 營造安全衛生設施標準【雙科通考最高CP值！】</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">6-1 鋼管施工架（CNS 4750）、模板支撐與安全網（⚠️ 含 110/1/6 修法＋圖解！）</div>
+        
+<svg viewBox="0 0 680 245" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;background:#faf8f4;border-radius:6px;border:1px solid #cbd5e1;display:block;margin:5px auto;">
+  <rect x="18" y="16" width="115" height="212" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <text x="75" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">建築構造物</text>
+  <text x="75" y="140" text-anchor="middle" font-size="10.5" fill="#475569">(穩固牆體)</text>
+  <line x1="192" y1="24" x2="192" y2="228" stroke="#0f5c55" stroke-width="3.5"/>
+  <line x1="322" y1="24" x2="322" y2="228" stroke="#0f5c55" stroke-width="3.5"/>
+  <line x1="452" y1="24" x2="452" y2="228" stroke="#0f5c55" stroke-width="3.5"/>
+  <rect x="188" y="76" width="268" height="9" fill="#d97706" rx="2"/>
+  <rect x="188" y="162" width="268" height="9" fill="#d97706" rx="2"/>
+  <line x1="192" y1="42" x2="452" y2="42" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <line x1="192" y1="59" x2="452" y2="59" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="133" y1="80" x2="192" y2="80" stroke="#1d4ed8" stroke-width="3.5"/>
+  <line x1="133" y1="166" x2="192" y2="166" stroke="#1d4ed8" stroke-width="3.5"/>
+  <circle cx="133" cy="80" r="3.8" fill="#1d4ed8"/><circle cx="133" cy="166" r="3.8" fill="#1d4ed8"/>
+  <line x1="162" y1="84" x2="162" y2="162" stroke="#1d4ed8" stroke-width="1.4"/>
+  <rect x="137" y="110" width="52" height="22" rx="4" fill="#eff6ff" stroke="#1d4ed8"/>
+  <text x="163" y="125" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">≤ 5.5m</text>
+  <text x="163" y="71" text-anchor="middle" font-size="9.5" fill="#1d4ed8">制式壁連座</text>
+  <line x1="192" y1="198" x2="452" y2="198" stroke="#0f5c55" stroke-width="1.5"/>
+  <rect x="258" y="186" width="128" height="22" rx="4" fill="#f0fdfa" stroke="#0f5c55"/>
+  <text x="322" y="201" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f5c55">水平壁連座 ≤ 7.5m</text>
+  <rect x="476" y="18" width="190" height="208" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="571" y="38" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">CNS 4750 施工架必背七數</text>
+  <text x="488" y="60" font-size="11" fill="#b91c1c" font-weight="700">① 護欄高度 ≥ 90 cm</text>
+  <text x="488" y="81" font-size="11" fill="#92400e" font-weight="700">② 工作臺寬 ≥ 40 cm (縫≤3cm)</text>
+  <text x="488" y="102" font-size="11" fill="#1d4ed8" font-weight="700">③ 壁連座：直 5.5 / 橫 7.5 m</text>
+  <text x="488" y="123" font-size="11" fill="#0f5c55" font-weight="700">④ 步行上下設備 ≤ 30 m</text>
+  <text x="488" y="144" font-size="11" fill="#6d28d9" font-weight="700">⑤ 技師簽章：高≥7m且330m²</text>
+  <text x="488" y="164" font-size="10.5" fill="#334155">⑥ 組配主管：高≥5m｜低立柱≥1m</text>
+  <text x="488" y="184" font-size="10.2" fill="#334155">⑦ 懸吊鏈條斷面直徑縮減 ≤ 10%</text>
+  <text x="488" y="205" font-size="10.5" fill="#64748b">下方設斜籬防護網｜安全網≤7m</text>
+</svg>
+
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:26%;">設施／條文項目</th><th style="width:38%;">現行法定精準數字</th><th style="width:36%;">💣 易混淆地雷 ＆ 修法提醒</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>壁連座＆工作臺</strong>（第45、48條）</td><td>壁連座：<strong>垂直 ≤ <span class="num">5.5 m</span>、水平 ≤ <span class="num">7.5 m</span></strong>。<br/>高 ≥ 2m 工作臺：<strong>寬 ≥ <span class="num">40 cm</span></strong>（踏板縫 ≤ <span class="num">3 cm</span>、支撐 ≥ 2 處）、<strong>護欄 ≥ <span class="num">90 cm</span></strong>、低於立柱頂點 ≥ <span class="num">1 m</span>；鄰構造物<strong>下方</strong>設斜籬防護網。</td><td>最常把寬 40cm 改 30/35cm、把垂直 5.5m 改 7.5m！全面強制符合 CNS 4750 年分為 <strong>108 年</strong>（非 106 年）。</td></tr>
+            <tr><td><strong>上下設備、橋梁護欄與安全網</strong>（第17、19、22、51、151條）</td><td>高差 &gt; <span class="num">1.5 m</span> 設安全上下設備（職安設施規則第228條）；施工架步行至上下設備 ≤ <span class="num">30 m</span>（第51條）。<br/>安全網攔截高度（第22條）：一般作業 ≤ <span class="num">7 m</span>（鋼構組配依第151條為二層樓或 <span class="num">7.5 m</span> 內），向外延伸依攔截高 ≥ 2.5 / 3 / 4 m；<strong>橋梁高 ≥ 2m 設鋼管護欄（管徑 ≥ 3.8 cm），杆柱相鄰間距 ≤ <span class="num">2.5 m</span></strong>（第19條）；高 ≥ 2m 須訂「<strong>墜落災害防止計畫</strong>」（第17條）。</td><td>步行距離陷阱改 40m！安全母索（第23條）最小斷裂強度 ≥ <span class="num">2,300 kg</span>。</td></tr>
+            <tr><td><strong>懸吊式施工架</strong>（第56條，歷年考 3 次！）</td><td>吊纜／鋼索安全係數 ≥ <span class="num">10</span>、吊鉤 ≥ <span class="num">5</span>；<strong>鏈條斷面直徑減少超過 <span class="num">10%</span></strong>、延伸超過 <span class="num">5%</span> 或龜裂不得使用；鋼索一撚間素線截斷 <strong><span class="num">10%</span> 以上</strong>不得使用（即合格須 &lt; 10%）。</td><td>113-1、114-2、115-1 考出鏈條斷面直徑縮減上限 <strong>10%</strong>！</td></tr>
+            <tr><td><strong>⚠️ 110/1/6 修法：簽章設計 vs 作業主管</strong>（第40、41、131條）</td><td>①專任工程人員或技師簽章強度計算書與圖說：<strong>高 ≥ <span class="num">7 m</span> 且「立面面積」≥ <span class="num">330 m²</span></strong> 之施工架（第40條）、<strong>高 ≥ <span class="num">7 m</span> 且「面積」≥ <span class="num">330 m²</span></strong> 之模板支撐（第131條）、高 ≥ 7m 吊料平臺、施工構臺、懸吊／懸臂施工架。<br/>②指派<strong>施工架組配作業主管</strong>（第41條）：高 ≥ <span class="num">5 m</span> 施工架組拆。</td><td>110 年前舊法簽章門檻為「高 5m（模板 100m²）」！<strong>移動式施工架</strong>高度含腳輪計，未達法定門檻（如真題「高 2m 以上之移動式施工架」）免技師簽章。作業主管職責：決定方法指揮、檢點並汰換「<strong>施工架</strong>」不良品（非「非施工架」不良品！）、督導防護具、確認安衛設備。</td></tr>
+            <tr><td><strong>風速／高溫／階梯／危險性機械</strong></td><td>風速考點：歷屆真題（111-1、113-2、114-1）命題<strong>營建用提升機（施工電梯）瞬間風速 <span class="num">30 m/s</span></strong> 停工且官方正解選 30 m/s〔註：法條原意為《起重規則》第90條逾 30 m/s 增設拉索、第92條遭受 30 m/s 或 4 級地震後再使用檢查，第91條強風停工實務函釋為 10 分鐘平均 ≥ 10 m/s；遇該原題請選 30 m/s！〕；起重機／吊籠強風停工 <span class="num">10 m/s</span>。<br/>高溫每日工時 ≤ <span class="num">6 小時</span>；&gt; 8m 階梯每隔 <span class="num">7 m</span> 設平台；施工斜坡走道 ≤ 30°（≥ 15° 加釘間距 &lt; 30cm 之「<strong>止滑板條</strong>」）。</td><td><strong>危險性機械（職安細則第22條，高頻必考！）</strong>：≥3t 固定/移動式起重機、≥3t 人字臂起重桿、營建用升降機、≥20m 營建用提升機、吊籠——<strong>不含「簡易提升機」與「工廠之升降機」</strong>！開挖土石禁止堆放於坡肩！</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title">6-2 職災通報、雇主刑責、感電防範、承攬連帶責任與災害原因三層次</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>職災定義＆8 小時通報（職安法第2、37條）</strong>：限勞動場所原因（<strong>通勤車禍非職安法職災</strong>）。發生①死亡、②罹災 ≥ 3 人、③ ≥ 1 人住院 → 雇主須於「<span class="num">8 小時內</span>」通報勞動檢查機構！</li>
+              <li><strong>⚠️ 雇主刑責重大修法（第40、41條，總統 114/12/19 公布、115/7/1 施行 — 2027/01/10 考場完全適用新法！）</strong>：
+                <br/>• 違反第 6 條致<strong>死亡災害</strong>（第40條）：新法提高為 <span class="num">5 年以下有期徒刑、拘役或科或併科 150 萬元以下罰金</span>（舊法原 3 年／30 萬）。
+                <br/>• 致<strong>3 人以上罹災</strong>、違反停工通知、或<strong>「故意」違反第 37 條第 4 項未經許可移動破壞現場</strong>（第41條）：新法提高為 <span class="num">3 年以下有期徒刑、拘役或科或併科 100 萬元以下罰金</span>（舊法原 1 年／18 萬）。
+                <br/>• 處罰主體為「<strong>雇主（事業經營負責人）</strong>」（非工地主任、工作場所負責人或監造人員）。</li>
+              <li><strong>感電防範</strong>：交流電焊機應裝設「<strong>自動電擊防止裝置</strong>」；勞工因感電再從施工架墜落，職災類型依最初肇因歸類為「<strong>感電災害</strong>」！</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>交付承攬危害告知＆連帶責任（第25、26條，⚠️115/7/1 新法強化！）</strong>：原事業單位應於「<strong>事前實施風險評估</strong>」並具體告知承攬人工作環境、危害因素及安衛措施，且於承攬期間「<strong>使承攬人依評估結果確實執行</strong>」（不可僅於承攬契約書面形式告知，歷年高頻 3 考！）。原事業單位就職災「補償」負無過失連帶責任；若本身違反職安法，就「<strong>補償與損害賠償</strong>」皆負連帶責任。</li>
+              <li><strong>勞基法第 59 條職災補償 4 項</strong>：醫療、原領工資、失能（殘廢）、死亡補償（<strong>不含「民事補償」</strong>）。</li>
+              <li><strong>災害原因三層秒判（第一類科必考！）</strong>：
+                <br/>• <span class="key">直接原因</span>＝襲擊人體之<strong>能量或危害物本身</strong>（電流、墜落重力、撞擊）
+                <br/>• <span class="key">間接原因</span>＝<strong>不安全動作</strong>或<strong>不安全環境</strong>（未設交管、無護欄、未指派現場組配主管）
+                <br/>• <span class="key">基本原因</span>＝<strong>安全衛生管理制度缺失</strong>（未實施作業危害辨識、評估與控制）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title red">6-3 ⚠️ 2027/01/10 考前必看：近六年四大重要修法「新舊制對照總整理」</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:18%;">施行日／法規</th><th style="width:26%;">舊制（老考古題原選項）</th><th style="width:56%;">✅ 2027/01/10 考場現行最新規定（必背！）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>110/1/6 施行</strong><br/>營造安衛第40、131條</td><td>施工架高 5m、模板高 5m 且面積 100m² 須技師簽章</td><td>改為「<strong>高 ≥ 7m 且立面面積 ≥ 330m² 施工架</strong>」及「<strong>高 ≥ 7m 且面積 ≥ 330m² 模板支撐</strong>」須專任工程人員或技師簽章（高 5m 仍須設組配作業主管）。</td></tr>
+            <tr><td><strong>111/11/1 施行</strong><br/>營建空污管理辦法</td><td>第二級工程圍籬高度一律 ≥ 1.8m</td><td>一、二級防制區第二級工程維持 ≥ 1.8m，惟<strong>三級防制區之第二級工程圍籬亦提高至 ≥ 2.4m</strong>（第一級一律 ≥ 2.4m）。</td></tr>
+            <tr><td><strong>112/1/1 施行</strong><br/>政府採購法金額</td><td>公告金額 100 萬｜中央小額採購 10 萬以下</td><td><strong>公告金額調高為 150 萬元</strong>｜<strong>小額採購調高為 15 萬元以下</strong>（查核工程/財物 5,000 萬、巨額工程 2 億均維持不變）。</td></tr>
+            <tr><td><strong>⚠️ 115/7/1 施行</strong><br/>職業安全衛生法<br/>第 40、41、26 條</td><td>第40條致死：3年／30萬<br/>第41條3人罹災/破現場：1年／18萬</td><td>總統 114/12/19 公布、115/7/1 全面施行！<strong>第 40 條致死提高為 5 年以下／150 萬元以下罰金</strong>；<strong>第 41 條致 3 人罹災、違停工、故意破壞現場提高為 3 年以下／100 萬元以下罰金</strong>；第 26 條增訂承攬須「事前實施風險評估並使承攬人確實執行」！</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <div class="part-divider page-break">第二篇｜第一類科管理、計算、測量、假設、大地與土木全攻略</div>
+
+    <!-- MODULE 07 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 07｜施工計畫、物料管理、倫理、日誌與公共工程三級品管（4～6 連考區！）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">7-1 物料六大分類、物料目的與驗收分工（114–115 年連續 4～6 次全出！）</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:15%;">六大分類</th><th style="width:47%;">精準定義</th><th style="width:38%;">舉例 ＆ 易混陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>原料</strong></td><td>未加工或初次加工之基礎材料</td><td>砂石、水泥、鋼胚（陷阱：套用完成品定義！）</td></tr>
+            <tr><td><strong>物料</strong></td><td>用於裝配組裝的零件</td><td>螺絲（帽）、開關、五金零件</td></tr>
+            <tr><td><strong>在製品</strong></td><td>尚在加工中的半成品</td><td>未完成加工之構件</td></tr>
+            <tr><td><strong>完成品</strong></td><td>已製造、檢驗完成準備出貨或庫存的物品</td><td>成品門窗、成品機電設備</td></tr>
+            <tr><td><strong>供應品</strong></td><td>製造必須使用、但不成為產品一部分之<strong>消耗品</strong></td><td><strong>車刀、油料</strong>、潤滑油（常與設備項目對調！）</td></tr>
+            <tr><td><strong>設備項目</strong></td><td>機器之備用零件與其他附屬設備</td><td><strong>鑽模、夾具</strong>（常與供應品對調！）</td></tr>
+          </tbody>
+        </table>
+        <ul class="pts">
+          <li><strong>物料管理目的（6連考！）</strong>：規格標準化、管制採購價、維持合理存量、確保品質與供應商關係——<strong>絕非「確保有餘量可以轉賣」</strong>！</li>
+          <li><strong>物料驗收權責分工（4連考！）</strong>：形狀、數量與度量衡規範 →「<strong>收料人員</strong>」負責；品質與性能檢驗 →「<strong>檢驗人員</strong>」負責（<strong>非工地主任！</strong>驗收單由檢驗與收料人員簽章）。部分合格得先行收料；缺點分致命／<strong>主要（減低製成品效能）</strong>／次要。</li>
+          <li><strong>採購分包「作頭案件」</strong>：工資金額佔預算金額 <span class="num">80%</span> 以上之勞務工程！供應商管理考核評鑑主項為品質、交期、價格、服務（不含「工安」）。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title">7-2 施工計畫、倫理、日誌、界面整合、估價與公共工程三級品管</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>整體 vs 分項施工計畫</strong>：「整體施工計畫」具施工綱領及指導原則功能（可不含「工程爭議處理」）；「分項施工計畫」具技術性指導功能。專任工程人員須簽名負責；監造得另行規定專章；送審有出入須施工前重送（不可完工後抽換）；缺失追蹤表須記錄（不可改善免記錄）。</li>
+              <li><strong>工程倫理（6連考！）</strong>：最典型討論主題＝「<strong>兩難困境</strong>」；「<strong>個人薪資高低</strong>」<span class="u">沒牽涉</span>工程倫理！對業主責任須以「合法合規」為前提。</li>
+              <li><strong>公共工程施工日誌（4連考！）</strong>：「<strong>工地材料管理概況</strong>」屬獨立第 3 項，<strong>不在「八、重要事項記錄」</strong>！第 8 項登載機關監造指示、緊急異常通報、專任工程人員督察紀錄。</li>
+              <li><strong>高頻反例總匯</strong>：界面整合圖避敲除省成本＝「<strong>經濟性</strong>」、有 PCM 時承造人權責＝「<strong>協辦</strong>」、業主應主動協調；施工模組化不含「<strong>工程客製化</strong>」；一般估價重大影響因素不含「<strong>公司組織型態</strong>」（歷年考 3 次）；交維計畫不含「<strong>工程成效</strong>」；PCCES 碼「M XXXXX…」中間 5 碼＝「<strong>施工綱要規範綱要編碼</strong>」。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>公共工程三級品管制度（品管作業要點第4、10點）</strong>：
+                <br/>• <strong>一級：品質管制（QC）</strong>＝<strong>施工廠商</strong>執行（品質計畫、自主檢查）。廠商 <span class="num">2,000 萬</span>以上至少設 1 名品管人員（5,000 萬以上專職；2,000~5,000 萬不得跨越他標）；<span class="num">2 億元</span>以上至少 2 人。
+                <br/>• <strong>二級：品質保證（QA）</strong>＝<strong>主辦機關＆監造單位</strong>執行（監造計畫、停留點、抽查）。<span class="num">5,000 萬</span>以上監造設專職現場人員 ≥ 1 人、<span class="num">2 億元</span>以上 ≥ 2 人，常駐工地不得跨越他標！
+                <br/>• <strong>三級：品質查核</strong>＝工程主管機關「<strong>工程施工查核小組</strong>」（採購法第70條）。</li>
+              <li><strong>品質名詞 ＆ 七大手法</strong>：QC（製造現場交付前管制）vs QA（使人們「<strong>確信</strong>」滿足品質要求之系統活動）vs SQC（抽樣取代全檢省成本）；戴明指出 80% 品質問題源自管理階層；QC 七手法「<strong>查柏特散管直層</strong>」（查核表、柏拉圖、特性要因圖/魚骨圖、散佈圖、管制圖、直方圖、層別法——<strong>不含「腦力激盪」</strong>！）。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 08 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 08｜★進度網圖（CPM／PDM 雙要徑趕工）與成本計算實戰全攻略（圖解！）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">8-1 ADM vs PDM、前置邏輯（FS/SS）、浮時公式與單／雙要徑趕工成本計算</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:17%;">比較項目</th><th style="width:41%;">ADM（箭線網圖，AOA）</th><th style="width:42%;">PDM（節點網圖，AON）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>工項與邏輯</strong></td><td>以「<strong>箭線</strong>」表作業；僅能表先行與後續（FS 0）</td><td>以「<strong>節點方框</strong>」表作業；可表 <strong>FS、SS、FF、SF</strong> 四種關係</td></tr>
+            <tr><td><strong>虛作業 Dummy</strong></td><td><strong>需要</strong>工期為 0 之虛作業表達邏輯</td><td><strong>不需要</strong>虛作業！（歷年連考陷阱）且易電腦化</td></tr>
+          </tbody>
+        </table>
+        <ul class="pts">
+          <li><strong>PDM 前置關係 ES 秒算（108-2 #13、111-1 #11 真題！）</strong>：多項前置作業匯入同一作業 C 時，分別算出各前置推得之 ES，<strong>取最大值</strong>！例：A 完成 EF=10 與 C 為 FS−1（C 可在 10−1=第9天始）、B 開始 ES=10 與 C 為 SS+2（C 須等 10+2=第12天始）→ 取大者 <strong>ES_C = 第 12 天</strong>（選「最早第 9 天」為錯！）。</li>
+          <li><strong>三種浮時 ＆ 計算起點轉日報表（109-2 #38、112-2 #34）</strong>：總浮時 <b>TF = LS − ES = LF − EF</b>（要徑作業 TF=0 且必然相等）；<strong>總浮時 − 自由浮時(FF) ＝ 干擾浮時(INTF)</strong>（非獨立浮時！）；自由浮時為 0 時干擾浮時可為 0 或不為 0。<strong>起點為 0 之 ES/LS 換算成「開工為第 1 天」之工程日報表天數須加 1</strong>（例：計算得 ES=17 → 日報表「第 18 天」開工！）。</li>
+          <li><strong>雙要徑同時趕工 ＆ 界限工期（114-3～115-3 連續出題！）</strong>：壓縮要徑會消耗並行路徑浮時而產生新要徑（縮短愈多天方案愈複雜，非愈簡單！）；當存在<strong>兩條並行要徑</strong>時，壓縮 1 天須同時壓縮兩條要徑（選兩條要徑各自最便宜作業相加，或選兩條要徑共用之作業，取總成本最低者！例 115-3 #42：兩條要徑壓 1 天分別縮 16,000 + 12,000 ＝ <strong>28,000 元</strong>）。「<strong>界限工期</strong>」＝將所有作業壓縮至可縮極限後之最長路徑工期。</li>
+        </ul>
+        
+<svg viewBox="0 0 680 215" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;background:#faf8f4;border-radius:6px;border:1px solid #cbd5e1;display:block;margin:5px auto;">
+  <text x="16" y="24" font-size="12.5" font-weight="800" fill="#0f172a">圖解範例：CPM 網圖求要徑與壓縮 2 天最低成本（三步驟套用所有趕工題！）</text>
+  <circle cx="50" cy="112" r="20" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <text x="50" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">起點</text>
+  <rect x="122" y="42" width="96" height="42" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="170" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">作業 A (10天)</text>
+  <text x="170" y="76" text-anchor="middle" font-size="10" fill="#7f1d1d">可縮2天｜1.6萬/天</text>
+  <rect x="270" y="42" width="96" height="42" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="318" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">作業 B (12天)</text>
+  <text x="318" y="76" text-anchor="middle" font-size="10" fill="#7f1d1d">可縮1天｜1.2萬/天</text>
+  <rect x="122" y="138" width="96" height="42" rx="6" fill="#f0fdfa" stroke="#0f5c55" stroke-width="1.8"/>
+  <text x="170" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f5c55">作業 C (8天)</text>
+  <text x="170" y="172" text-anchor="middle" font-size="10" fill="#115e59">可縮1天｜1.0萬/天</text>
+  <rect x="270" y="138" width="96" height="42" rx="6" fill="#f0fdfa" stroke="#0f5c55" stroke-width="1.8"/>
+  <text x="318" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f5c55">作業 D (12天)</text>
+  <text x="318" y="172" text-anchor="middle" font-size="10" fill="#115e59">可縮2天｜1.4萬/天</text>
+  <circle cx="418" cy="112" r="20" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+  <text x="418" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">終點</text>
+  <line x1="69" y1="102" x2="120" y2="66" stroke="#b91c1c" stroke-width="2.2"/>
+  <line x1="218" y1="63" x2="268" y2="63" stroke="#b91c1c" stroke-width="2.2"/>
+  <line x1="366" y1="66" x2="400" y2="100" stroke="#b91c1c" stroke-width="2.2"/>
+  <line x1="69" y1="122" x2="120" y2="156" stroke="#0f5c55" stroke-width="1.8"/>
+  <line x1="218" y1="159" x2="268" y2="159" stroke="#0f5c55" stroke-width="1.8"/>
+  <line x1="366" y1="156" x2="400" y2="124" stroke="#0f5c55" stroke-width="1.8"/>
+  <rect x="454" y="34" width="212" height="168" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="466" y="54" font-size="11.5" font-weight="800" fill="#0f172a">三步驟秒算流程：</text>
+  <text x="466" y="74" font-size="10.8" fill="#b91c1c" font-weight="700">1. 列所有路徑找最長要徑：</text>
+  <text x="474" y="90" font-size="10.2" fill="#334155">A→B = 10+12 = 22天（要徑！）</text>
+  <text x="474" y="105" font-size="10.2" fill="#334155">C→D = 8+12 = 20天（浮時2天）</text>
+  <text x="466" y="125" font-size="10.8" fill="#1d4ed8" font-weight="700">2. 壓第1天 (22→21)：</text>
+  <text x="474" y="140" font-size="10.2" fill="#334155">要徑A/B選最便宜 B（+1.2萬）</text>
+  <text x="466" y="159" font-size="10.8" fill="#0f5c55" font-weight="700">3. 壓第2天 (21→20)：</text>
+  <text x="474" y="174" font-size="10.2" fill="#334155">B已縮滿，改縮 A（+1.6萬）</text>
+  <text x="466" y="193" font-size="11" font-weight="800" fill="#92400e">合計最低增成本 = 2.8 萬元！</text>
+</svg>
+
+      </div>
+
+      <div class="block">
+        <div class="block-title">8-2 成本績效評估（EVM）六大公式、S-Curve 判圖與單／雙工項專案盈虧手算</div>
+        
+<svg viewBox="0 0 680 198" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;background:#faf8f4;border-radius:6px;border:1px solid #cbd5e1;display:block;margin:5px auto;">
+  <text x="16" y="23" font-size="12.5" font-weight="800" fill="#0f172a">圖解範例：EVM 實獲值 S-Curve 三線秒判圖（115-1～115-3 連續 3 次真題核心！）</text>
+  <line x1="56" y1="170" x2="412" y2="170" stroke="#334155" stroke-width="1.8"/>
+  <line x1="56" y1="36" x2="56" y2="170" stroke="#334155" stroke-width="1.8"/>
+  <text x="396" y="186" font-size="10.5" fill="#475569">時間 (月)</text>
+  <text x="12" y="48" font-size="10.5" fill="#475569">累積費</text>
+  <path d="M 56 170 C 135 148, 205 78, 392 36" fill="none" stroke="#1d4ed8" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <path d="M 56 170 C 130 160, 195 118, 282 92" fill="none" stroke="#0f5c55" stroke-width="2.8"/>
+  <path d="M 56 170 C 126 165, 195 135, 282 120" fill="none" stroke="#b91c1c" stroke-width="2.2"/>
+  <line x1="282" y1="42" x2="282" y2="170" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4,4"/>
+  <circle cx="282" cy="67.8" r="3.8" fill="#1d4ed8"/>
+  <circle cx="282" cy="92" r="4.2" fill="#0f5c55"/>
+  <circle cx="282" cy="120" r="3.8" fill="#b91c1c"/>
+  <text x="282" y="185" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">查核月 T</text>
+  <rect x="290" y="60" width="122" height="15" rx="2" fill="#faf8f4" fill-opacity="0.92"/>
+  <text x="292" y="71" font-size="10" font-weight="700" fill="#1d4ed8">PV 預定進度對應預算</text>
+  <text x="292" y="96" font-size="10" font-weight="700" fill="#0f5c55">EV 實際進度對應預算</text>
+  <text x="292" y="124" font-size="10" font-weight="700" fill="#b91c1c">AC 實際進度發生成本</text>
+  <rect x="436" y="34" width="230" height="148" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="448" y="54" font-size="11.5" font-weight="800" fill="#0f172a">看圖黃金規則（都拿 EV 減！）</text>
+  <text x="448" y="76" font-size="11" font-weight="700" fill="#1d4ed8">① 進度差異 SV = EV − PV</text>
+  <text x="456" y="92" font-size="10.2" fill="#334155">本圖 EV 在 PV 下方 → 進度落後</text>
+  <text x="448" y="115" font-size="11" font-weight="700" fill="#0f5c55">② 成本差異 CV = EV − AC</text>
+  <text x="456" y="131" font-size="10.2" fill="#334155">本圖 EV 在 AC 上方 → 成本有結餘！</text>
+  <text x="448" y="156" font-size="10.5" fill="#92400e" font-weight="800">③ 預測完工 EAC = AC ÷ 完成比</text>
+  <text x="448" y="172" font-size="10.5" fill="#b91c1c" font-weight="800">④ 預測盈虧 = 合約金額 − EAC</text>
+</svg>
+
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:24%;">EVM 核心術語＆公式</th><th style="width:41%;">精準定義與公式（109-3～115-3 必考！）</th><th style="width:35%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>三大基準名詞</strong></td><td><b>BCWS = PV</b>（預定進度對應預算）<br/><b>BCWP = EV</b>（實際進度對應預算＝可動用預算）<br/><b>ACWP = AC</b>（實際進度發生成本＝成本實績）</td><td><strong>絕無「ACWS」此術語！</strong>（109-3 #39 真題陷阱）。可動用預算 = 工程預算 × 完成比（75萬×80% = 60萬）。</td></tr>
+            <tr><td><strong>差異值 SV ＆ CV</strong></td><td>進度差異 <b>SV = EV − PV</b>（&gt;0 超前、&lt;0 落後）<br/>成本績效 <b>CV = EV − AC</b>（&gt;0 結餘、&lt;0 超支）</td><td>永遠拿 <strong>EV (BCWP)</strong> 減別人！進度落後達 <span class="num">5%</span> 應召開趕工會議（111-2 #36）。</td></tr>
+            <tr><td><strong>績效指數 SPI ＆ CPI</strong></td><td>進度指數 <b>SPI = EV / PV</b>（&gt;1 良好、&lt;1 不良）<br/>成本指數 <b>CPI = EV / AC</b>（&gt;1 良好、&lt;1 不良）</td><td>陷阱寫成 <strong>CPI = AC / EV</strong>（分子分母寫反！112-2 #9）。例：EV=2千萬、AC=4千萬 → <b>CPI = 0.5</b>（無單位！）。</td></tr>
+            <tr><td><strong>完工預測 EAC ＆ 盈虧</strong></td><td>完工成本預測 <b>EAC = 成本實績 AC ÷ 完成比</b><br/>預測盈虧 ＝ <strong>合約金額 − 完工成本預測 EAC</strong></td><td>①陷阱寫「完成比 ÷ 實績」！<br/>②算盈虧須用「<strong>合約金額</strong>」減（不可誤用工程預算！）。</td></tr>
+          </tbody>
+        </table>
+        <div class="worked-box">
+          <strong>✅ 真題手算 A（單工項，113-1/114-2 #39）：</strong>契約金額 330 萬、預算 300 萬，完成 45% 時實績 120 萬 → EAC = 120萬÷0.45 = 266.67萬 → 盈虧 = <strong>330萬 − 266.67萬 = 盈餘 633,000 元</strong>（誤用預算 300萬會錯選 333,000）。<br/>
+          <strong>✅ 真題手算 B（雙工項專案加總，111-2 #37–40）：</strong><br/>
+          • 作業 A（合約 150 萬、預算 140 萬、完成 70%、實績 100 萬）：EAC_A = 100萬÷0.7 = <strong>1,429 仟元</strong> → A 盈虧 = 1,500 − 1,429 = <strong>+71 仟元</strong>。<br/>
+          • 作業 B（合約 250 萬、預算 225 萬、完成 90%、實績 225 萬）：EAC_B = 225萬÷0.9 = 2,500 仟元 → B 盈虧 = 2,500 − 2,500 = <strong>0 仟元</strong>。<br/>
+          • <strong>專案總預測盈虧</strong> = (+71) + 0 = <strong>盈餘 71 仟元</strong>！<br/>
+          <strong>💣 檢查重點地雷（114-1～115-3 連續 5 考！）：</strong>實施中檢查重點<strong>僅 3 項</strong>：①當時工程進度、②目前進度對應預算（可動用預算）、③目前實際支出（成本實績）——<strong>四大考場陷阱（非檢查重點）：員工分潤、目前成本用於成本績效控管的狀況（115-1 #38 正解）、改善進度管控、管控人員招募！</strong>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">8-3 工程估價、單價分析、直接／間接成本、採購分包分類與優良營造獎勵</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>直接成本 vs 間接成本（108-3 #14、113-2 #8）</strong>：直接成本＝直接投入工程之人工、<strong>工程材料費</strong>、機具、分包費；間接成本＝工務所費、總公司分攤管理費、印花稅、規費保險（<strong>以人事管理費為主，由總公司統籌主導</strong>，非採購與工地共管！）。</li>
+              <li><strong>單價分析（113-2 #9）</strong>：「工料分析（工率）」×「基本單價（費率）」＝複價；工率含出工數、機具工時與材料數量，<strong>材料數量「必須將損耗計入」</strong>（陷阱寫大多不計入損耗！）。</li>
+              <li><strong>成本管理系統事前準備 3 大重點（108-3/110-2/111-1）</strong>：①成本科目設定、②精確數量計算、③單價分析與市場調查——<strong>不含系統架構確立、品質稽核、資金成本效益</strong>！</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>估價＆成本超支＆PDCA</strong>：工程估價重點＝決定成本項目之「<strong>質與量</strong>」（113-3 #10）；預算超支原因含訪價不確實、標單漏項、作業順序錯誤（不含契約本文未釋疑）；修正預算＆趕工計畫皆屬 PDCA 之「<strong>Action</strong>」；WBS 功能不含「縮短工期」。</li>
+              <li><strong>採購分包案件分類（108-3/110-2/111-2）</strong>：「<strong>作頭案件</strong>」＝工資金額佔預算 <span class="num">80%</span> 以上之勞務工作；「<strong>工程案件</strong>」＝工資金額佔預算 <span class="num">60%</span> 以下（含工帶料）。</li>
+              <li><strong>優良營造業實質獎勵（營造業法第51條，113-3 #1）</strong>：承攬政府工程時，<strong>押標金、工程保證金、工程保留款各得減少 <span class="num">50%</span></strong>——<strong>不含「工程預付款增加 50%」</strong>（法定預付款係增加 <span class="num">10%</span>，非 50%）！</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 09 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 09｜★工程測量、中誤差（誤差傳播）＆ 7 大測量計算真題手算專章</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">9-1 施工測量原則、誤差分類、測定新點 6 法與必背精度標準表</div>
+        <ul class="pts">
+          <li><strong>三大原則與準備作業</strong>：<strong>由整體到局部、先控制後碎部、先高級後低級</strong>；施工測量精度與結構形式、材料、大小有關（<strong>與工程價格無關</strong>，114-2 #1）；準備作業不含「設計圖說送審」；整地放樣不含「沉陷監測」。</li>
+          <li><strong>三大誤差秒辨（109-3 #1、111-2 #1）</strong>：①<strong>粗差（Gross Error）</strong>＝人員輕忽、讀錯記錯；②<strong>系統誤差</strong>＝儀器偏差或環境規律引起，須靠「儀器檢定、找規律改正、正倒鏡觀測」消除（<strong>連續多次觀測取平均無法消除系統誤差！</strong>）；③<strong>偶然誤差</strong>＝隨機分布，可藉多次觀測取平均減小，其離散度大小以「<strong>中誤差 σ</strong>」表示（113-2 #1）。</li>
+          <li><strong>測定新點 6 法與沉陷／高程觀測</strong>：量兩距 AP、BP＝「<strong>三邊法</strong>」（AP 距離不便量測時不適用三邊法，114-1 #33）；量角 ∠BAp 及距 Ap＝「<strong>光線法</strong>」（108-2 #37）；單純兩點無法用「交點法」定新點；沉陷觀測用直接水準、靜力水準、三角高程（<strong>不含「基準線法」</strong>，115-1 #2；沉陷點採球形接觸點）；梯間垂準不用「水準儀照準」，外部干擾不含「重力」；雷射水平儀<strong>無法</strong>自動消除前後視距差誤差（109-2 #1）。</li>
+        </ul>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:29%;">測量／工程項目</th><th style="width:25%;">必背容許誤差／精度</th><th style="width:46%;">歷屆真題常考細節</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>捷運潛盾隧道貫通誤差＆斷面</td><td>貫通 ≤ <span class="num">10 cm</span>｜斷面 ≥ <span class="num">8 點</span></td><td>影響橫向貫通主因＝「<strong>方位角引測誤差</strong>」（115-1 #33）；貫通後測襯砌斷面至少 8 點（114-3 #3）。</td></tr>
+            <tr><td>高層建築物軸線傾斜度精度</td><td><span class="num">1/2,000 ～ 1/1,000</span></td><td>110-1 #3 真題！區分鋼構總誤差 1~8 mm、RC 構造 10~30 mm。</td></tr>
+            <tr><td>鋼構總允許誤差 vs RC 構造</td><td>鋼構 <span class="num">1～8 mm</span>｜RC <span class="num">10～30 mm</span></td><td>裂縫寬度觀測至 <span class="num">0.1 mm</span>；A 級混凝土模面突出誤差 <span class="num">±3 mm</span>。</td></tr>
+            <tr><td>都卜勒雙頻雷射干涉儀</td><td><span class="num">0.01 μm</span>（微米）</td><td>陷阱把單位改 <strong>0.01 nm</strong>（奈米）！精密雷射測距儀達 mm 以下。</td></tr>
+            <tr><td>都計直線道路中線偏差＆整樁</td><td>偏差 ≤ <span class="num">15 cm</span> 視為無誤</td><td>實測偏 13 cm 視為無誤免修！管道縱斷面整樁間距 <span class="num">20～50 m</span>（非 200~500m）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title">9-2 中誤差（σ）六大誤差傳播與權比公式 ＆ 歷屆真題逐題手算（必拿 4～6 分！）</div>
+        <div class="formula-bar">
+          ① 倍數 z = k·x → <b>σ_z = |k| · σ_x</b>　　② 獨立和差 z = a±b±c → <b>σ_z = √(σ_a² + σ_b² + σ_c²)</b><br/>
+          ③ 矩形周長（長L、寬W各測1次）P = 2L+2W → <b>σ_P = √((2σ_L)² + (2σ_W)²) = 2√(σ_L² + σ_W²)</b><br/>
+          ④ 矩形面積 A = L × W → <b>σ_A = √((W·σ_L)² + (L·σ_W)²)</b>　　⑤ 斜距平距 D = S·cosα → <b>σ_D = √((cosα·σ_S)² + (S·sinα·σ_α弧度)²)</b><br/>
+          ⑥ 等精度平均值中誤差 <b>σ_mean = σ / √n</b>；權與中誤差平方成反比 <b>P ∝ 1/σ² ∝ n</b>（弧度換算：<b>1 弧度 ρ" ≈ 206,265"</b>）
+        </div>
+        <div class="two-col">
+          <div>
+            <div class="worked-box" style="margin-top:0;">
+              <strong>✅【中誤差真題 1】115-3 #32–33（三段路燈總長＆中誤差）</strong><br/>
+              AB = 31.25±0.03m、BC = 43.67±0.04m、CD = 23.12±0.02m：<br/>
+              • 總長 = 31.25 + 43.67 + 23.12 = <b>98.04 m</b><br/>
+              • 總長中誤差 σ = √(0.03² + 0.04² + 0.02²) = √(0.0009+0.0016+0.0004) = √0.0029 ≈ <b>0.054 m ≈ 0.05 m</b>！（勿直接相加 0.09m！）
+            </div>
+            <div class="worked-box">
+              <strong>✅【中誤差真題 2】113-1 #31–32（矩形周長＆面積中誤差，超易錯！）</strong><br/>
+              矩形基地長 L=40m、寬 W=20m，<strong>長寬各測 1 次</strong>，中誤差均 σ=20mm (0.02m)：<br/>
+              • <b>周長中誤差</b>（P=2L+2W）：σ_P = √((2×20)² + (2×20)²) = √3200 ≈ <b>56.6 mm ≈ 57 mm</b>！（💣陷阱：誤當 4 個獨立邊算 √(20²×4)=40mm 會中計！）<br/>
+              • <b>面積中誤差</b>（A=L×W）：σ_A = √((20×0.02)² + (40×0.02)²) = √(0.16 + 0.64) = √0.80 ≈ <b>0.894 m² ≈ 0.9 m²</b>！
+            </div>
+          </div>
+          <div>
+            <div class="worked-box" style="margin-top:0;">
+              <strong>✅【中誤差真題 3】111-1 #31–32（斜距化平距＆標準差）</strong><br/>
+              斜距 S = 20.00±0.05 m、仰角 α = 30°±10"（cos30°≈0.866, sin30°=0.5）：<br/>
+              • 水平距離 D = 20 × 0.866 = <b>17.32 m</b><br/>
+              • σ_D = √((0.866×0.05)² + (20×0.5×10/206265)²) = √(0.0433² + 0.00048²) ≈ <b>0.043 m ≈ 0.040 m</b>！
+            </div>
+            <div class="worked-box">
+              <strong>✅【中誤差真題 4】113-2 #31–32 ＆ 114-1 #1（倍數、和差與權比）</strong><br/>
+              • 倍數 z = 4x，σ_x = ±3cm → σ_z = 4 × 3 = <b>±12 cm</b>。<br/>
+              • 和差 z = a+b+c+d，各 ±2cm → σ_z = √(4×2²) = √16 = <b>±4 cm</b>。<br/>
+              • <strong>權比</strong>：等精度第一組測 3 次、第二組測 4 次 → 平均值權比 = 觀測次數比 = <b>3：4</b>！若兩組中誤差為 6" 與 12"，權比 = (1/6²):(1/12²) = <b>4：1</b>，加權平均 = (4x₁+1x₂)/5！
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">9-3 光線法坐標、外折角方位角、三角高程、小角度位移與方格網土方平衡</div>
+        <div class="two-col">
+          <div>
+            <div class="formula-bar">
+              光線法：<b>ΔE = S·sin(φ)</b>｜<b>ΔN = S·cos(φ)</b>（φ 由正北順時針計）<br/>
+              背三角函數：sin30°=0.5、cos30°≈0.866、tan60°≈1.732；3-4-5角 37°/53°
+            </div>
+            <div class="worked-box">
+              <strong>✅【坐標真題 5】115-2 #32–33（光線法）＆ 112-3 #31–32（外折角導線）</strong><br/>
+              • <b>115-2</b>：A(E=220993.06, N=2710377.04)，S=120m，φ=30° → ΔE=120×0.5=+60 → <b>E=221053.06</b>；ΔN=120×0.866=+103.92 → <b>N=2710480.96</b>。<br/>
+              • <b>112-3</b>：B(1200, 300)，φ_AB=36°52'12"，順時針折角 b=196°15'36"，S_BP=125m → φ_BP = φ_AB + b − 180°（結果 &lt;0° 加 360°、≥360° 減 360°）= <b>53°07'48" ≈ 53°</b>；因 3-4-5 三角形 sin53°≈0.8、cos53°≈0.6 → ΔE=125×0.8=+100、ΔN=125×0.6=+75 → <b>P(1300, 375)</b>！
+            </div>
+          </div>
+          <div>
+            <div class="formula-bar">
+              三角高程：<b>h = D × tan(α)</b>　｜　小角度位移：<b>d = D × (β" / 206,265")</b><br/>
+              方格網整平平衡高程：<b>h₀ = (Σh角 + 2Σh邊 + 4Σh內) ÷ (4 × 總格數)</b>
+            </div>
+            <div class="worked-box">
+              <strong>✅【測高＆位移真題 6】110-2 #1 ＆ 114-3 #32–33</strong><br/>
+              • <b>三角高程（110-2 #1）</b>：平距 D=210.36m，傾角 15°（tan15°≈0.27）→ 建物高 h = 210.36 × 0.27 = <b>56.80 m</b>（💣勿誤乘 sin 或 cos！）。<br/>
+              • <b>小角度測位移（114-3 #32–33）</b>：AB 平距 50m、鉛垂角 60°、水平小角 β = 0°02'00" = 120" → 高 h = 50×tan60° = 50×1.732 = <b>86.60 m</b>；水平位移 d = 50 × (120 ÷ 206,265) ≈ <b>0.029 m ≈ 0.03 m</b>！
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 10 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 10｜★施工機具設備全攻略 ＆ 擋土支撐拆撐檢查實務</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">10-1 起重機三大荷重、塔式吊車（t-m）、危險機械檢驗與一機三證（高頻必背！）</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:21%;">機具／專有名詞</th><th style="width:45%;">核心定義、規範與計算要件</th><th style="width:34%;">💣 歷屆真題常考陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>吊升荷重 vs 額定荷重 vs 積載荷重</strong></td><td>• <strong>吊升荷重</strong>：構造材質在「最大仰角、最短桁架、最小吊距」下所能吊起之最大荷重（110-2/112-2）。<br/>• <strong>額定荷重</strong>：作為現場安全管理之能量依據（113-3）；計算要件＝桁架長度、作業仰角、吊距（仰角愈小或吊距愈遠→有效吊重<strong>愈低</strong>！）。<br/>• <strong>積載荷重</strong>：吊籠於「最小傾斜角狀態」或下降使用時所能上升之最大荷重。</td><td>額定荷重計算要件<strong>不含「捲揚機能量」與「吊升高度」</strong>（113-2/115-1/115-3 連考）！積載荷重陷阱改「最大傾斜角、最小荷重」。</td></tr>
+            <tr><td><strong>塔式吊車（Tower Crane）</strong><br/>（115-1/115-2 連考！）</td><td>• 塔吊能量單位以「<strong>噸-米（t-m）</strong>」估計（非噸 t！）；小車（Trolley）離塔柱愈遠，吊重能力愈<strong>小</strong>。<br/>• 爬升式塔吊柱固定在鋼構頂部 <strong>3～4 層</strong>、四支塔柱皆具油壓頂升設備；結構負荷與短期側力須由「<strong>結構技師</strong>」計算簽認。</td><td>115-2 #23 陷阱寫由「<strong>土木技師</strong>」計算簽認→不恰當！工區遼闊吊桿不足須增設塔吊。</td></tr>
+            <tr><td><strong>危險性機械檢驗＆一機三證</strong><br/>（113-1/114-3/115-2）</td><td>• 危險性機械：≥3t 固定/移動式起重機、≥3t 人字臂起重桿、<strong>營建用升降機</strong>（齒條式、人貨兩用，<strong>不分噸數即須檢查合格！</strong>）、≥20m 營建用提升機、吊籠。<br/>• <strong>免竣工檢查（改辦使用檢查）</strong>：「<strong>移動式起重機</strong>」與「<strong>吊籠</strong>」（113-1 #36 選項無吊籠故選移動式起重機）。<br/>• <strong>合格證最長效期</strong>：「<strong>吊籠</strong>」與「<strong>營建用升降機</strong>」為 <span class="num">1 年</span>；固定／移動式起重機、人字臂起重桿、營建用提升機為 <span class="num">2 年</span>（113-1 #37）。<br/>• 移動式起重機進場「<strong>一機三證</strong>」：使用檢查合格證、操作人員訓練合格證照、吊掛作業訓練合格證照。</td><td>①<strong>高空工作車、簡易提升機、工廠升降機</strong>皆非危險性機械！<br/>②陷阱寫營建升降機「1 公噸以上方需檢查」→錯！<br/>③一機三證<strong>不含「大貨車駕駛執照」</strong>（111-1 #30）！</td></tr>
+            <tr><td><strong>施工電梯（營建用提升機）</strong></td><td>依附「<strong>導架</strong>」上下；耐衝擊緩衝彈簧設於「<strong>最底層</strong>」、箱頂堅實頂蓋、底層電纜箱；組立順序：<strong>底座基礎 → 導架組立 → 車箱吊裝 → 設置檢查</strong>；考古真題停工風速選 <span class="num">30 m/s</span>（強風停工實務 10 m/s）。</td><td>下工前車箱應停放最底層斷電鎖閉，<strong>絕不可「升至最上層」</strong>（114-1 #45 真題陷阱）！</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title">10-2 土方／打樁／鑽探／混凝土／連續壁機具分類與機具成本管理</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>土方搬運與輸送機具</strong>：
+                <br/>• 大範圍行進中鏟土、滿載快速移動攤平＝「<strong>刮運斗（機）</strong>」（111-1 #42）。
+                <br/>• 崎嶇灘岸不定點吊裝＝「<strong>履帶式起重機</strong>」（優於輪胎式，111-2 #42）；隧道內狹窄＝「<strong>側傾式傾卸車</strong>」。
+                <br/>• 土木工程使用最廣輸送機＝「<strong>皮帶輸送機</strong>」（111-3 #41）；螺旋輸送機遇大石塊採「<strong>無中心軸螺旋葉片</strong>」（111-3 #42）。</li>
+              <li><strong>打樁、鑽探與連續壁機具</strong>：
+                <br/>• 「<strong>落擊樁錘</strong>」常分單動式與雙動式；「<strong>振動樁錘</strong>」適用「<strong>砂質土壤</strong>」（112-3 #16）；防樁頭擊碎裝「<strong>樁帽</strong>」（115-2 #17）；打樁機最大容許噪音 ≤ <span class="num">100 dB</span>（108-2 #29）。
+                <br/>• 礫石層／溶洞石灰岩鑽探用「<strong>衝鑽法</strong>」（114-1 #24）；連續壁機具為 <strong>MHL、ICOS、BW、SMW</strong>（「<strong>TBM</strong>」為隧道掘進機，非連續壁機具！114-2 #43）。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>混凝土拌合與運輸機具</strong>：
+                <br/>• 拌合機分類：依「<strong>卸料方式</strong>」分可傾／不可傾式；依「<strong>拌合機制</strong>」分重力／強制混合式（3考！）；拌合場配置分橫置式、塔式、可移式（無「預鑄式」）。
+                <br/>• 運輸機具（112-3 #17）：低坍度用傾卸車、長距用「<strong>乾式拌合車</strong>」、山谷地形用吊桶（輸送帶<strong>不用於</strong>乾式噴凝土）。</li>
+              <li><strong>機具管理、成本與安全防範</strong>：
+                <br/>• 篩選機具估算工率以擬定「<strong>工期與預算</strong>」；機具選用考量功率、作業需求、環境維護（不含「造型美觀」）；費用攤列依「<strong>使用期間</strong>」。
+                <br/>• 「<strong>購製</strong>」採一次攤提；降低完工閒置成本之銷售契約＝「<strong>使用後再予買回</strong>」（109-1 #19）。
+                <br/>• 防止機械災害具體對策：SOP、確認操作資格、危害告知（不含空泛之「執行既定安全管理」，115-3 #16）；發展趨勢不含「人工記錄」。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">10-3 擋土支撐構件、鋼板樁打設、拆撐黃金時間與定期檢查時機（第 75 條）</div>
+        <ul class="pts">
+          <li><strong>構件分工與回填</strong>：「<strong>撐樑（水平支撐）</strong>」抵抗土壓與水壓；「<strong>橫擋（圍令，Wale）</strong>」將擋土壁土壓均勻傳至撐樑。開挖深 &gt; <span class="num">1.5 m</span> 設擋土支撐；鋼軌樁與木嵌板間填「<strong>砂土</strong>」搗實；臨時支撐拆除後空隙填「<strong>水泥砂漿</strong>」。</li>
+          <li><strong>打樁＆拆撐三必背數字</strong>：①鋼板樁採「<strong>屏風式打設法</strong>」，不足「<span class="num">7 天</span>」齡期混凝土範圍內禁打鋼板樁；②底板以上第一層支撐澆置後留置 ≥「<span class="num">48 小時</span>」始可拆；③其餘各層支撐須待混凝土達 28 天抗壓強度 ≥「<span class="num">80%</span>」始可拆！</li>
+          <li><strong>定期檢查時機（營造安衛第75條）</strong>：<strong>每週</strong>、<strong>四級以上地震後</strong>、<strong>大雨致地層急劇變化之虞</strong>（及觀測系統土壓異常變化時）——<strong>不含「每日上工前」</strong>！</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MODULE 11 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 11｜★大地工程、土壤材料特性與計算、基樁、連續壁與安全監測</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">11-1 土壤三相公式家族、阿太堡限度、級配係數、SPT／RQD 與現地試驗（必考計算！）</div>
+        <div class="formula-bar">
+          三相基本：<b>e = Vv/Vs</b>｜<b>n = Vv/V = e/(1+e)</b>｜<b>S = Vw/Vv</b>　｜　進階必背：<b>S · e = w · Gs</b>｜乾單位重 <b>γ_d = γ_t / (1 + w)</b><br/>
+          阿太堡塑性指數：<b>PI = LL − PL</b>　｜　級配：<b>Cu = D60/D10</b>、<b>Cc = D30²/(D60·D10)</b>（<strong>不用 D20！</strong>）
+        </div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>USCS 土壤分類篩號</strong>：&gt; #4 篩（4.75mm）＝礫石；<strong>#4～#200 篩＝砂土</strong>；過 #200 篩（0.075mm）＝細粒料（沉泥與黏土）。</li>
+              <li><strong>SPT 標準貫入試驗（113-3～115-1 連考！）</strong>：夯錘重 <span class="num">63.5 kg</span>、每 1.5m 施作（非每 5m！），記錄三段各 15cm 打擊數，<strong>捨第一段取後兩段 30cm 之和＝N 值</strong>；取樣為擾動土樣「<strong>不可做三軸壓縮試驗</strong>」（三軸須採「<strong>薄管取樣器 Shelby Tube</strong>」）；液化分析須修正 N 值。</li>
+              <li><strong>SPT N 值對照緊密程度（111-3/113-3/114-1 真題）</strong>：砂土 N=4~10 疏鬆（Dr 20~40%）、N=10~30 中等（N=15 屬中等）、N=30~50 緊密（Dr 0.6~0.8 須 <strong>N ≥ 30</strong>）；黏土改良單壓強度達 1.0~2.0 tf/ft² 須 <strong>N = 8~15</strong>。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>RQD ＆ 現地試驗辨析</strong>：
+                <br/>• <strong>RQD</strong>＝完整岩心長 &gt; <span class="num">10 cm</span> 總和 ÷ 總鑽進長 × 100%。
+                <br/>• <strong>砂錐法試驗</strong>：量測現地土壤「<strong>密度</strong>」（夯實度檢驗，114-3 #41）。
+                <br/>• <strong>CBR（加州載重比）試驗</strong>：量測現地土壤「<strong>強度</strong>」（114-3 #42），壓桿貫入速率 <span class="num">1 mm/min</span>（113-1 #16；標準壓桿直徑約 50mm、取貫入 2.5mm/5.0mm 載重比，非 60mm 或 12.5mm）。
+                <br/>• <strong>流網（Flow Net）</strong>：可求滲流量、滲流壓力、滲流速度——<strong>無法求「滲透係數 k」</strong>（113-1 #15）！</li>
+              <li><strong>真題秒算（115-1 #14、114-3 #14、113-1 #49）</strong>：
+                <br/>• w=25%、S=75%、Gs=2.7 → <b>e = (0.25×2.7)/0.75 = 0.90</b>！
+                <br/>• 濕單位重 γ_t=2.14、w=14% → <b>γ_d = 2.14 / 1.14 = 1.88 g/cm³</b>！
+                <br/>• 液性限度 LL=40、塑性限度 PL=10 → <b>PI = 40 − 10 = 30</b>！</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">11-2 連續壁、基樁工法、開挖異狀應變、地盤改良（黏土 vs 砂土）與安全監測</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:20%;">大地工程項目</th><th style="width:49%;">施工流程、適用工法與核心觀念</th><th style="width:31%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>連續壁施工</strong><br/>（115-1～115-3 連考）</td><td>前置非循環：「<strong>導溝施築</strong>」、暫容廢土漿「<strong>棄土坑</strong>」；循環順序：<strong>挖掘壁槽 → 注入穩定液（皂土/鈣皂土/分散劑，無塑形劑）→ 超音波檢測 → 鋼筋籠吊放 → 安裝特密管 → 水中混凝土</strong>（以「<strong>水尺</strong>」測混凝土面上升高程，混入泥水降強稱「<strong>劣質混凝土</strong>」）。三軸鑽掘攪拌水泥漿植 H 型鋼＝「<strong>SMW / SMPW</strong>」。</td><td>①導溝非循環步驟！<br/>②連續壁過度變形主因含支撐耽誤、勁度不足、超挖（<strong>不含「地下水位高於基礎底面」</strong>，114-2 #25）；開挖公害不含「堆土公害」。</td></tr>
+            <tr><td><strong>基樁＆擋土壁＆回填</strong></td><td>①<strong>全套管鑽掘樁</strong>品質最穩（飽和砂層套管內取土宜用「<strong>取土桶</strong>」，螺旋鑽不適用有地下水）；鑽掘遇疏鬆砂填「<strong>皂土泥漿</strong>」。<br/>②<strong>透水性擋土壁</strong>：「<strong>擋土柱</strong>」、「<strong>主樁橫版條</strong>」；不透水：連續壁、鋼板樁、預鑄/密接排樁。<br/>③擋土壁後回填土分層夯實，每層不宜超過 <span class="num">25 cm</span>（112-3 #49）。</td><td>①場鑄樁發生<strong>砂湧</strong>禁迅速抽水（應灌水穩壓）！<br/>②開挖底<strong>隆起與中間柱上浮</strong>應變＝<strong>回填已開挖部分</strong>穩壓（非抽水，111-3 #28）！</td></tr>
+            <tr><td><strong>黏土 vs 砂土改良</strong><br/>（超愛考反例！）</td><td>①<strong>軟弱厚黏土（排水固結）</strong>：「<strong>堆土預壓＋垂直排水帶（PVD）／砂樁</strong>」、真空預壓、降地下水、電滲法（<strong>不含「爆破法」</strong>，115-2 #48）；灌漿用「<strong>劈裂灌漿</strong>」。<br/>②<strong>疏鬆砂土（加密／防液化）</strong>：加密法含表層夯實、<strong>動力夯實法</strong>、<strong>振動壓實／擠壓砂樁</strong>、爆振法（濱海防液化<strong>不適用壓路機夯實法</strong>，113-2 #26）；<strong>CCP 高壓噴射樁</strong>屬固結止水工法、<strong>非加密法</strong>！<br/>③<strong>加勁法</strong>：樁徑 <span class="num">10～30 cm</span> 注入水泥漿稱「<strong>微型樁</strong>」（115-2 #27）；表層夯實檢核用「<strong>平鈑載重或相對夯實度</strong>」（115-1 #26）。</td><td><strong>絕不可對飽和軟弱黏土用「動力夯實法」</strong>！</td></tr>
+            <tr><td><strong>降水＆地下水異常</strong></td><td>①<strong>止水工法</strong>：灌漿、止水壁、凍結工法（<strong>不含「表面處理法」</strong>）。<br/>②<strong>點井排水</strong>採真空抽水（非重力排水，底端裹濾網防細粒堵塞）；太深改用「<strong>深井（深水泵）</strong>」（間距 6～50m）。<br/>③水與砂帶出形成管狀水路＝「<strong>管湧</strong>」；向上滲流失有效應力＝「<strong>砂湧／流砂</strong>」；黏土底受水壓頂破＝「上舉」。</td><td>點井不是重力排水，亦非無限抽水深度！</td></tr>
+            <tr><td><strong>安全監測儀器</strong></td><td>擋土結構變形傾斜→<strong>傾度管</strong>（113-3 #25）；周邊沉陷→<strong>地中沉陷計</strong>；開挖底回脹→隆起桿；水壓計周圍填「<strong>清潔細砂料</strong>」；邊坡荷重計容許荷重 ≥ 設計或試驗較大者「<span class="num">1.5 倍</span>」。</td><td>監測目的不含「設備維護」；水位井須高頻量測。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MODULE 12 -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 12｜★土木工程全攻略（道路土方、瀝青拌合試驗、鋼床版橋梁、隧道推進排水）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">12-1 道路土方、瀝青拌合廠規範、鋪築滾壓溫度速度與三大材料試驗</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:20%;">道路／瀝青主題</th><th style="width:49%;">現行規範與高頻必背數字</th><th style="width:31%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>土方四階段＆脹縮比</strong><br/>（108-3～115-2）</td><td>• 四階段：準備 → 取土 → <strong>填土</strong>（管含水量、層厚、最大粒徑）→ <strong>壓實</strong>（管壓密度、沉陷觀測、載重試驗，不含土壤分類確認）。<br/>• 一般土料鬆方厚 ≤ <span class="num">30 cm</span>；<strong>石料路堤</strong>每層 ≤ <span class="num">60 cm</span>，最大石塊粒徑 ≤ 層厚 <span class="num">2/3</span>（111-2 #19）；挖方至設計路基高程後向下再翻鬆 ≥ <span class="num">15 cm</span> 滾壓（108-3 #23）。<br/>• 土方脹縮比（鬆方重/實方重）通常以「<strong>卵礫石（乾）</strong>」最大（113-2 #42）。</td><td>「壓密度」屬壓實階段，非填土階段！</td></tr>
+            <tr><td><strong>鋪面結構＆道路圖說</strong></td><td>• 由上往下順序：「<strong>面層 → 底層 → 基層 → 路基</strong>」（口訣：面底基路）；透水路面採「<strong>開放級配＋改質瀝青</strong>」。<br/>• <strong>道路橫斷面圖</strong>：自起點每 <span class="num">20 m</span> 繪製（115-1 #12），<code>0+080.000</code> 表里程位置；<strong>縱斷面圖</strong>標縱坡、設計/地面高程、挖填高與平曲線半徑。<br/>• 建築線與都計邊線不一致超誤差時，以「<strong>建築線</strong>」為準測道路中心樁（113-2 #2）。</td><td>底層在基層上方！道路橫斷面繪製間距非 50/100m！</td></tr>
+            <tr><td><strong>瀝青拌合廠規範</strong><br/>（110-2/112-3/114-2）</td><td>• 磅秤靈敏度＝所需最大荷重之 <span class="num">0.5%</span>。<br/>• 乾燥爐烘乾後粒料殘餘含水量 ≤ <span class="num">1.0%</span>。<br/>• 出車裝料淨重與各盤重量總和誤差在 <span class="num">±2.0%</span> 以內；須設集塵設備。</td><td>攪拌塵埃不可直接排放！</td></tr>
+            <tr><td><strong>鋪築滾壓溫度＆速度＆平整度</strong><br/>（111-1～114-2 連考！）</td><td>• 施工氣溫 ≥ <span class="num">10°C</span>｜鋪築機料溫 ≥ <span class="num">120°C</span>｜次壓（膠輪）<strong>82～100°C</strong>｜終壓（鐵輪）≥ <span class="num">65°C</span>｜自然冷卻至 <span class="num">50°C</span> 前禁止行車（112-3 #19）。<br/>• 壓路機速限：初壓鐵輪 ≤ <span class="num">3 km/h</span>、次壓膠輪與終壓鐵輪皆 ≤ <span class="num">5 km/h</span>；每層厚 ≥ <span class="num">5 cm</span> 始可用振動壓路機（111-1 #22）。<br/>• 3m 直規平整度高低差：<strong>底層 ±<span class="num">0.6 cm</span>、面層 ±<span class="num">0.3 cm</span></strong>（111-2 #39）。</td><td>①終壓陷阱改 50°C！<br/>②分層鋪築橫向接縫至少相距 1m 以上（陷阱寫相距 15cm→錯，15cm 是縱縫，111-2 #41）！</td></tr>
+            <tr><td><strong>瀝青三大試驗</strong></td><td>• <strong>馬歇爾試驗</strong>：60±1°C 恆溫水箱浸 30~40 分、夾頭保溫 <strong>21～38°C</strong>、試體高 <strong>2.5 吋</strong>、加載速「<span class="num">每分鐘 2 吋</span>」（流度單位 1/100 吋）。<br/>• <strong>針入度試驗</strong>：<span class="num">100 g</span> 針、<span class="num">25°C</span>、<span class="num">5 秒</span>（每 0.1mm=1度，100度=10mm）。<br/>• <strong>絕對黏度試驗</strong>（真空毛細管）：試驗溫度 <span class="num">60°C</span>（111-1 #18）。</td><td>馬歇爾陷阱改每分鐘 1 吋或 30°C 水箱！</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title">12-2 橋梁（鋼床版／平衡懸臂）、隧道潛盾、管道推進與邊坡排水工程</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>橋梁構造＆長跨距鋼床版（113-2/113-3/114-3 連考！）</strong>：
+                <br/>• 上下部介面＝「<strong>支承墊</strong>」（安裝重加勁、放鬆鎖固時機、荷重變位，<strong>免預熱</strong>）；平衡懸臂上部單元含場鑄 RC、預鑄節塊、鋼節塊（不含預鑄斜撐版）；預鑄節塊「短線製造」場地小精度高。
+                <br/>• <strong>鋼床版三大必考</strong>：①對接用「<strong>全滲透銲</strong>」；②厚鋼板防銲接變形須先「<strong>預熱</strong>」；③鋼床版鋪瀝青須用「<strong>高黏滯性材料</strong>」（陷阱改低黏滯性！）。
+                <br/>• 鋼梁吊裝：2 支以上吊完即組橫梁保穩定、曲線梁設臨時支撐架（非以推進/旋轉為主）；鋼梁箱室塗裝安全不含「生產線設備安全」；「<strong>竹削工法</strong>」＝順應山坡坡度設井式基礎。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>潛盾隧道（NATM／TBM）＆ 管道推進</strong>：
+                <br/>• 潛盾設施含發進台、反力座、止水封圈（<strong>不含「支承墊」</strong>，115-3 #22）；開放式潛盾設擋土版並「<strong>縮短</strong>」開放時間；環片組立最後一片稱「<strong>K 片</strong>」（非 X 片！），推離約 <span class="num">60 m</span> 再鎖緊螺栓並測真圓度（114-2 #47）；雪山隧道 TBM 開挖約佔全長 <span class="num">1/4</span>（115-1 #16）。
+                <br/>• 小型推管機：泥水式、土壓式、擠壓式（無自走式）；「<strong>自走式推進工法</strong>」特徵＝使用「<strong>中繼千斤頂</strong>」（115-1 #23）；推進管需求不含「跌水」。</li>
+              <li><strong>排水與山坡地</strong>：高差交會緩衝設施＝「<strong>跌水井</strong>」（115-2 #23）；邊坡監測計畫施工前 <span class="num">2 週</span>送核（111-1 #25）；山坡地擋土牆不宜太高、預查滑動面、河谷回填須排水、禁隨意棄土。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PART III: 雙科核心材料、結構、機電與契約篇 ==================== -->
+    <div class="part-divider s2 page-break">第三篇｜雙科核心材料、結構電銲、機電空調消防與民法契約全攻略</div>
+
+    <!-- MODULE 13 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 13｜★混凝土材料特性、CNS 1176 坍度試驗、RC 構造與防水裝修實務</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">13-1 混凝土材料特性、CNS 1176 坍度試驗、拒收標準與強度影響因素（必背！）</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:22%;">材料／試驗主題</th><th style="width:46%;">現行 CNS 規範與核心特性</th><th style="width:32%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>CNS 1176 坍度試驗</strong><br/>（114-1 #40–42 考 6 分！）</td><td>• 開始填樣至提起模具須在 <span class="num">2.5 分鐘</span>內完成。<br/>• 坍模等速垂直舉起 30 cm 須在 <span class="num">5 ± 2 秒</span>內完成。<br/>• 5°C～35°C 間，溫度每升 1°C，坍度約減小 <span class="num">0.2 cm</span>。</td><td>時間陷阱改 1/3/5 分鐘、舉起改 3±2 秒、溫度影響改 0.1/0.3/0.4 cm！</td></tr>
+            <tr><td><strong>拒收標準＆試體取樣</strong><br/>（111-2～112-2 連考）</td><td>• 新拌混凝土拌合後「<strong>靜置（未攪拌）達 <span class="num">30 分鐘</span></strong>」應拒收廢棄（109-2/112-2 #19）！一般開始拌合起 90 分鐘內澆置（故 60 分不拒收）。<br/>• 抗壓圓柱試體於「<strong>卸料口</strong>」取樣，依規定每組取 2~3 個（一般 2 個以上平均）。</td><td>陷阱寫同一攪拌車「<strong>取樣 6 個為 1 組</strong>」→錯（111-2/111-3 #21）！袋裝水泥貯存堆置 ≤ <span class="num">10 包</span>（109-2 #7）。</td></tr>
+            <tr><td><strong>強度試驗影響因素</strong><br/>（114-2 #17）</td><td>• <strong>加壓速率愈快 → 測得抗壓強度愈高</strong>！<br/>• 試體尺寸愈大、試驗溫度愈高、含水量愈高 → 測得強度皆<strong>愈低</strong>！</td><td>常誤以為溫度高或含水高強度變高！</td></tr>
+            <tr><td><strong>輕質混凝土＆剛性路面＆特殊混凝土</strong></td><td>• <strong>結構輕質混凝土</strong>：28天平均強度 ≥ 175 kgf/cm²、氣乾單位重 &lt; <span class="num">2,000 kg/m³</span>（113-3 #23）；<strong>低水膠比＋高單位重→強度高</strong>；屋頂隔熱應選<strong>低單位重（低熱導係數）</strong>（114-1/114-2）。<br/>• <strong>剛性路面混凝土</strong>：水灰比「<strong>較低</strong>」、拌合機攪拌力需求「<strong>較高</strong>」（115-2 #19）。<br/>• <strong>巨積混凝土</strong>防溫差：設「<strong>製冰廠</strong>」/氮氣冰屑、低熱水泥、飛灰爐石卜作嵐取代水泥、水養護、冷卻管（禁大型風扇、禁提高水泥量、禁提高孔隙率！）。<br/>• <strong>SCC</strong> 測「<strong>坍流度</strong>」；<strong>HPC</strong> 不含「高密度」；「<strong>整體粉光</strong>」保強度又勻滑；<strong>卜作嵐</strong>含飛灰/矽灰/頁岩/矽藻土（不含「<strong>花崗岩粉末</strong>」）；非破壞推抗壓用衝鎚/超音波/縱向共振（「<strong>磁氣法</strong>」僅測鋼筋與保護層）。</td><td>水泥細度愈大需水增、工作度反變差！預拌廠倉斗（Silo）儲放「<strong>水泥</strong>」。混凝土震動搗實「<strong>非時間愈長愈好</strong>」（過度會析離泌水，114-2 #19）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">13-2 模板組立、澆置拆模、接縫、保護層、CNS 560 鋼筋 ＆ 防水裝修實務</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>模板＆澆置＆拆模＆缺陷</strong>：
+                <br/>• 模板組立：以「內側」為基準、<strong>先柱模再牆模</strong>（陷阱寫先牆後柱！113-1 #18）、梁先底模再側模；A 級表面相鄰模面突出容許誤差 <span class="num">±3 mm</span>（111-1 #20）。
+                <br/>• 澆置順序：「<strong>柱 → 牆 → 梁 → 版 → 樓梯</strong>」向四周澆置；自由傾落 ≤ <span class="num">1.5 m</span>；鋼筋鋼模 &gt; <span class="num">49°C</span> 先水冷；不承重牆柱側模拆模 ≥ <span class="num">12 hr</span>；「<strong>大梁（及樓版）</strong>」拆模須回撐；養護 ≥ <span class="num">7 天</span>（109-1 #20）。
+                <br/>• 缺陷與修補：表面缺漿露石深度 &gt; <span class="num">5 mm</span> 不及主筋＝「<strong>蜂窩</strong>」（115-2 #43）；砂漿修補前周圍向外 ≥ <span class="num">15 cm</span> 充分潤濕。</li>
+              <li><strong>接縫＆最小保護層（113-1 #43–45）</strong>：
+                <br/>• 允許溫度水平自由移動完全隔離＝「<strong>伸縮縫</strong>」；施工縫須與主筋垂直、介面打毛清浮漿塗水泥漿（禁平滑！）；梁版設跨度中央 1/3（大梁跨中與梁相交則離跨中 ≥ <span class="num">2 倍梁寬</span>！）；柱牆設於上方版/梁底面及下層版頂面。
+                <br/>• 保護層：貼地/常接觸水土 <span class="num">75 mm</span>；暴露風雨 D19以上 <span class="num">50 mm</span> / D16以下 <span class="num">40 mm</span>；室內梁柱 <span class="num">40 mm</span>、版牆 <span class="num">20 mm</span>。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>CNS 560 鋼筋＆腐蝕</strong>：
+                <br/>• 光面 SR 240/300；竹節 SD 280/280W、420/420W、490W、550W、690（無 SD 560）；<strong>SD 420W</strong> 可銲且對「<strong>降伏強度有上限</strong>」（115-3）；RC 主筋採「<strong>熱軋鋼筋</strong>」。
+                <br/>• 竹節平均節距 ≤ <span class="num">70% d</span>（考題作 &lt;70%）、最大節間隙 ≤ <span class="num">12.5%</span> 周長；錨定彎曲越過柱中心線；不同號數搭接不可僅以小號數計；版牆筋間距 ≥ 15cm 逐點綁紮；水電衝突由水電繞道；柱箍筋無法減少主筋量。「<strong>氯化物</strong>」破壞鈍態層；Es ≈ 2.0~2.1×10⁵ MPa；輻射偵檢「蓋革計數器」；鐵絲號數大愈細。</li>
+              <li><strong>磁磚（CNS 9737）＆ 防水裝修帷幕</strong>：
+                <br/>• 瓷化度高→低：I 類<strong>瓷質</strong>（Ia≤0.5%、Ib≤3%；舊≤1%）＞ II 類<strong>石質/缸(炻)質</strong>（≤10%；舊≤6%）＞ III 類<strong>陶質</strong>（最低 ≤50%）。
+                <br/>• <strong>聚氯乙烯（PVC）膠布</strong>（112-2 #16 原題誤植作「聚胺乙烯膠布」）屬捲材非塗佈材；⚠️114-2 #23 考「非一般常用防水材（A瀝青/B PU/C PVC/D排水管帶）」，實務上排水管帶為導排水材，但國土署 114-2 公告版標準答案給「C(PVC)」，遇此舊題請特別留意；皂土多用於地下室；地下室冒水不用水性樹脂砂漿；玻璃水珠＝「結露」；羅馬崗石＝人造石；帷幕牆由下層外側往中央逐層往上吊裝；BIM 以 3D 物件導向模型為核心。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 14 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 14｜鋼結構材料、梁柱接合 ＆ 電銲 E7016／姿勢／NDT（圖解必背！）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">14-1 常用結構鋼材 CNS 代號與鋼構梁柱接合實務</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:20%;">鋼材代號</th><th style="width:42%;">代表意義與特性</th><th style="width:38%;">歷屆真題常考辨識點</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>SS</strong>（如 SS400）</td><td>一般結構用軋鋼料</td><td>最基礎碳鋼，未保證銲接衝擊韌性。</td></tr>
+            <tr><td><strong>SM</strong>（如 SM490YA）</td><td><strong>銲接結構用軋鋼料</strong></td><td><strong>SM490YA</strong>＝高降伏強度銲接結構用鋼、韌性 <strong>A 級</strong>（113-3 #13）。</td></tr>
+            <tr><td><strong>SN</strong>（如 SN490B/C）</td><td><strong>建築結構用軋鋼料</strong></td><td>專為耐震建築設計，控管降伏比與板厚方向性能。</td></tr>
+            <tr><td><strong>SMA</strong>（如 SMA490）</td><td><strong>耐候性銲接結構用鋼</strong></td><td>表面形成緻密氧化鏽層防蝕（111-2 #14 真題！）。</td></tr>
+          </tbody>
+        </table>
+        <ul class="pts">
+          <li><strong>梁柱接頭設計＆工地接合</strong>：①圓弧形「<strong>老鼠洞（Scallop / Rat hole）</strong>」目的＝<strong>減少應力集中</strong>（並避開銲道交叉）；②梁翼板放寬或加厚屬「<strong>加強工法</strong>」（使塑鉸外移避開柱面脆斷）；③工地接頭應設於「<strong>應力較小</strong>」部位；④工地接合採高強度螺栓或現場銲接，<strong>絕不可用「膠合劑接合」</strong>！⑤鋼構件不可直接堆放地面（應墊高防積水鏽蝕）。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">14-2 電銲條 E7016、融接法分類、檢定姿勢與五大非破壞檢驗（115-3 考 12 分！）</div>
+        
+<svg viewBox="0 0 680 205" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:650px;background:#faf8f4;border-radius:6px;border:1px solid #cbd5e1;display:block;margin:5px auto;">
+  <text x="16" y="23" font-size="12.5" font-weight="800" fill="#0f172a">圖解速記：AWS 電銲條 E7016 四段密碼 ＆ 1F~4F / 1G~6G 檢定姿勢（115-3 考 12 分！）</text>
+  <rect x="16" y="34" width="295" height="158" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="163" y="54" text-anchor="middle" font-size="12" font-weight="800" fill="#0f5c55">焊條編號：E 70 1 6</text>
+  <rect x="34" y="64" width="44" height="30" rx="5" fill="#eff6ff" stroke="#1d4ed8"/><text x="56" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#1d4ed8">E</text>
+  <rect x="88" y="64" width="58" height="30" rx="5" fill="#fef2f2" stroke="#b91c1c"/><text x="117" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c1c">70</text>
+  <rect x="156" y="64" width="44" height="30" rx="5" fill="#f0fdfa" stroke="#0f5c55"/><text x="178" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#0f5c55">1</text>
+  <rect x="210" y="64" width="44" height="30" rx="5" fill="#fffbeb" stroke="#92400e"/><text x="232" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">6</text>
+  <text x="28" y="114" font-size="10.5" fill="#1d4ed8" font-weight="700">E：電弧焊條 (Electrode)</text>
+  <text x="28" y="133" font-size="10.5" fill="#b91c1c" font-weight="700">70：最小抗拉 70,000 psi (非 7000 kgf/cm²)</text>
+  <text x="28" y="152" font-size="10.5" fill="#0f5c55" font-weight="700">1：全姿勢施銲 (2=僅平焊與橫焊)</text>
+  <text x="28" y="171" font-size="10.5" fill="#92400e" font-weight="700">6：低氫鉀系｜中度穿透性｜高強度結構鋼</text>
+  <rect x="324" y="34" width="340" height="158" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="494" y="54" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">姿勢代號（數字＝姿勢｜F＝填角、G＝開槽）</text>
+  <rect x="338" y="64" width="74" height="46" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="375" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">1F / 1G</text>
+  <text x="375" y="100" text-anchor="middle" font-size="10.5" fill="#0f5c55">平銲 (最易)</text>
+  <rect x="418" y="64" width="74" height="46" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="455" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">2F / 2G</text>
+  <text x="455" y="100" text-anchor="middle" font-size="10.5" fill="#1d4ed8">橫銲</text>
+  <rect x="498" y="64" width="74" height="46" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="535" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">3F / 3G</text>
+  <text x="535" y="100" text-anchor="middle" font-size="10.5" fill="#92400e">立銲</text>
+  <rect x="578" y="64" width="74" height="46" rx="5" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="615" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">4F / 4G</text>
+  <text x="615" y="100" text-anchor="middle" font-size="10.5" fill="#b91c1c">仰銲 (最難)</text>
+  <text x="338" y="132" font-size="10.5" font-weight="700" fill="#334155">檢定涵蓋：高階涵蓋低階（具 2F/2G 可銲平+橫！）</text>
+  <text x="338" y="152" font-size="10.5" font-weight="700" fill="#0f5c55">NDT 表面：VT 目視、PT 液滲、MT 磁粉</text>
+  <text x="338" y="172" font-size="10.5" font-weight="700" fill="#6d28d9">NDT 內部：UT 超音波、RT 放射線（金相＝破壞！）</text>
+</svg>
+
+        <ul class="pts">
+          <li><strong>金屬接合分類</strong>：①<strong>融接法</strong>（母材加熱熔融）：電弧焊、氣焊、熱能焊（鋁熱焊）；②壓接法：電阻點焊；③「<strong>軟硬焊（釺焊）</strong>」（僅熔融填料、母材不熔）<strong>不屬於融接法</strong>！</li>
+          <li><strong>NDT 非破壞檢驗必考分工</strong>：表面缺陷＝目視（VT）、液滲（PT）、磁粉（MT）；全滲透銲道「<strong>內部</strong>」缺陷＝<strong>超音波（UT）</strong>、<strong>放射線（RT）</strong>；「<strong>金相觀察</strong>」須切割研磨酸蝕，屬「<strong>破壞性檢驗</strong>」！</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MODULE 15 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 15｜★機電圖說、高低壓配電單線圖、避雷電信接地與昇降機實務</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">15-1 工程圖說單位、低壓供電契約容量、單線圖與導線槽規範（115-1～115-3 連考！）</div>
+        <ul class="pts">
+          <li><strong>製圖單位＆建築圖說</strong>：地形配置圖用 m、一般建築圖用 cm、<strong>機電及鋼鐵構造圖說用「公厘（mm）」</strong>；結構平面圖繪梁用「<strong>虛線</strong>」；樓梯 <code>14 @ 28 = 392 cm</code>＝14 踏面、每階 28cm、總長 392cm；平面圖 <code>93.890</code> 表「<strong>地坪完成面高程</strong>」（113-1 #11）；「<strong>屋頂平面圖</strong>」說明女兒牆厚度與地坪排水方向（110-1 #13）。</li>
+          <li><strong>低壓用戶供電契約容量上限（115-1/115-2 連續真題！）</strong>：
+            <br/>• 採用 <strong>3φ 220 V</strong>（三相三線）供電者：契約容量不得超過 <span class="num">100 kW</span>（115-2 #13）。
+            <br/>• 採用 <strong>3φ 4W 380 V / 220 V</strong>（三相四線）供電者：契約容量不得超過 <span class="num">500 kW</span>（115-1 #13；依台電規定限住宅／辦公商業等特定低壓用戶上限）。</li>
+          <li><strong>高低壓電氣單線圖＆導線槽（歷年 12 考！）</strong>：
+            <br/>• <strong>斷路器標示</strong>（113-1/114-2 #39）：<code>3P 100AF 100AT</code>＝3 極、框架容量 100A、跳脫電流 100A；高壓配電盤 <strong>CT＝比流器、PT＝比壓器</strong>（115-3 #38-39）；<strong>IC 值</strong>＝配電盤與開關之「<strong>短路容量（啟斷容量）</strong>」（上層盤 ≥ 下層盤）；<strong>GB</strong>＝配電盤的接地線端子、<strong>NB</strong>＝中性線匯流排／接地端子排。
+            <br/>• <strong>配線與導線槽</strong>：管內穿控制線盡量 ≤ <span class="num">20 條</span>；<strong>導線槽內有載導線</strong>截面積和 ≤ 槽內面積 <span class="num">20%</span>、導線數 ≤ <span class="num">30 條</span>（111-3 #25）；下層盤距上盤 &gt; <span class="num">8 m</span> 須裝主開關；分路開關容量與導線耐電流量均須「高於」負載電流；電氣金屬管有薄導線管、EMT 管、可撓金屬管（<strong>不含「鑄鐵管」</strong>，108-2 #25）；弱電配管昇位圖<strong>不得指定箱體廠牌</strong>。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">15-2 電氣／避雷／電信保安接地精準數字 ＆ 昇降機／電扶梯工程</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:22%;">接地／昇降機項目</th><th style="width:46%;">現行法定精準數字與施工要求</th><th style="width:32%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>接地種類＆移動電具</strong><br/>（113-3/115-3）</td><td>三大類：電力系統接地、電氣設備外殼非帶電金屬接地、避雷器／針接地。移動電具應採接地型插座／接地插頭，<strong>接地線顏色為「綠色」</strong>（115-3 #25）。</td><td>①<strong>不含「衛浴設備接地」</strong>（3考）！<br/>②移動電具<strong>不可「就近打接地棒直接接地」</strong>！</td></tr>
+            <tr><td><strong>避雷系統精準數字</strong><br/>（115-2 #46–48 考 6 分！）</td><td>• 設置門檻：建物高 ≥ <span class="num">20 m</span>（危險倉庫 ≥ 3m）。<br/>• <strong>保護角</strong>（設備編第21條）：一般建物 ≤ <span class="num">60°</span>、危險物品倉庫 ≤ <span class="num">45°</span>。<br/>• <strong>避雷接地導線（設備編第24條，依建物高分三級）</strong>：高 ≤ 30m 用 ≥ <span class="num">30 mm²</span>、&gt; 30m 未達 36m 用 ≥ <span class="num">60 mm²</span>（115-2 #47 建物高 33m 故選此項）、≥ 36m 用 ≥ <span class="num">100 mm²</span> 銅導線；距電源線／電話線／瓦斯管 ≥ <span class="num">1 m</span>（108-2 #48）。<br/>• <strong>接地電阻</strong>：避雷系統總接地電阻 ≤ <span class="num">10 Ω</span>（設備編第25條第4款；用戶用電設備裝置規則第966條、原屋內線路第444條）。</td><td>常將保護角 60°/45° 搞反！導線勿死背 60 mm²，先看題幹建物高度 30m／36m 分界！</td></tr>
+            <tr><td><strong>銅板接地極＆電信保安接地</strong><br/>（111-1/114-2/115-1）</td><td>• <strong>銅板接地極</strong>：厚 ≥ <span class="num">0.7 mm</span>、與土接觸總面積 ≥ <span class="num">900 cm²</span>、埋入地下深度 ≥ <span class="num">1.5 m</span>（111-1 #25、114-2 #48）。<br/>• <strong>電信保安接地</strong>：不得與避雷針或電力接地共用，須分別間隔避雷接地棒 ≥ <span class="num">5 m</span>、間隔電力接地棒 ≥ <span class="num">2 m</span>（115-1 #25）。</td><td>口訣：<strong>電信避 5 電 2；銅板 0.7、900、深 1.5m</strong>！</td></tr>
+            <tr><td><strong>昇降機＆電扶梯＆管道間</strong><br/>（112-2～115-3）</td><td>• <strong>使用年限</strong>：主機（含捲揚機馬達）＆控制配電盤約 <span class="num">25～30 年</span>；主鋼纜＆調速鋼纜 <span class="num">15～20 年</span>（按鈕/顯示幕非 15~20年，112-2 #47）。<br/>• <strong>無架式施工法</strong>（不另搭架，以機箱/吊籠作業）：可提高效率與安裝品質（114-3 #26）；高層電梯分區服務水準不均時「<strong>高層區應略高於低層區</strong>」（115-3 #26）。<br/>• <strong>電扶梯</strong>：樓層高 ≥ <span class="num">9 m</span> 應設 <span class="num">4 個</span>支撐點（113-1 #25）。<br/>• 垂直管道間：電氣／弱電管「<strong>不得</strong>」與給排水消防管共設同一管道間！</td><td>電梯陷阱寫「低層區水準高於高層區」→錯！高壓無遮蔽電纜外包混凝土厚 7.5 cm（109-3 #46 原題單位印 7.5 mm 實為 7.5 cm 規範）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MODULE 16 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 16｜★給排水衛生污水計算、消防警報排煙與空調 HVAC 全攻略</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">16-1 給排水、衛生設備、水電採購分類與污水坑有效容量計算</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>給水系統必背數字</strong>：
+                <br/>• 引進管管徑 &gt; <span class="num">50 mm</span> 須加設「<strong>持壓閥</strong>」（技術規範 3.2.4 原文為 50mm 以上，歷屆考題皆作「逾 50mm」）；建築物最高給水壓限 <span class="num">3.5 kgf/cm²</span> 以下（逾設「<strong>減壓閥</strong>」）；超高層區域化配管「<strong>中繼式</strong>」不會有壓力偏高問題（115-2 #24）。
+                <br/>• 自來水用 <strong>PVC 管</strong>壓力等級 ≥ <span class="num">10.5 kgf/cm²</span>（113-2 #23）；閘閥／球塞閥／減壓閥稱謂口徑 ≥ <span class="num">65 mm</span> 須採「<strong>法蘭接口</strong>」（111-2 #24）。
+                <br/>• 揚水泵設「防震軟管」、蓄水池設高低水位警報、水錶箱設排水孔不可密閉；外露破損鐵器塗「<strong>二道防鏽底漆＋二道面漆</strong>」。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>衛生排水＆採購計算表</strong>：
+                <br/>• <strong>存水彎</strong>（防臭防蟲）：水封深度 <span class="num">5～10 cm</span>（非愈深愈佳！不可距立管太近防虹吸）。
+                <br/>• 決定自來水口徑與水箱＝「自來水公司內線審查計算表」；決定污水處理容量＝「排水及衛生器具數量計算」（110-2 #44-45）；水電消防採購發包分類依工料/專案/特殊專業屬性（不含「計價屬性」）。</li>
+            </ul>
+            <div class="worked-box">
+              <strong>✅ 污水坑有效容量真題手算（113-3 第二類科 #46）：</strong><br/>
+              一日 10 小時日平均污水量 13.31 m³/day、安全係數 1.2、須容納 4 小時排水量：<br/>
+              • 每小時水量 = 13.31 ÷ 10 = 1.331 m³/hr<br/>
+              • 有效容量 = 1.331 × 4 × 1.2 = <b>6.389 m³ ≈ 6.4 m³</b>！
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">16-2 消防安全設備全套必背數字（警報、撒水加壓、排煙、廣播與避難器具）</div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:24%;">消防設備項目</th><th style="width:45%;">法定精準數字與條文出處</th><th style="width:31%;">💣 50 分常錯陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>室內消防栓＆管系加壓</strong></td><td>• 各層任一點至消防栓接頭水平距離 ≤ <span class="num">25 m</span>（設備標準第34條，109-1 #25）。<br/>• 消防管系竣工加壓試驗：≥ 加壓送水裝置全閉揚程 <span class="num">1.5 倍</span>水壓，維持 <span class="num">2 小時</span>無漏水（112-2 #28）。</td><td>加壓維持時間勿誤選 1 hr 或 12 hr！</td></tr>
+            <tr><td><strong>高層配管層間變位</strong></td><td>一般配管容許層間變位 <span class="num">1/200</span>；<strong>消防、瓦斯配管為 <span class="num">1/100</span></strong>（設計施工編第245條，110-2 #7）。</td><td>消防／瓦斯配管容許變位比一般配管大（1/100 &gt; 1/200）！</td></tr>
+            <tr><td><strong>火警自動警報設備</strong><br/>（第115、119、125、127、132條）</td><td>• <strong>手動報警機</strong>離地高：<span class="num">1.2～1.5 m</span>（第132條）；受信總機公用線供應分區數 ≤ <span class="num">7 個</span>（第127條，108-2 #28）。<br/>• <strong>探測區域樑深（第119條）</strong>：<strong>偵煙式及差動式分布型</strong> &lt; <span class="num">60 cm</span>；<strong>差動式局限型／定溫式</strong> &lt; <span class="num">40 cm</span> 視為同一區。<br/>• 天花板設排氣口/回風口時，偵煙探測器裝設於其周圍 <span class="num">1 m</span> 內（第115條，113-3 #26）。<br/>• <strong>蓄積時間（第125條）</strong>：受信總機/中繼器/偵煙合計每分區 ≤ <span class="num">60 秒</span>（非偵煙 ≤ 20 秒）。</td><td>口訣：「<strong>煙與分布 60、局限/定溫 40；回風 1 米、蓄積 60 秒、公用 7 區</strong>」！</td></tr>
+            <tr><td><strong>排煙、緊急廣播＆避難器具</strong></td><td>• <strong>消防排煙口（第188條）</strong>：距防煙區劃各部分水平距 ≤ <span class="num">30 m</span>。<br/>• <strong>緊急廣播揚聲器</strong>：廣播區域任一點至揚聲器水平距 ≤ <span class="num">10 m</span>（第133條，113-1 #27）。<br/>• <strong>避難器具</strong>：緩降機、救助袋、滑杆、避難梯等。</td><td>「<strong>出口標示燈</strong>」屬避難引導設備，<strong>非避難器具</strong>（113-1 #26）！</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">16-3 空調設備（HVAC，歷年 41 題！）與地下室管路高程優先順序</div>
+        <div class="two-col">
+          <div>
+            <ul class="pts">
+              <li><strong>四大裝置＆五循環</strong>：四大裝置＝熱源（冰水主機/鍋爐/冷卻水塔）、空氣處理（AHU/FCU）、<strong>熱搬運（送風機/水泵/水管/風管）</strong>、自控。中央空調冷氣五循環＝室內空氣、冰水、冷媒、冷卻水、室外空氣——<strong>不含「熱水循環」</strong>（108-3/112-3 #28）！</li>
+              <li><strong>FCU ＆ 地下室通風＆ IAQ</strong>：FCU 用於「全水方式」且「<strong>無壓縮機</strong>」；導流式風機可配 <strong>CO 偵測器</strong>自動啟停（115-3 #47）；防「建築病態症候群」重「<strong>新鮮外氣供給</strong>」；室內空氣品質管制項目不含「<strong>二氧化硫</strong>」（111-3 #46）。</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="pts">
+              <li><strong>風管＆空調配管施工要領（110-1～115-2）</strong>：
+                <br/>• 低速風管<strong>縮 ≤ <span class="num">30°</span>、擴 ≤ <span class="num">15°</span></strong>；高速<strong>縮 ≤ <span class="num">15°</span>、擴 ≤ <span class="num">7°</span></strong>；單邊變徑長度為雙邊 <span class="num">2 倍</span>；局部變徑面積縮減率 ≤ <span class="num">20%</span>；洩漏與吊架標準查 <strong>SMACNA</strong>；穿防火牆設防火閘門 FD。
+                <br/>• 空調排水管最小向下坡度 <span class="num">1/100</span>（112-2 #27）；管徑 ≤ 25mm 水平轉彎支撐最大 <span class="num">500 mm</span>（110-1 #27）；45° 彎頭優於 90°；保溫外裹白色 PVC 布、室外/機房加覆 ≥ <span class="num">0.5 mm</span> 鋁片；<strong>管架不可只壓在軟質保溫材料上</strong>（115-2 #27）。</li>
+              <li><strong>地下室管路高程順序（污消電風！）</strong>：<strong>污排水幹管 → 消防、泡沫幹管（避蓄水池上方）→ 電氣及電信幹管 → 風管</strong>。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 17 -->
+    <section class="module">
+      <div class="mod-head s2">
+        <div class="mod-title">單元 17｜民法承攬、契約優先順序、仲裁、保險理賠計算與緊急應變</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">17-1 民法承攬關係、瑕疵發見期間（5/10/15 年）與契約文件優先順序</div>
+        <ul class="pts">
+          <li><strong>建築物工作物瑕疵發見期間（民法第 499、500、501 條，115-3 #29 真題！）</strong>：法定交付後 <span class="num">5 年</span>（第499條）；承攬人「故意不告知」延為 <span class="num">10 年</span>（第500條）；得以契約加長但不得減短（第501條），受民法第 125 條一般消滅時效限制，特約延長最長以 <span class="num">15 年</span>為限！</li>
+          <li><strong>開挖損鄰＆次承攬（民法第 189、224 條）</strong>：承攬人侵害他人若業主定作/指示無過失，定作人不負賠償責。次承攬契約獨立、與業主無直接權利義務；對業主而言次承攬人係承攬人之「<strong>履行輔助人</strong>」（非對承攬人負履行輔助人責！）。</li>
+          <li><strong>工程契約文件優先順序（108-2/111-1/111-3）</strong>：<strong>契約書（條款）＞ 圖面 ＞ 施工規範 ＞ 詳細價目單</strong>（「規範優於圖面」錯！）；<strong>大比例尺圖 ＞ 小比例尺圖</strong>；詳圖 ＞ 總圖；特別條款 ＞ 一般條款；國字大寫 ＞ 數字。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title s2">17-2 仲裁迴避、營造／雇主保險理賠計算、工地治安監控與緊急應變</div>
+        <ul class="pts">
+          <li><strong>仲裁法（第15條）</strong>：仲裁人有民事訴訟法第 32 條所定「<strong>法官</strong>」應自行迴避原因者應即告知當事人；訂有仲裁條款逕提訴訟時，他方得抗辯請求裁定停止訴訟命提付仲裁。</li>
+          <li><strong>商業保險 vs 社會保險 ＆ 保險責任起迄／理賠計算（108-2/112-2/114-1/114-2）</strong>：
+            <br/>• 營造綜合險、第三人意外險、「<strong>雇主意外責任險</strong>」＝商業保險；勞保、健保、私校教職員保險、學生團保＝社會保險。
+            <br/>• <strong>營造綜合險</strong>承保財產＋第三人責任（不僅限所僱勞工！114-1 #49）；責任始於「開工或運抵工地」止於「保險期間屆滿或驗收接管較早者」（112-2 #49）；不保事項含罷工、設計錯誤、維護保養費、<strong>材料盤點失落</strong>（<strong>勞檢停工期間事故「不屬於」不保事項</strong>！114-1 #50）。理賠計算：例 108-2 #50 投保 500 萬、自負額 50 萬、地震損 450 萬＋材料盤點失落 100 萬（不賠）→ 可請求理賠 = 450 萬 − 50 萬 = <span class="num">400 萬元</span>！
+            <br/>• <strong>雇主意外責任險</strong>：受僱人須年滿 <span class="num">15 歲</span>（陷阱寫 13 歲！）；「<strong>受僱人熱危害體傷</strong>」不在不保事項中（民眾騷擾、酒藥影響、勞基法賠償責屬不保事項，114-2 #49-50）。</li>
+          <li><strong>緊急應變計畫＆治安無線監控</strong>：緊急應變計畫<strong>不含「呈報主管機關核定／發布」、「陳核程序」或「職災補償計畫」</strong>；治安無線監控無「後端圖像信號及控制信號後端傳輸系統」。</li>
+        </ul>
+      </div>
+
+      <div class="block" style="margin-top:8px;padding:8px 10px;border:1.2px dashed #0f766e;background:#f8fafc;">
+        <div class="block-title s2" style="margin-bottom:5px;">📝 考前個人專屬弱點＆高頻錯題速記欄（2027/01/10 進考場前 5 分鐘專攻）</div>
+        <div style="font-size:8pt;color:#475569;margin-bottom:6px;">
+          💡 <strong>考前必核 5 件套</strong>：☐ 身分證正本　☐ 准考證　☐ 2B 鉛筆×2＋橡皮擦　☐ 國家考試認證簡易型計算機（確認開根號鍵）　☐ 本紙本講義（特別複習第 24–28 頁）
+        </div>
+        <table class="tbl" style="font-size:8pt;margin:0;">
+          <thead>
+            <tr><th style="width:8%;padding:4px;">序號</th><th style="width:24%;padding:4px;">易混考點／法條／公式</th><th style="width:42%;padding:4px;">我常選錯的陷阱 vs 正確答案速記</th><th style="width:26%;padding:4px;">複習檢核</th></tr>
+          </thead>
+          <tbody>
+            <tr><td style="height:26px;text-align:center;">1</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">2</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">3</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">4</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">5</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">6</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">7</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">8</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">9</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">10</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">11</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+            <tr><td style="height:26px;text-align:center;">12</td><td></td><td></td><td style="text-align:center;color:#94a3b8;">☐ 讀1　☐ 讀2　☐ 記熟</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== PART IV: 終極計算＋42組防混淆＋36題隨手考 ==================== -->
+    <div class="part-divider final page-break">第四篇｜考前衝刺必殺專區（14 大公式＆8 大手算 ＋ 42 組地雷總表 ＋ 36 題隨手考）</div>
+
+    <!-- MODULE 18: 14 FORMULAS & 8 WORKED EXAMPLES -->
+    <section class="module">
+      <div class="mod-head">
+        <div class="mod-title">單元 18｜★🧮 雙科必背 14 大計算公式總表 ＆ 8 大實戰手算拆解（穩拿 18 分！）</div>
+        <div class="mod-checks">☐ 讀1　☐ 讀2　☐ 熟</div>
+      </div>
+
+      <div class="block" style="padding:4px 7px;margin-bottom:4px;">
+        <div class="block-title" style="margin-bottom:2px;font-size:9.2pt;">18-1 雙科必背 14 大計算公式速查一覽</div>
+        <table class="tbl" style="font-size:7.35pt;line-height:1.33;margin:1px 0;">
+          <thead>
+            <tr><th style="width:19%;padding:2px 4px;">公式主題</th><th style="width:49%;padding:2px 4px;">核心計算公式（考場直接代數！）</th><th style="width:32%;padding:2px 4px;">💣 考場最常見陷阱</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. EVM 成本與盈虧</strong></td><td>EV=預算×完成比｜CV=EV−AC｜CPI=EV/AC｜SPI=EV/PV<br/><b>EAC = AC ÷ 完成比</b>｜<b>盈虧 = 合約金額 − EAC</b></td><td>勿反除「完成比÷AC」；勿寫 CPI=AC/EV；勿用預算扣 EAC！</td></tr>
+            <tr><td><strong>2. CPM 浮時與趕工</strong></td><td>TF = LS − ES｜干擾浮時 = TF − FF｜日報天數 = 計算值 + 1<br/>雙要徑壓 1 天：須在<strong>兩條要徑同時各縮 1 天</strong>（取總斜率最低）</td><td>勿忘並行路徑浮時會消耗產生新要徑！</td></tr>
+            <tr><td><strong>3. 中誤差：倍數/和差</strong></td><td>z = k·x → <b>σ_z = |k|·σ_x</b>｜z = a±b±c → <b>σ_z = √(σ_a²+σ_b²+σ_c²)</b></td><td>獨立和差是「<strong>平方和開根號</strong>」，絕不可直接相加！</td></tr>
+            <tr><td><strong>4. 中誤差：周長/面積</strong></td><td>長寬各測1次 P=2L+2W → <b>σ_P = 2√(σ_L²+σ_W²)</b><br/>面積 A = L×W → <b>σ_A = √((W·σ_L)² + (L·σ_W)²)</b></td><td>各測 1 次非四邊獨立（20mm 算得 57mm，非 40mm）！</td></tr>
+            <tr><td><strong>5. 斜距平距＆中誤差</strong></td><td>D = S·cosα｜<b>σ_D = √((cosα·σ_S)² + (S·sinα·σ_α"/206265)²)</b></td><td>角度中誤差秒值須除以 <strong>ρ"=206,265"</strong> 化為弧度！</td></tr>
+            <tr><td><strong>6. 光線法＆外折角</strong></td><td><b>ΔE = S·sinφ</b>｜<b>ΔN = S·cosφ</b>｜外折角 <b>φ_BP = φ_AB + b − 180°</b>（b順時針）</td><td>東(E)配 <strong>sin</strong>、北(N)配 <strong>cos</strong>；結果 &lt;0°+360°、≥360°−360°！</td></tr>
+            <tr><td><strong>7. 三角高程＆小角度</strong></td><td>高差 <b>h = D·tanα</b>｜小角度水平位移 <b>d = D·(β"/206,265")</b></td><td>測高乘 <strong>tan</strong>（勿誤乘 sin/cos）；權比 <b>P ∝ 1/σ² ∝ n</b>！</td></tr>
+            <tr><td><strong>8. 土壤三相＆乾重</strong></td><td>e=Vv/Vs｜n=e/(1+e)｜<b>S·e = w·Gs</b>｜<b>γ_d = γ_t / (1 + w)</b></td><td>e 除土粒 Vs（可&gt;1）；n 除總體積 V（恆&lt;1）！</td></tr>
+            <tr><td><strong>9. 阿太堡＆SPT/RQD</strong></td><td><b>PI = LL − PL</b>｜SPT N = 後兩段 30cm 和（捨第1段）<br/>RQD =（&gt;10cm 岩心總長 ÷ 總鑽長）× 100%</td><td>Cu/Cc 僅用 D10/D30/D60（<strong>不用 D20</strong>）！</td></tr>
+            <tr><td><strong>10. 污水坑有效容量</strong></td><td>每小時水量 = 日平均量 ÷ 日作業時數<br/><b>有效容量 = 每小時水量 × 容納時數 × 安全係數</b></td><td>別忘記先除以日作業時數（如 10hr）再乘容納時數！</td></tr>
+            <tr><td><strong>11. 水污沉砂＆空污級</strong></td><td>沉砂池總容量 ≥ 面積 × <strong>0.025 m</strong>｜空污規模 = 面積 × 月 ≥ <strong>4,600</strong></td><td>沉砂係數非 0.02/0.03！第一級全阻隔圍籬 ≥ 2.4m。</td></tr>
+            <tr><td><strong>12. 建築通風＆防火</strong></td><td>停車開口 ≥ 樓面積 × <strong>5%</strong>｜地下 ≥ <strong>1,000 m²</strong> 強制機進機排</td><td>防火區劃 <strong>1,500 m²</strong>（有效自動滅火設備折減一半）。</td></tr>
+            <tr><td><strong>13. 營造額度＆針入度</strong></td><td>甲等單一上限 = 資本額 × <strong>10 倍</strong>｜一定期間總額 ≤ 淨值 × <strong>20 倍</strong></td><td>瀝青針入度 1 度 = <strong>0.1 mm</strong>（貫入 10mm = 100 度）。</td></tr>
+            <tr><td><strong>14. 採購異議＆保險賠</strong></td><td>招標文件異議 = 等標期 × <strong>1/4</strong>（≥ 10日）｜押標金 ≤ <strong>5%</strong><br/>營造險理賠 = 承保損失 − 自負額（盤點失落不賠！）</td><td>審決標異議 10 日（至遲決標次日起 15 日）。</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="block" style="padding:4px 7px;margin-bottom:2px;">
+        <div class="block-title" style="margin-bottom:3px;font-size:9.2pt;">18-2 八大高頻實戰手算與情境破題模板（通勤照步驟默算 2 遍全會！）</div>
+        <div class="two-col" style="gap:5px;">
+          <div>
+            <div class="worked-box" style="margin-top:0;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 1】中誤差：矩形周長與面積（113-1 #31–32）</strong><br/>
+              長 L=40m、寬 W=20m 各測 1 次，σ=20mm(0.02m)：<br/>
+              • 周長 σ_P = 2√(20²+20²) = √3200 ≈ <b>57 mm</b>（非 40mm！）<br/>
+              • 面積 σ_A = √((20×0.02)²+(40×0.02)²) = √0.8 ≈ <b>0.9 m²</b>
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 2】中誤差：三段路燈＆斜距平距（115-3 / 111-1）</strong><br/>
+              ① 31.25±0.03、43.67±0.04、23.12±0.02 → 總長 <b>98.04m</b>，σ = √(0.03²+0.04²+0.02²) ≈ <b>0.05m</b>。<br/>
+              ② S=20±0.05m、α=30°±10" → D = 20×0.866 = <b>17.32m</b>；σ_D ≈ cos30°×0.05 ≈ <b>0.04m</b>！
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 3】土壤三相 ＆ 乾單位重（115-1 #14 / 114-3 #14）</strong><br/>
+              ① w=25%、S=75%、Gs=2.7 → e = 0.25×2.7/0.75 = <b>0.90</b>。<br/>
+              ② γ_t=2.14 g/cm³、w=14% → γ_d = 2.14 / 1.14 = <b>1.88 g/cm³</b>。<br/>
+              ③ V=100, Vs=60, Vw=30 → Vv=40 → e=<b>0.667</b>, n=<b>40%</b>, S=<b>75%</b>。
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 4】SPT N 值、RQD 與阿太堡 PI</strong><br/>
+              ① SPT 三段「6、9、12」→ 捨 6 → <b>N = 21</b>；LL=40, PL=10 → <b>PI = 30</b>。<br/>
+              ② 鑽長 150cm，完整岩心「28,15,8,32,12,7,18」(餘30cm破碎) → 加 &gt;10cm 得 105cm → <b>RQD = 70%</b>！
+            </div>
+          </div>
+          <div>
+            <div class="worked-box" style="margin-top:0;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 5】雙工項 EVM 專案盈虧（111-2 #37–40）</strong><br/>
+              • A(合約150萬,完成70%,實績100萬) → EAC=<b>1,429仟</b> → 盈 <b>+71仟</b><br/>
+              • B(合約250萬,完成90%,實績225萬) → EAC=2,500仟 → 盈虧 <b>0</b><br/>
+              • 專案總預測盈虧 = +71 + 0 = <b>盈餘 71 仟元</b>！
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 6】污水坑有效容量 ＆ 水污沉砂池（113-3 #46）</strong><br/>
+              ① 日 10hr 平均污水 13.31 m³/day、安全係數 1.2、容納 4hr → 13.31÷10×4×1.2 ≈ <b>6.4 m³</b>！<br/>
+              ② 工地 4,000 m² → 沉砂池 ≥ 4,000×0.025 = <b>100 m³</b>；500m²×10月 = <b>5,000 ≥ 4,600</b> → 第一級！
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 7】營造險理賠 ＆ 地下通風（108-2 #50 / 115-3）</strong><br/>
+              ① 投保 500萬、自負 50萬、震損 450萬＋盤點失落 100萬(不賠) → 理賠 = 450 − 50 = <b>400 萬元</b>！<br/>
+              ② 地下 30m×25m = <b>750m²(&lt;1,000)</b> → 通風三擇一；停車 800m² → 開口 ≥ <b>40m²</b>。
+            </div>
+            <div class="worked-box" style="margin-top:4px;padding:2.5px 6px;font-size:7.35pt;line-height:1.32;">
+              <strong>【實戰 8】職災情境「4 連問」標準破題模板</strong><br/>
+              甲營造分包施工架予乙，乙勞工因無護欄、未辨識墜亡：<br/>
+              ① <b>8 小時內</b>通報；② 第40條刑責主體＝<b>乙負責人</b>（⚠️115/7/1 新法 <b>5年/150萬</b>）；③ 第25條補償＝<b>甲乙連帶</b>；④ 三層＝重力(<b>直接</b>)/無護欄(<b>間接</b>)/未辨識(<b>基本</b>)！
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE 19: 42 CONFUSABLE PAIRS -->
+    <section class="module page-break">
+      <div class="mod-head final">
+        <div class="mod-title">單元 19｜★⚡ 50 分突破 80 分「42 組超易混淆地雷」終極快查總表</div>
+        <div class="mod-checks">進考場前專攻這兩頁＝多抓 18～26 分！</div>
+      </div>
+
+      <table class="tbl breakable">
+        <thead>
+          <tr><th style="width:5%;">#</th><th style="width:27%;">超易混淆考點</th><th style="width:31%;">❌ 50 分常掉進的誤區</th><th style="width:37%;">✅ 正確標準答案（直接秒殺！）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>01</b></td><td>採購法公告／小額金額</td><td>背舊法 100 萬／10 萬</td><td>現行（112/1/1）：<strong>公告 150 萬／小額 15 萬</strong></td></tr>
+          <tr><td><b>02</b></td><td>施工架＆模板簽章設計</td><td>背舊法 5m／100m²</td><td>現行（110/1/6）：施工架<strong>高 7m 且立面 330m²</strong>／模板高 7m 且面積 330m²（5m=組配主管）</td></tr>
+          <tr><td><b>03</b></td><td>營造業開挖深度門檻</td><td>乙等與工地主任都記 9m/10m</td><td>乙等綜合營造 ≤ <strong>9m</strong>｜置工地主任＆離島 ≥ <strong>10m</strong></td></tr>
+          <tr><td><b>04</b></td><td>丙等承攬限額＆升等淨值</td><td>丙等記 2,250 萬、淨值記 10 倍</td><td>丙等限額 <strong>2,700 萬</strong>｜承攬總額 ≤ <strong>淨值 20 倍</strong>｜優良營造預付款係加 <strong>10%</strong>（非 50%）</td></tr>
+          <tr><td><b>05</b></td><td>執業證回訓 vs 證書複查</td><td>4 年與 5 年搞反、期限背錯</td><td>主任回訓每逾 <strong>4 年（500元）</strong>｜證書複查每滿 <strong>5 年（屆滿前 3 月起 60 日內）</strong></td></tr>
+          <tr><td><b>06</b></td><td>工地主任第 62 條懲處</td><td>誤選有「併科罰金」或「申誡」</td><td>警告或 3月~1年停業｜警告3次停業｜停業滿3年廢證（<strong>無罰金</strong>）</td></tr>
+          <tr><td><b>07</b></td><td>採購法適用範圍＆101 條</td><td>賣東西選適用、破產重整混淆</td><td>僅管<strong>花錢買進</strong>（變賣標售出租不適用）｜<strong>破產</strong>刊公報、<strong>重整</strong>不刊！</td></tr>
+          <tr><td><b>08</b></td><td>採購驗收＆估驗天數</td><td>10/15/20/30 日全部混背</td><td>估驗審核 <strong>15 實際工作日</strong>＋付款 <strong>15 實際工作日</strong>｜無初驗 <strong>30 日</strong>（有初驗 30+20）</td></tr>
+          <tr><td><b>09</b></td><td>法規命令 vs 法律／行政規則</td><td>誤把「通則」或「要點」當命令</td><td><strong>通則</strong>是法律、<strong>要點</strong>是行政規則；命令 7 名：規規細辦綱標準</td></tr>
+          <tr><td><b>10</b></td><td>建築法開工 vs 完工展期</td><td>次數、月數、年數搞混</td><td>開工 <strong>6 月（展1次、3月）</strong>｜完工展期 <strong>1 年、1 次為限</strong></td></tr>
+          <tr><td><b>11</b></td><td>勘驗／使照會同＆領照備案</td><td>把設計人放進備案或勘驗</td><td>勘驗＝<strong>承+監</strong>｜使照＝<strong>起+承+監（10日/公眾20日）</strong>｜備案<strong>不含設計人</strong></td></tr>
+          <tr><td><b>12</b></td><td>建築高度數字一條龍</td><td>20 / 50 / 60 / 90 / 120m 混背</td><td>避雷 <strong>20m</strong>→高層 <strong>50m(16樓)</strong>→障礙燈 <strong>60/90m</strong>→檢討 <strong>25層/90m</strong>→環評 <strong>120m</strong></td></tr>
+          <tr><td><b>13</b></td><td>防火區劃＆B-2 檢討＆騎樓</td><td>騎樓外牆記 3m、B-2 記 1 萬</td><td>防火區劃 <strong>1,500m²</strong>（自動滅火折半）｜B-2 <strong>30,000m²</strong>｜騎樓外牆 ≥ <strong>3.5m</strong></td></tr>
+          <tr><td><b>14</b></td><td>綠建築水資源＆露明管色</td><td>雜排水管誤背紫色</td><td>雨水 &gt;4%「<strong>淺綠色</strong>」(5m)｜雜排水 &gt;30%「<strong>深綠色</strong>」(4m)｜無節能綠建材</td></tr>
+          <tr><td><b>15</b></td><td>分戶牆隔音厚度（第46-4條）</td><td>RC 15、紅磚 22、輕隔間 12 混背</td><td>RC/無筋 ≥ <strong>15cm</strong>｜紅磚實心 ≥ <strong>22cm</strong>｜輕隔間 ≥ <strong>12cm</strong>（Rw≥50dB）</td></tr>
+          <tr><td><b>16</b></td><td>地下建築物＆停車空間通風</td><td>不看面積直接選固定系統</td><td>停車開口 ≥ <strong>5%</strong>｜地下層 ≥ <strong>1,000m²</strong> 強制機進機排（&lt;1,000m² 三擇一）</td></tr>
+          <tr><td><b>17</b></td><td>空污圍籬＆噪音＆有害廢清</td><td>一級 2.2m、噪音 8 日、有害 1 年</td><td>一級 <strong>2.4m</strong>（半阻隔 80cm）｜噪音限改 <strong>4 日</strong>｜有害紀錄保存 <strong>3 年</strong></td></tr>
+          <tr><td><b>18</b></td><td>水污沉砂池＆廢清＆土石方</td><td>土石方寫副知監造、忘無里辦</td><td>沉砂池＝面積×<strong>0.025m</strong>｜廢清雙 <strong>500</strong>（無里辦）｜土石方副知<strong>主辦單位</strong></td></tr>
+          <tr><td><b>19</b></td><td>施工架壁連座／寬度／橋梁護欄</td><td>直 7.5 橫 5.5、橋梁護欄當安全網</td><td><strong>直 5.5m 橫 7.5m</strong>｜寬 ≥ <strong>40cm</strong>｜走 ≤ <strong>30m</strong>｜橋梁鋼管護欄杆柱距 ≤ <strong>2.5m</strong>（第19條）</td></tr>
+          <tr><td><b>20</b></td><td>⚠️ 職安法刑責（115/7/1新法！）</td><td>只背舊法 3年30萬／1年18萬</td><td><strong>新法</strong>致死 <strong>5 年/150 萬</strong>(舊3/30)｜傷3人/違停工/故意破現場 <strong>3 年/100 萬</strong>(舊1/18)</td></tr>
+          <tr><td><b>21</b></td><td>品管人員設置＆QA vs QC</td><td>把主辦機關寫成一級品管</td><td>承商(一級<strong>QC</strong>) 2,000萬起1人｜監造(二級<strong>QA</strong>) 5,000萬專職1人、2億2人｜三級查核小組</td></tr>
+          <tr><td><b>22</b></td><td>物料六分類＆驗收＆施工日誌</td><td>供應品與設備搞反、材料在第8項</td><td>油刀＝<strong>供應品</strong>、鑽模夾具＝<strong>設備項目</strong>｜收料點數量、檢驗看品質｜材料在日誌<strong>第 3 項</strong></td></tr>
+          <tr><td><b>23</b></td><td>ADM vs PDM 網圖＆浮時</td><td>PDM要虛作業、TF−FF=獨立浮時</td><td><strong>ADM 要虛作業</strong>｜<strong>PDM 不需虛作業</strong>｜<strong>TF − FF ＝ 干擾浮時</strong>｜日報天數 = ES + 1</td></tr>
+          <tr><td><b>24</b></td><td>EVM 公式＆檢查重點 3 項</td><td>寫 CPI=AC/EV、誤選控管狀況</td><td><b>CPI=EV/AC</b>｜<b>EAC=AC÷完成比</b>｜盈虧=<b>合約−EAC</b>｜檢查重點僅 <strong>3 項</strong>（不含分潤/控管狀況）</td></tr>
+          <tr><td><b>25</b></td><td>單價分析＆直接/間接成本</td><td>材料費算間接、損耗不計入工率</td><td>工程材料費＝<strong>直接成本</strong>｜間接由<strong>總公司統籌</strong>｜工率<strong>須計材料損耗</strong>｜作頭 ≥ 80%、工程 ≤ 60%</td></tr>
+          <tr><td><b>26</b></td><td>中誤差：矩形周長＆三段和差</td><td>4邊直接相加或誤當4個獨立邊</td><td>長寬各測1次周長 <b>σ_P=2√(σ_L²+σ_W²)</b>（20mm→<strong>57mm</strong>）｜面積 <b>√((Wσ_L)²+(Lσ_W)²)</b></td></tr>
+          <tr><td><b>27</b></td><td>光線法＆三角高程＆小角度</td><td>東配 cos、測高乘 sin、取平均消系統</td><td><strong>ΔE=S·sinφ、ΔN=S·cosφ</strong>｜高 <strong>h=D·tanα</strong>｜位移 <strong>d=D·β"/206265</strong>｜平均只降偶然誤差</td></tr>
+          <tr><td><b>28</b></td><td>起重機三大荷重＆塔式吊車</td><td>額定含捲揚機、塔吊用噸 t 計</td><td>額定荷重<strong>不含捲揚機/吊高</strong>｜塔吊能量單位 <strong>t-m</strong>、由<strong>結構技師</strong>簽認（非土木技師）</td></tr>
+          <tr><td><b>29</b></td><td>危險機械檢驗＆一機三證＆電梯</td><td>吊籠記 2 年、下工電梯停頂層</td><td><strong>移動起重機/吊籠免竣工</strong>｜<strong>吊籠/營建升降機效期 1 年</strong>(起重機/人字臂/提升機 2 年)｜一機三證無大貨車駕照｜電梯停<strong>最底層</strong></td></tr>
+          <tr><td><b>30</b></td><td>擋土拆撐＆定期檢查＆打樁機</td><td>檢查選每日上工前、振動錘打黏土</td><td><strong>7 天</strong>內禁打樁｜第1層留 <strong>48hr</strong>、其餘 <strong>80%</strong>｜定期檢查不含每日上工前｜振動樁錘打<strong>砂土</strong>、噪音 ≤<strong>100dB</strong></td></tr>
+          <tr><td><b>31</b></td><td>土壤三相＆SPT／CBR／流網</td><td>SPT 取樣做三軸、流網求滲透係數</td><td><strong>S·e = w·Gs</strong>｜<strong>γ_d=γ_t/(1+w)</strong>｜SPT 不可做三軸｜砂錐測密度、CBR 測強度(1mm/min)｜流網<strong>無 k</strong></td></tr>
+          <tr><td><b>32</b></td><td>連續壁＆基樁砂湧＆開挖隆起</td><td>砂湧抽水、隆起抽水、導溝算循環</td><td>導溝非循環、水尺測高程｜砂湧<strong>禁抽水</strong>應灌水｜底隆起應<strong>回填穩壓</strong>｜黏土禁動力夯實</td></tr>
+          <tr><td><b>33</b></td><td>瀝青鋪面＆拌合廠＆鋼床版</td><td>終壓 50°C、橫縫 15cm、鋼床低黏</td><td><strong>面→底→基→路</strong>｜終壓 ≥<strong>65°C</strong>、50°C 開放｜振動壓路 ≥<strong>5cm</strong>｜鋼床版<strong>全滲透+預熱+高黏滯</strong></td></tr>
+          <tr><td><b>34</b></td><td>潛盾隧道＆土方路基＆跌水井</td><td>環片最後寫 X 片、潛盾含支承墊</td><td>環片最後 <strong>K 片</strong>（60m再鎖緊）｜潛盾<strong>無支承墊</strong>｜石方 ≤<strong>60cm</strong>(粒徑≤2/3)｜高差交會用<strong>跌水井</strong></td></tr>
+          <tr><td><b>35</b></td><td>CNS 1176 坍度＆拒收＆強度</td><td>靜置 60 分才拒收、溫度高強度高</td><td>填樣 ≤<strong>2.5分</strong>、提模 <strong>5±2秒</strong>、升1°C減 <strong>0.2cm</strong>｜<strong>靜置 30 分拒收</strong>｜<strong>加壓愈快強度愈高</strong></td></tr>
+          <tr><td><b>36</b></td><td>RC 澆置／模板／保護層／SCC</td><td>先牆後柱、6個1組、磁氣法推抗壓</td><td>模板<strong>先柱後牆</strong>｜傾落 ≤<strong>1.5m</strong>｜貼地保護層 <strong>75mm</strong>｜輕質 &lt;<strong>2000kg/m³</strong>｜SCC 測坍流度｜磁氣不推抗壓</td></tr>
+          <tr><td><b>37</b></td><td>CNS 560 鋼筋＆電銲 E7016／NDT</td><td>SD420W無上限、70=7000kgf、金相NDT</td><td>SD420W 降伏<strong>有上限</strong>｜E7016＝<strong>7萬psi/全姿勢/中穿透</strong>｜內部 <strong>UT/RT</strong>、<strong>金相=破壞</strong></td></tr>
+          <tr><td><b>38</b></td><td>低壓契約容量＆導線槽＆單線圖</td><td>3φ220V 記 500kW、導線槽無條數限</td><td><strong>3φ220V ≤100kW</strong>｜<strong>3φ4W 380V ≤500kW</strong>｜導線槽 ≤<strong>20%</strong>＆≤<strong>30條</strong>｜盤距 &gt;<strong>8m</strong>主開關</td></tr>
+          <tr><td><b>39</b></td><td>避雷接地＆電信接地＆昇降機</td><td>保護角搞反、導線死背 60mm²</td><td>避雷 <strong>60°/45°</strong>、銅線 <strong>30/60/100mm²</strong>(30/36m分界)、≤<strong>10Ω</strong>｜銅板 <strong>0.7mm/900cm²/深1.5m</strong>｜電信避<strong>5m</strong>電<strong>2m</strong>｜電扶梯9m設<strong>4點</strong></td></tr>
+          <tr><td><b>40</b></td><td>給水閥件＆消防栓＆加壓＆報警</td><td>消防栓記 30m、加壓 1hr、出口燈=器具</td><td>引進管&gt;<strong>50mm</strong>持壓、閥≥<strong>65mm</strong>法蘭｜消防栓≤<strong>25m</strong>、加壓<strong>1.5倍2hr</strong>｜廣播≤<strong>10m</strong>｜出口燈<strong>非</strong>避難器具</td></tr>
+          <tr><td><b>41</b></td><td>消防探測樑深＆空調 HVAC＆管路</td><td>空調五循環含熱水、管架壓保溫</td><td>偵煙/分布樑深 <strong>60cm</strong>(局限/定溫40)、回風口<strong>1m</strong>、蓄積<strong>60s</strong>｜五循環<strong>無熱水</strong>｜排水坡<strong>1/100</strong>｜<strong>污消電風</strong></td></tr>
+          <tr><td><b>42</b></td><td>民法瑕疵＆契約優先＆營造險</td><td>特約記 10 年、規範優於圖面、賠盤虧</td><td>法定 <strong>5</strong>／故意 <strong>10</strong>／特約最長 <strong>15 年</strong>｜<strong>條款＞圖面＞規範＞價目</strong>｜盤點失落<strong>不賠</strong>、熱危害<strong>有保</strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MODULE 20: 36 HAND-COVER COMMUTER SELF-TEST -->
+    <section class="module page-break">
+      <div class="mod-head">
+        <div class="mod-title">單元 20｜★🎯 通勤隨手考「36 題高頻易混淆快篩測驗」（手遮右側答左側！）</div>
+        <div class="mod-checks">答對 ≥ 31 題＝穩破 75～80 分實力！</div>
+      </div>
+
+      <table class="tbl breakable quiz-tbl">
+        <thead>
+          <tr><th style="width:5%;">#</th><th style="width:61%;">通勤快速自問（請先用手蓋住右欄，3 秒內說出答案！）</th><th style="width:34%;">✅ 秒殺解答（遮住自測）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>01</b></td><td>丙等／乙等承攬限額？乙等開挖上限 vs 置工地主任門檻？一定期間承攬總額上限？優良營造預付款優惠是加 50% 嗎？</td><td>丙 <b>2,700 萬</b>、乙 <b>9,000 萬</b>；<b>9m vs 10m</b>；≤ <b>淨值 20 倍</b>；優良預付款係加 <b>10%</b>（非 50%）</td></tr>
+          <tr><td><b>02</b></td><td>工地主任回訓年限＆證照費？營造業證書複查年限＆申請期？第 62 條懲處會併科罰金嗎？</td><td>主任每逾 <b>4 年</b>/<b>500 元</b>；證書每滿 <b>5 年</b>（屆滿前3月起60日內）；<b>絕無罰金</b></td></tr>
+          <tr><td><b>03</b></td><td>112/1/1 採購法四門檻？機關標售 180 萬回收物適用嗎？重整程序中要刊公報嗎？</td><td>小額 <b>15萬</b>｜公告 <b>150萬</b>｜查核 <b>5,000萬</b>｜巨額 <b>2億</b>；標售<b>不適用</b>；重整<b>不刊</b></td></tr>
+          <tr><td><b>04</b></td><td>評選外聘專家學者最少規定？無初驗驗收幾日？估驗審核與付款各幾日？申訴視同何效力？</td><td>外聘 <b>≥2人且≥1/3</b>；無初驗 <b>30日</b>；估驗 <b>15＋15實際工作日</b>；視同<b>訴願決定</b></td></tr>
+          <tr><td><b>05</b></td><td>「通則」「要點」是法規命令嗎？開工與完工展期各幾次多久？使照查驗幾日？備案不含誰？</td><td>皆<b>非</b>命令；開工<b>6月(1次3月)</b>、完工<b>1年1次</b>；使照<b>10/20日</b>；備案不含<b>設計人</b></td></tr>
+          <tr><td><b>06</b></td><td>避雷／高層／障礙燈／高樓環評四高度？防火區劃幾 m²？B-2 檢討門檻？騎樓至外牆最小寬度？</td><td><b>20 / 50(16樓) / 60·90 / 120m</b>；防火 <b>1,500m²</b>；B-2 <b>30,000m²</b>；騎樓 ≥<b>3.5m</b></td></tr>
+          <tr><td><b>07</b></td><td>雨水＆雜排水利用率門檻與管色？分戶牆 RC／紅磚／輕隔間含粉刷厚？空污一級圍籬／噪音限改／有害紀錄？</td><td>雨<b>&gt;4%淺綠</b>、雜<b>&gt;30%深綠</b>；RC<b>15</b>/磚<b>22</b>/輕<b>12cm</b>；圍籬<b>2.4m</b>、噪音<b>4日</b>、有害<b>3年</b></td></tr>
+          <tr><td><b>08</b></td><td>水污沉砂池係數？廢清計畫門檻？土石方運至公共工程副知誰？施工架壁連座／工作臺寬／橋梁鋼管護欄杆柱距？</td><td>面積×<b>0.025m</b>；雙<b>500</b>；副知<b>主辦單位</b>；直<b>5.5</b>橫<b>7.5m</b>、寬<b>40cm</b>、橋梁杆柱≤<b>2.5m</b></td></tr>
+          <tr><td><b>09</b></td><td>110/1/6 施工架與模板技師簽章門檻？⚠️115/7/1 職安法致死 1 人 vs 傷 3 人/違停工/故意破現場新刑責？</td><td>高<b>7m且330m²</b>；新法致死 <b>5年/150萬</b>（舊3/30）vs 傷3人/破現場 <b>3年/100萬</b>（舊1/18）</td></tr>
+          <tr><td><b>10</b></td><td>未實施危害辨識、現場無護欄、墜落重力——分屬災害哪一層原因？車刀油料 vs 鑽模夾具屬物料哪類？材料在日誌第幾項？</td><td>未辨識=<b>基本</b>｜無護欄=<b>間接</b>｜重力=<b>直接</b>；油刀=<b>供應品</b>、鑽模=<b>設備</b>；日誌<b>第 3 項</b></td></tr>
+          <tr><td><b>11</b></td><td>哪種網圖要虛作業？TF−FF 叫什麼浮時？計算得 ES=17 換算日報表第幾天？雙要徑壓 1 天怎麼算最低成本？</td><td><b>ADM</b>要虛作業；<b>干擾浮時</b>；日報表<b>第 18 天</b>；兩條要徑<b>同時各縮1天</b>斜率相加</td></tr>
+          <tr><td><b>12</b></td><td>EVM 三名詞有 ACWS 嗎？CPI 公式？進度落後幾 % 開趕工會？EAC 與預測盈虧公式？檢查重點哪 3 項？</td><td><b>無 ACWS</b>；<b>CPI=EV/AC</b>；落後 <b>5%</b>；<b>EAC=AC÷完成比</b>、<b>合約−EAC</b>；進度/可動用預算/實績</td></tr>
+          <tr><td><b>13</b></td><td>工程材料費屬直接還是間接成本？工率是否計入材料損耗？作頭案件 vs 工程案件工資佔比門檻？</td><td>材料費=<b>直接成本</b>；工率<b>須計損耗</b>；作頭 ≥<b>80%</b>、工程 ≤<b>60%</b></td></tr>
+          <tr><td><b>14</b></td><td>矩形長 40m 寬 20m 各測 1 次（σ=20mm），周長中誤差與面積中誤差分別最接近多少？</td><td>周長 2√(20²+20²) ≈ <b>57 mm</b>（非40mm）；面積 √(0.16+0.64) ≈ <b>0.9 m²</b></td></tr>
+          <tr><td><b>15</b></td><td>三段路燈 σ=0.03/0.04/0.02m 總長中誤差？斜距 20±0.05m 仰角 30° 平距與標準差？等精度 3 次 vs 4 次權比？</td><td>√0.0029 ≈ <b>0.05 m</b>；平距 <b>17.32 m</b>、σ ≈ <b>0.04 m</b>；權比 = <b>3：4</b></td></tr>
+          <tr><td><b>16</b></td><td>光線法 ΔE/ΔN 配 sin 還是 cos？三角高程 h 公式？小角度 β=120"、D=50m 水平位移？潛盾橫向貫通主誤差？</td><td><b>ΔE配sin、ΔN配cos</b>；<b>h=D·tanα</b>；50×120/206265 ≈ <b>0.03 m</b>；<b>方位角引測誤差</b></td></tr>
+          <tr><td><b>17</b></td><td>起重機額定荷重不含哪兩項？塔式吊車能量單位＆由誰簽認？哪些危險機械免竣工檢查？哪兩種合格證最長僅 1 年？</td><td>不含<b>捲揚機能量/吊升高度</b>；<b>t-m</b>、<b>結構技師</b>；<b>移動起重機＆吊籠</b>免竣工；<b>吊籠＆營建升降機</b> 1 年（其餘 2 年）</td></tr>
+          <tr><td><b>18</b></td><td>移動式起重機「一機三證」不含什麼駕照？施工電梯下工停哪層？大範圍邊鏟邊運攤平用何機？振動樁錘適用何土？</td><td>不含<b>大貨車駕照</b>；停<b>最底層</b>；<b>刮運斗(機)</b>；振動樁錘打<b>砂土</b>（打樁噪音≤100dB）</td></tr>
+          <tr><td><b>19</b></td><td>擋土鋼板樁距新澆混凝土幾天內禁打？底板第 1 層拆撐留幾小時？其餘層達幾 % 強度？擋土定期檢查不含何時？</td><td><b>7 天</b>；第 1 層 <b>48 小時</b>；其餘達 <b>80%</b>；不含「<b>每日上工前</b>」（第75條）</td></tr>
+          <tr><td><b>20</b></td><td>土壤 w=25%、S=75%、Gs=2.7 求孔隙比 e？γ_t=2.14、w=14% 求乾單位重？級配 Cu/Cc 不會用到哪個粒徑？</td><td>e=0.25×2.7/0.75=<b>0.9</b>；γ_d=2.14/1.14=<b>1.88</b>；不會用到 <b>D20</b>（PI=LL−PL）</td></tr>
+          <tr><td><b>21</b></td><td>SPT 夯錘重幾 kg、可否做三軸試驗？砂錐法 vs CBR（貫入速率）各測什麼？流網無法求得哪個參數？</td><td><b>63.5 kg</b>、<b>不可</b>做三軸；砂錐測<b>密度</b>、CBR 測<b>強度(1mm/min)</b>；流網無<b>滲透係數</b></td></tr>
+          <tr><td><b>22</b></td><td>連續壁測水中混凝土面工具？場鑄樁砂湧＆開挖底部隆起各怎麼應變？軟弱厚黏土可用動力夯實嗎？</td><td><b>水尺</b>；砂湧<b>灌水禁抽水</b>、底隆起<b>回填穩壓</b>；黏土<b>不可</b>動力夯實（用預壓+PVD）</td></tr>
+          <tr><td><b>23</b></td><td>挖方路基翻鬆深幾 cm？石料路堤最大層厚與石塊粒徑？哪種土方脹縮比最大？瀝青拌合廠磅秤靈敏度／粒料含水／淨重誤差？</td><td>翻鬆 <b>15 cm</b>；石方 <b>60cm / 2/3</b>；<b>卵礫石(乾)</b>；磅秤 <b>0.5%</b>、含水≤<b>1%</b>、誤差 <b>±2%</b></td></tr>
+          <tr><td><b>24</b></td><td>瀝青終壓最低溫＆幾 °C 開放行車？每層幾 cm 以上可用振動壓路機？3m 直規底層／面層平整度？絕對黏度試驗溫度？</td><td>終壓 <b>65°C</b>、<b>50°C</b>開放；≥<b>5 cm</b>；底 <b>±0.6</b> 面 <b>±0.3 cm</b>；絕對黏度 <b>60°C</b></td></tr>
+          <tr><td><b>25</b></td><td>鋼床版三必背（銲接/防變形/鋪瀝青）？潛盾環片最後一片叫什麼、推離幾 m 再鎖緊？高差排水緩衝設施叫什麼？</td><td><b>全滲透銲＋預熱＋高黏滯瀝青</b>；<b>K 片</b>、<b>60 m</b>；<b>跌水井</b>（邊坡監測前2週送核）</td></tr>
+          <tr><td><b>26</b></td><td>CNS 1176 坍度填樣上限／提模時間／升 1°C 坍度降多少？新拌混凝土靜置幾分拒收？加壓速率愈快強度變高還是變低？</td><td><b>2.5 分</b>／<b>5±2 秒</b>／降 <b>0.2 cm</b>；靜置 <b>30 分</b>拒收；加壓愈快強度<b>愈高</b></td></tr>
+          <tr><td><b>27</b></td><td>結構輕質混凝土氣乾單位重上限？屋頂隔熱選高還是低單位重？剛性路面水灰比高低？模板先柱還是先牆？A 級模面誤差？</td><td><b>&lt; 2,000 kg/m³</b>；選<b>低單位重</b>；剛性路面<b>低水灰比</b>；<b>先柱後牆</b>；<b>±3 mm</b></td></tr>
+          <tr><td><b>28</b></td><td>混凝土自由傾落／側模拆模／貼地保護層／大梁相交施工縫距跨中？SCC 測什麼？磁氣法可否推抗壓？</td><td>傾落 <b>1.5m</b>／側模 <b>12hr</b>／貼地 <b>75mm</b>／離跨中 ≥<b>2倍梁寬</b>；SCC 測<b>坍流度</b>；磁氣<b>不可</b></td></tr>
+          <tr><td><b>29</b></td><td>SD 420W 降伏有無上限？竹節節距與間隙？焊條 E7016 四段意義？全滲透內部 NDT 用哪兩法？金相是 NDT 嗎？</td><td><b>有上限</b>；節距≤<b>70%d</b>、間隙≤<b>12.5%</b>；7萬psi/全姿勢/中穿透；<b>UT/RT</b>；金相=<b>破壞</b></td></tr>
+          <tr><td><b>30</b></td><td>低壓 3φ220V 與 3φ4W 380V 契約容量上限各多少？導線槽截面積與條數上限？配電盤距上盤幾 m 設主開關？</td><td>220V ≤<b>100 kW</b>、380V ≤<b>500 kW</b>；導線槽 ≤<b>20%</b>＆≤<b>30條</b>；盤距 &gt;<b>8 m</b></td></tr>
+          <tr><td><b>31</b></td><td>避雷保護角（一般/倉庫）、銅線依建物高三級截面積、接地電阻、距管線距離？銅板接地極厚／面積／埋深？電信距避雷／電力各幾 m？</td><td><b>60°/45°</b>、銅線<b>30/60/100mm²</b>(30/36m分界)、≤<b>10Ω</b>、≥<b>1m</b>；銅板<b>0.7mm/900cm²/1.5m</b>；電信避<b>5m</b>電<b>2m</b></td></tr>
+          <tr><td><b>32</b></td><td>昇降機主機＆鋼纜保用幾年？樓高 ≥9m 電扶梯設幾支點？給水引進管持壓閥／閥法蘭口徑／PVC 壓力等級？</td><td>主機<b>25~30年</b>、鋼纜<b>15~20年</b>；電扶梯 <b>4 點</b>；持壓 &gt;<b>50mm</b>、法蘭 ≥<b>65mm</b>、PVC ≥<b>10.5 kgf/cm²</b></td></tr>
+          <tr><td><b>33</b></td><td>一日 10hr 平均污水 13.31 m³/day、安全係數 1.2、容納 4hr，污水坑有效容量？室內消防栓水平距＆竣工加壓試驗？</td><td>13.31÷10×4×1.2 ≈ <b>6.4 m³</b>；消防栓 ≤<b>25 m</b>；加壓 <b>1.5 倍維持 2 小時</b></td></tr>
+          <tr><td><b>34</b></td><td>高層消防瓦斯管層間變位？手動報警高／公用線上限／偵煙樑深＆回風口距離＆蓄積／排煙／廣播揚聲器距離？</td><td>變位<b>1/100</b>(一般1/200)；報警<b>1.2~1.5m</b>/公用≤<b>7區</b>/偵煙樑<b>60cm</b>/回風<b>1m</b>/蓄積<b>60s</b>/排煙<b>30m</b>/廣播<b>10m</b></td></tr>
+          <tr><td><b>35</b></td><td>中央空調五循環不含哪個循環？FCU 有壓縮機嗎？空調排水最小坡度／室外保溫鋁片厚／管路高程順序？</td><td>不含<b>熱水循環</b>；FCU<b>無</b>壓縮機；排水坡 <b>1/100</b>、鋁片 ≥<b>0.5mm</b>；<b>污消電風</b></td></tr>
+          <tr><td><b>36</b></td><td>民法建物瑕疵三期間？契約「規範優於圖面」對嗎？投保 500 萬自負 50 萬、震損 450 萬＋盤點失落 100 萬理賠多少？</td><td><b>5 / 10 / 15 年</b>；<b>錯</b>（條款＞圖面＞規範＞價目）；盤虧不賠 → 450−50 = <b>400 萬元</b></td></tr>
+        </tbody>
+      </table>
+
+      <div class="cover-banner" style="margin-top:6px;padding:7px 12px;">
+        <div class="cover-sub" style="text-align:center;">
+          <strong>🏁 通勤複習三步上榜法：</strong>①第一週把單元 01–06（法規＋修法）刷 2 遍；②第二週把單元 07–17（測量中誤差、成本計算、機具、大地土木、混凝土、機電消防）刷 2 遍；③考前 5 天專攻單元 18（14公式＆8大手算）＋單元 19（42組地雷）＋單元 20（36題隨手考）＋互動複習系統 v1.1 錯題本。<br/>
+          <strong style="color:#0f5c55;">考前每一趟通勤都在幫自己多抓 2 分，2027/01/10 一定雙科 80 分一次過關！加油！</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+  <button class="fab-top" id="fabTop" type="button" aria-label="回到頂部">↑</button>
+
+  <script>
+  (() => {
+    const FS_KEY = "site_director_handout_fs_v1";
+    const CHK_KEY = "site_director_handout_checks_v1";
+
+    // 1. Font Size Persistence (iPhone friendly 13px ~ 20px)
+    let fontSize = 15;
+    try {
+      const savedFs = Number(localStorage.getItem(FS_KEY));
+      if (Number.isFinite(savedFs) && savedFs >= 13 && savedFs <= 20) fontSize = savedFs;
+    } catch (e) {}
+
+    function applyFontSize() {
+      document.documentElement.style.setProperty("--reader-fs", fontSize + "px");
+      try { localStorage.setItem(FS_KEY, String(fontSize)); } catch (e) {}
+    }
+    applyFontSize();
+
+    document.getElementById("fontDecBtn").addEventListener("click", () => {
+      fontSize = Math.max(13, fontSize - 1);
+      applyFontSize();
+    });
+    document.getElementById("fontIncBtn").addEventListener("click", () => {
+      fontSize = Math.min(20, fontSize + 1);
+      applyFontSize();
+    });
+
+    // 2. Assign IDs to all 20 modules, populate quick-jump dropdown, and wire TOC click jumps
+    const jumpSelect = document.getElementById("unitJumpSelect");
+    const modules = Array.from(document.querySelectorAll("section.module"));
+    const unitMap = new Map();
+
+    modules.forEach((sec, idx) => {
+      const titleEl = sec.querySelector(".mod-title");
+      const rawTitle = titleEl ? titleEl.textContent.trim() : `單元 ${String(idx + 1).padStart(2, "0")}`;
+      const id = `unit-${String(idx + 1).padStart(2, "0")}`;
+      sec.id = id;
+      const numMatch = rawTitle.match(/單元\s*(\d+)/);
+      if (numMatch) unitMap.set(numMatch[1].padStart(2, "0"), id);
+
+      const opt = document.createElement("option");
+      opt.value = id;
+      opt.textContent = rawTitle.replace(/（.*?）/g, "").slice(0, 34);
+      jumpSelect.appendChild(opt);
+    });
+
+    jumpSelect.addEventListener("change", (e) => {
+      const val = e.target.value;
+      if (val === "__top") {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      const target = document.getElementById(val);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    // Make Page 1 TOC table unit labels clickable
+    document.querySelectorAll(".sheet-wrap > .block:nth-of-type(2) td").forEach((td) => {
+      const m = td.textContent.match(/單元\s*(\d{2})/);
+      if (m && unitMap.has(m[1])) {
+        const targetId = unitMap.get(m[1]);
+        td.classList.add("toc-jump-cell");
+        td.addEventListener("click", () => {
+          const el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        if (td.nextElementSibling) {
+          td.nextElementSibling.style.cursor = "pointer";
+          td.nextElementSibling.addEventListener("click", () => {
+            const el = document.getElementById(targetId);
+            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        }
+      }
+    });
+
+    // 3. Interactive Read-Pass Checkboxes (讀1 / 讀2 / 熟) saved to localStorage
+    let checksState = {};
+    try {
+      const raw = localStorage.getItem(CHK_KEY);
+      if (raw) checksState = JSON.parse(raw) || {};
+    } catch (e) {}
+
+    function saveChecks() {
+      try { localStorage.setItem(CHK_KEY, JSON.stringify(checksState)); } catch (e) {}
+    }
+
+    modules.forEach((sec) => {
+      const chkBox = sec.querySelector(".mod-checks");
+      if (!chkBox || !chkBox.textContent.includes("☐")) return;
+      const labels = ["讀1", "讀2", "熟"];
+      chkBox.innerHTML = "";
+      labels.forEach((label, li) => {
+        const key = `${sec.id}-${li}`;
+        const pill = document.createElement("span");
+        pill.className = "check-pill" + (checksState[key] ? " done" : "");
+        pill.textContent = (checksState[key] ? "☑ " : "☐ ") + label;
+        pill.addEventListener("click", () => {
+          checksState[key] = !checksState[key];
+          if (!checksState[key]) delete checksState[key];
+          pill.classList.toggle("done", !!checksState[key]);
+          pill.textContent = (checksState[key] ? "☑ " : "☐ ") + label;
+          saveChecks();
+        });
+        chkBox.appendChild(pill);
+      });
+    });
+
+    // 4. Smart Mobile Table Wrapping + Card Layout for Unit 19 (42 traps)
+    document.querySelectorAll("table.tbl").forEach((tbl) => {
+      if (tbl.classList.contains("quiz-tbl")) return;
+      const ths = tbl.querySelectorAll("thead th");
+      const headerText = Array.from(ths).map((th) => th.textContent).join(" ");
+      // Detect Unit 19 (42 confusable pairs) table for clean mobile stacked cards
+      if (ths.length === 4 && headerText.includes("誤區") && headerText.includes("正確標準答案")) {
+        tbl.classList.add("trap-cards");
+        return;
+      }
+      const wrap = document.createElement("div");
+      wrap.className = "tbl-scroll";
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+      if (ths.length >= 4) {
+        tbl.classList.add("wide-tbl");
+        wrap.classList.add("is-wide");
+        const hint = document.createElement("div");
+        hint.className = "tbl-scroll-hint show";
+        hint.textContent = "↔ 表格可左右滑動查看完整內容";
+        wrap.parentNode.insertBefore(hint, wrap);
+      }
+    });
+
+    // 5. Unit 20 (36-Question Commuter Self-Test): Tap-to-Reveal Interactive Flashcards!
+    const quizTbl = document.querySelector("table.quiz-tbl");
+    if (quizTbl) {
+      const ansCells = Array.from(quizTbl.querySelectorAll("tbody tr td:last-child"));
+      const tools = document.createElement("div");
+      tools.className = "quiz-tools";
+      tools.innerHTML = `
+        <span id="quizRevealStat" style="font-weight:800;color:#0f5c55;">🎯 點擊每題下方解答格即可掀牌自測（已揭曉 0 / ${ansCells.length} 題）</span>
+        <div class="quiz-tools-btns">
+          <button type="button" class="quiz-tool-btn" id="quizMaskAllBtn">🙈 全部遮住自測</button>
+          <button type="button" class="quiz-tool-btn secondary" id="quizShowAllBtn">👁 全部顯示解答</button>
+        </div>
+      `;
+      quizTbl.parentNode.insertBefore(tools, quizTbl);
+
+      function updateQuizStat() {
+        const revealed = ansCells.filter((c) => !c.classList.contains("masked")).length;
+        const stat = document.getElementById("quizRevealStat");
+        if (stat) {
+          stat.textContent = `🎯 點擊解答格掀牌自測（已揭曉 ${revealed} / ${ansCells.length} 題）`;
+        }
+      }
+
+      ansCells.forEach((cell) => {
+        const inner = document.createElement("div");
+        inner.className = "quiz-ans-inner";
+        inner.innerHTML = cell.innerHTML;
+        const mask = document.createElement("div");
+        mask.className = "quiz-mask-label";
+        mask.textContent = "👆 點此顯示秒殺解答";
+        cell.innerHTML = "";
+        cell.appendChild(inner);
+        cell.appendChild(mask);
+        cell.classList.add("quiz-ans-cell", "masked");
+        cell.addEventListener("click", () => {
+          cell.classList.toggle("masked");
+          updateQuizStat();
+        });
+      });
+
+      document.getElementById("quizMaskAllBtn").addEventListener("click", () => {
+        ansCells.forEach((c) => c.classList.add("masked"));
+        updateQuizStat();
+      });
+      document.getElementById("quizShowAllBtn").addEventListener("click", () => {
+        ansCells.forEach((c) => c.classList.remove("masked"));
+        updateQuizStat();
+      });
+      updateQuizStat();
+    }
+
+    // 6. Fast Keyword Search & Jump
+    const searchToggleBtn = document.getElementById("searchToggleBtn");
+    const searchRow = document.getElementById("readerSearchRow");
+    const searchInput = document.getElementById("readerSearchInput");
+    const searchStat = document.getElementById("readerSearchStat");
+    let hitList = [];
+    let hitIdx = -1;
+
+    function clearHits() {
+      hitList.forEach((el) => el.classList.remove("search-hit"));
+      hitList = [];
+      hitIdx = -1;
+    }
+
+    function focusHit(idx) {
+      if (!hitList.length) return;
+      hitList.forEach((el) => el.classList.remove("search-hit"));
+      hitIdx = (idx + hitList.length) % hitList.length;
+      const el = hitList[hitIdx];
+      el.classList.add("search-hit");
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      searchStat.textContent = `${hitIdx + 1} / ${hitList.length}`;
+    }
+
+    function runSearch() {
+      clearHits();
+      const kw = (searchInput.value || "").trim().toLowerCase();
+      if (!kw) {
+        searchStat.textContent = "";
+        return;
+      }
+      // Prefer innermost matching items (rows / boxes) so jump highlights precisely
+      const leafCandidates = Array.from(document.querySelectorAll("tbody tr, ul.pts li, .worked-box, .tip-box, .trap-box, .formula-bar"));
+      hitList = leafCandidates.filter((el) => (el.textContent || "").toLowerCase().includes(kw));
+      if (!hitList.length) {
+        searchStat.textContent = "0 筆";
+        return;
+      }
+      focusHit(0);
+    }
+
+    searchToggleBtn.addEventListener("click", () => {
+      const open = searchRow.classList.toggle("open");
+      if (open) {
+        searchInput.focus();
+      } else {
+        searchInput.value = "";
+        clearHits();
+        searchStat.textContent = "";
+      }
+    });
+    let searchTimer = null;
+    searchInput.addEventListener("input", () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(runSearch, 180);
+    });
+    document.getElementById("searchPrevBtn").addEventListener("click", () => focusHit(hitIdx - 1));
+    document.getElementById("searchNextBtn").addEventListener("click", () => focusHit(hitIdx + 1));
+
+    // 7. Scroll Spy (sync dropdown with current unit) + Back-to-Top button
+    const fabTop = document.getElementById("fabTop");
+    let scrollTick = false;
+    window.addEventListener("scroll", () => {
+      if (scrollTick) return;
+      scrollTick = true;
+      requestAnimationFrame(() => {
+        scrollTick = false;
+        const y = window.scrollY;
+        fabTop.classList.toggle("show", y > 400);
+        let activeId = "__top";
+        for (const sec of modules) {
+          const top = sec.getBoundingClientRect().top;
+          if (top <= 115) activeId = sec.id;
+          else break;
+        }
+        if (jumpSelect.value !== activeId) jumpSelect.value = activeId;
+      });
+    }, { passive: true });
+
+    fabTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // 8. Register Service Worker so direct handout opens also enable offline cache
+    const isSecureForSw =
+      location.protocol === "https:" ||
+      location.hostname === "localhost" ||
+      location.hostname === "127.0.0.1";
+    if ("serviceWorker" in navigator && isSecureForSw) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

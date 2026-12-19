@@ -1,9 +1,10 @@
 /* 工地主任專屬複習系統 v1.1 PWA Service Worker (iOS Safari / Netlify / GitHub Pages 相容) */
-const CACHE_NAME = "site-director-pwa-v1.1.0";
+const CACHE_NAME = "site-director-pwa-v1.1.1";
 
 const CORE_RELATIVE_URLS = [
   "./",
   "./index.html",
+  "./handout.html",
   "./manifest.webmanifest",
   "./icons/apple-touch-icon-180.png",
   "./icons/icon-192.png",
@@ -58,13 +59,14 @@ self.addEventListener("message", (event) => {
     event.waitUntil(
       (async () => {
         const cache = await caches.open(CACHE_NAME);
-        const hit =
+        const hitIndex =
           (await cache.match(resolveInScope("./index.html"), { ignoreSearch: true })) ||
           (await cache.match(resolveInScope("./"), { ignoreSearch: true }));
+        const hitHandout = await cache.match(resolveInScope("./handout.html"), { ignoreSearch: true });
         if (event.source) {
           event.source.postMessage({
             type: "OFFLINE_STATUS",
-            ready: Boolean(hit),
+            ready: Boolean(hitIndex && hitHandout),
             version: CACHE_NAME
           });
         }

@@ -902,6 +902,28 @@ button, a, select, input, .opt-btn, .pill-tab, .cheat-val {
   background: rgba(245, 158, 11, 0.22);
   color: #fcd34d;
 }
+.nav-link-ext {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 12px;
+  margin-top: 4px;
+  border: 1px solid rgba(94, 234, 212, 0.28);
+  background: rgba(15, 118, 110, 0.18);
+  color: #ccfbf1;
+  font-size: 13.2px;
+  font-weight: 700;
+  font-family: inherit;
+  border-radius: 9px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.nav-link-ext:hover {
+  background: rgba(15, 118, 110, 0.36);
+  color: #ffffff;
+}
 .pwa-toast {
   position: fixed;
   left: 50%;
@@ -990,6 +1012,7 @@ button, a, select, input, .opt-btn, .pill-tab, .cheat-val {
       <div class="nav-group-label" style="margin-top:14px;">🧰 考前輔助工具</div>
       <button class="nav-item nav-item-sub" data-view="cheatsheet">🔥 必背數字紅寶書 <span class="nav-badge" id="navCheatBadge">0/28</span></button>
       <button class="nav-item nav-item-sub" data-view="archive">🔍 近5年原題速查 <span class="nav-badge">1400</span></button>
+      <a class="nav-link-ext" href="./handout.html">📖 通勤重點講義 <span class="nav-badge">20單元</span></a>
     </nav>
 
     <div class="sidebar-footer">
@@ -1013,7 +1036,8 @@ button, a, select, input, .opt-btn, .pill-tab, .cheat-val {
           <p>每天只要專注完成下方「今日唯一任務」，23 天穩步從 50 分突破 75+ 分！</p>
         </div>
         <div class="btn-group">
-          <button class="btn btn-outline btn-sm" onclick="App.toggleZenMode()">📖 專注全寬閱讀</button>
+          <a class="btn btn-primary btn-sm" href="./handout.html" style="text-decoration:none;">📖 20單元通勤講義</a>
+          <button class="btn btn-outline btn-sm" onclick="App.toggleZenMode()">🖥️ 專注全寬閱讀</button>
         </div>
       </div>
 
